@@ -6,7 +6,7 @@ description: 了解有关Adobe云存储对象的主要差异，包括新的“�
 author: Courtney
 feature: System Setup and Administration, Work Management, Digital Content and Documents
 role: Admin
-source-git-commit: 120abd12533cfed2e5c7f8c2f849d34a26054dbb
+source-git-commit: 090bfa3ad1685d5f760abd7ddb0763290a4e9304
 workflow-type: tm+mt
 source-wordcount: '1714'
 ht-degree: 0%
@@ -162,4 +162,4 @@ Adobe云存储对象中不包含以下功能：
 
 基于旧版校对构建的现有Workfront Fusion场景不会自动针对Adobe云存储项目运行。 验证特定的模块、Webhook和API端点在某些情况下具有直接等效功能，而在其他情况下具有显着变化。 覆盖到旧版项目的方案将继续像现在一样工作。
 
-有关对常见方案类型的影响以及如何根据方案的功能将每个方案分类为“编辑”、“重新生成”或“停用”的详细信息，请参阅[更新Workfront Fusion方案以进行统一审阅和批准](/help/quicksilver/review-and-approve-work/tips-tricks-troubleshooting-approvals/fusion-remediation-for-unified-approvals.md)。
+有关对常见方案类型的影响以及如何根据方案的功能将每个方案分类为“编辑”、“重新生成”或“停用”的详细信息，请参阅[更新Workfront Fusion方案以进行统一审阅和批准](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md)。

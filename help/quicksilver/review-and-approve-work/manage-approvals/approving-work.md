@@ -32,7 +32,7 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '851'
 ht-degree: 3%
@@ -64,7 +64,7 @@ ht-degree: 3%
   <tr> 
    <td role="rowheader">Adobe Workfront许可证</td> 
    <td> 
-   <p>参与者或更高版本</p>
+   <p>浅色或更高</p>
    <p>审核或更高</p> </td> 
   </tr> 
   <tr> 
@@ -99,7 +99,7 @@ ht-degree: 3%
    >分配给工作角色或组的审批不显示在主页中。 分配给团队的审批将显示在每个团队成员的“我的审批”小部件中。
 
 
-1. 选择要在其中作出批准决策的项目。
+1. Select要作出批准决策的项目。
 
    ![我的审批小组件](assets/my-approvals-widget.png)
 
@@ -195,7 +195,7 @@ ht-degree: 3%
 ## 直接从文档审批文档
 
 1. 转到文档区域，其中包含需要您审批的文档。
-1. 选择文档，然后单击&#x200B;**批准**、**更改**&#x200B;或&#x200B;**拒绝**。\
+1. Select文档，然后单击&#x200B;**批准**、**更改**&#x200B;或&#x200B;**拒绝**。\
    ![批准文档](assets/approval-approve-document-350x215.png)\
    ![文档审批](assets/document-approval-350x199.png)
 

@@ -30,7 +30,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '297'
 ht-degree: 6%
@@ -55,7 +55,7 @@ ht-degree: 6%
   <tr> 
    <td role="rowheader">Adobe Workfront许可证</td> 
    <td> 
-   <p>参与者或更高版本</p> 
+   <p>浅色或更高</p> 
    <p>审核或更高</p> </td> 
   </tr> 
   <tr> 
@@ -86,7 +86,7 @@ ht-degree: 6%
 
 1. 在&#x200B;**工作列表**&#x200B;区域，转到我已提交的&#x200B;**审批**&#x200B;分组。
 
-1. 选择&#x200B;**文档**&#x200B;审批。
+1. Select **文档**&#x200B;审批。
 
 1. 单击右面板右上角的&#x200B;**管理审批**。
 1. 在&#x200B;**请某人批准此文档**&#x200B;框中，键入批准者的姓名。

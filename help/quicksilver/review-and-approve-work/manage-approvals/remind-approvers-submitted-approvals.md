@@ -30,14 +30,14 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '417'
 ht-degree: 7%
 ---
 # 提醒审批者已提交的审批
 
-您可以提醒批准者以下对象的暂挂批准： 
+您可以提醒批准者以下对象的暂挂批准：
 
 * 访问请求
 * 文档
@@ -104,7 +104,7 @@ ht-degree: 7%
 
 1. 在&#x200B;**工作列表**&#x200B;区域，转到我已提交的&#x200B;**审批**&#x200B;分组。
 
-1. 在工作列表中选择&#x200B;**访问请求**&#x200B;审批。
+1. 在工作列表中Select审批&#x200B;**访问请求**。
 
    这将打开工作列表右侧的访问请求。
 
