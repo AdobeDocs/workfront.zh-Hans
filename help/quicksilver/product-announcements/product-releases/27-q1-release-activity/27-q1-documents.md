@@ -4,9 +4,9 @@ description: 2027年第一季度文档增强
 author: Becky
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 86dd87865046a4f2dc75e13feb370e338bbf4c92
+source-git-commit: a80733494dbf95ddb5a43b70dd02f2ea6a10038d
 workflow-type: tm+mt
-source-wordcount: '409'
+source-wordcount: '548'
 ht-degree: 0%
 ---
 
@@ -14,7 +14,22 @@ ht-degree: 0%
 
 本页介绍了在2027年第一季度发布中对“预览”环境所做的文档增强。 如上所述，这些增强功能将在“生产”环境中提供。
 
-有关2027年第一季度发布周期中此时可用的所有更改列表，请参阅[&#x200B; 2027年第一季度发布概述](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-release-overview.md)。
+有关2027年第一季度发布周期中此时可用的所有更改列表，请参阅[ 2027年第一季度发布概述](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-release-overview.md)。
+
+## 评估Adobe云存储的Workfront Fusion方案以及统一审查和批准
+
+>[!NOTE]
+>
+>这是一个自助迁移评估工具。 它未发布Workfront功能，不会更改Workfront或您的方案。
+
+
+您现在可以使用Fusion迁移评估技能来找出哪些Workfront Fusion方案需要更新，然后再迁移到支持Adobe云存储和统一审阅和批准的Workfront版本。
+
+该技能在受支持的AI代理平台（如Claude、ChatGPT或Copilot）中运行，并通过Adobe Workfront Fusion MCP服务器读取场景。 对于每个受影响的方案，它说明了哪些需要更改以及下一步要做什么。
+
+重要信息：此技能是一种迁移工具，不会更改Workfront或您的方案。
+
+有关详细信息，请参阅[更新Workfront Fusion方案以进行统一审查和批准](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md)。
 
 ## Adobe Cloud Drive v1.2.0中的新增功能
 
