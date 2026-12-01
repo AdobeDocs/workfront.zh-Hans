@@ -5,9 +5,9 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: fa8f434c22cccb4d6a9bed2318f0553c6defb812
+source-git-commit: a80733494dbf95ddb5a43b70dd02f2ea6a10038d
 workflow-type: tm+mt
-source-wordcount: '1766'
+source-wordcount: '1837'
 ht-degree: 2%
 ---
 
@@ -191,6 +191,16 @@ ht-degree: 2%
             <td><strong>预览</strong></td>
             <td><strong>快速发布</strong></td>
             <td><strong>每季度</strong></td>
+        </tr>
+            <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">评估Adobe云存储的Workfront Fusion方案以及统一审查和批准</a></p>
+                <p>您现在可以使用Fusion迁移评估技能来找出哪些Workfront Fusion方案需要更新，然后再迁移到支持Adobe云存储和统一审阅和批准的Workfront版本。 </p>
+                <p>重要信息：此技能是一种迁移工具，不会更改Workfront或您的方案。</p>
+            </td>
+            <td><p>不适用</p></td>
+            <td><p>不适用</p></td>
+            <td><p>不适用</p></td>
         </tr>
         <tr>
             <td>
