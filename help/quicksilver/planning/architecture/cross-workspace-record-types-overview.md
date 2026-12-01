@@ -26,14 +26,12 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 16e4d70d45e4f312d31f3cd491754820ef0c9b9d
+source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
 workflow-type: tm+mt
-source-wordcount: '1948'
+source-wordcount: '1974'
 ht-degree: 0%
 ---
 # 跨工作区记录类型概述
-
-
 
 <span class="preview">此页面上高亮显示的信息引用了尚未公开的功能。 它仅在“预览”环境中对所有客户可用。 在发布到“预览”版之后，启用了“快速发布”的客户的生产环境中每月还会提供相同的功能。</span>
 
@@ -128,6 +126,7 @@ ht-degree: 0%
   * 使其可与其他工作区连接
   * 创建和管理请求表单
   * 创建和管理自动化
+  * 创建和管理业务规则。
 
 * 以下记录显示在全局记录类型的“主”工作区中：
 
@@ -135,7 +134,7 @@ ht-degree: 0%
   * 从添加的辅助工作区中的全局记录类型添加的记录
 
     从辅助工作区添加的记录将汇总并显示在主工作区中。 原始主工作区的所有成员都将获得对他们的查看权限，并且只有从主工作区中才能看到记录，即使他们无权访问辅助工作区也是如此。
-* 根据记录的添加位置，对于主工作区中显示的记录存在以下各种权限：
+* 根据记录的添加位置，您对主工作区中显示的记录具有的权限类型如下所示：
 
   * 您对在主工作区中创建的记录具有对工作区和原始全局记录类型的相同权限。
   * 您对在辅助工作区中创建的记录拥有与对辅助工作区以及该工作区中的全局记录类型相同的权限。
@@ -160,6 +159,8 @@ ht-degree: 0%
 
   辅助工作区管理员无法修改在原始工作区中配置的字段的字段设置。 只有原始工作区的工作区管理员才能修改原始工作区中的字段设置。
 
+  <!--<span class="preview">Fields created for the global record types in their secondary workspaces are not visible in the primary workspace.</span>-->
+
 ### 有关辅助工作区中全局记录类型的注意事项
 
 * 辅助工作区参与者将获得对其团队工作区中的全局记录类型的参与权限。 他们可以从辅助工作区添加和管理其中的记录。
@@ -170,7 +171,7 @@ ht-degree: 0%
 
   * 删除它。
 
-    从辅助工作区中删除记录类型只会将其从辅助工作区中删除。 从辅助工作区添加到该工作区的记录和字段也会从辅助空间中删除。 在辅助空间中添加的记录将保留在主工作区中。 这不会从其原始工作区或已添加记录类型的任何其他辅助工作区中删除该记录类型。
+    从辅助工作区中删除记录类型只会将其从辅助工作区中删除。 从辅助工作区添加到该工作区的记录也会从辅助空间中删除。 在辅助空间中添加的记录将保留在主工作区中。 这不会从其原始工作区或已添加记录类型的任何其他辅助工作区中删除该记录类型。
 
     有关详细信息，请参阅[删除记录类型](/help/quicksilver/planning/architecture/delete-record-types.md)。
 
@@ -186,16 +187,30 @@ ht-degree: 0%
 
     有关信息，请参阅[共享视图](/help/quicksilver/planning/access/share-views.md)。
 
+  <div class="preview">
 
-<!--
-when they will be able to add fields to the secondary space, this bullet will need this extra information: 
-After adding fields to the global record type in the secondary workspace, shared views might not open for other users in workspaces. The fields exist only in the secondary workspace and they would not be visible in any other workspace. Only fields created in the primary workspace are visible in all secondary workspaces where there the record type is added.
--->
+  * 创建和管理业务规则。
+
+    添加到辅助工作区中记录类型的业务规则仅适用于此工作区中的记录。
+
+  </div>
+
+  <!--
+    move the second div below this bullet at release: 
+    * Add new fields
+
+        The fields exist only in the secondary workspace and they are not visible in any other workspace. 
+
+        A view shared from the secondary workspace will not be accessible in any other workspace if it contains fields created in those workspaces. 
+        
+        Only fields created in the primary workspace are visible in other workspaces. 
+    -->
+
+
 
 <!--
 These two capabilities will come later - and edit some of the bullets below after these capabilities are released:
-* Add new fields
-    Fields added to a global record from a secondary workspace are visible only from the secondary workspace. 
+ 
 * Add request forms to it
 * Add automations to it
 -->

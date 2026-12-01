@@ -3,9 +3,9 @@ user-guide-title: Workfront 指南
 user-guide-description: 使用文档、教程和其他资源，了解如何在组织中实施和有效使用 Adobe Workfront。
 role: User
 feature-set: Workfront
-source-git-commit: f99606351c7bf862b535f1a8c83f7a35ef3053c3
+source-git-commit: d1b135e77f5cc702d46306c7dd7efaba08fb58b1
 workflow-type: tm+mt
-source-wordcount: '14776'
+source-wordcount: '14779'
 ht-degree: 2%
 ---
 # Workfront 指南 {#using}
@@ -1028,6 +1028,7 @@ ht-degree: 2%
     * [通知：有关分配给我的工作的信息](workfront-basics/using-notifications/notifications-information-about-work-assigned-to-me.md)
     * [通知：其他信息](workfront-basics/using-notifications/notifications-misc-information.md)
     * [通知：我已发出的请求](workfront-basics/using-notifications/notifications-requests-i-have-made.md)
+    * [通知：统一审批](/help/quicksilver/workfront-basics/using-notifications/notifications-unified-approvals.md)
   * 向对象授予权限并请求权限 {#grant-request-object-permissions}
     * [向对象授予权限并请求权限：文章索引](workfront-basics/grant-and-request-access-to-objects/grant-and-request-access-to-objects.md)
     * [对象权限共享概述](workfront-basics/grant-and-request-access-to-objects/sharing-permissions-on-objects-overview.md)

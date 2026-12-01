@@ -32,9 +32,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f1a19ac5c3f8ca548a1bf203c34118c0bfb30550
+source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
 workflow-type: tm+mt
-source-wordcount: '5676'
+source-wordcount: '5688'
 ht-degree: 1%
 ---
 <!--
@@ -246,6 +246,13 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
 1. 单击要为其创建字段的记录的工作区。
 
    此时会打开工作区，并显示记录类型。
+
+   >[!TIP]
+   >
+   >不能在其辅助工作区<!--in the Production environment-->中为全局记录类型创建字段。
+   >
+   ><!--<span class="preview">You can create fields for a global record type in the secondary workspace in the Preview environment.</span>-->
+
 
 1. 单击记录类型的卡。
 
@@ -483,17 +490,17 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
    * **名称**：字段的名称，它将显示在表或记录页中。<!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **描述**：有关该字段的其他信息。 当您将鼠标悬停在表中的字段列上时，或者在记录的详细信息页面中单击字段名称旁边的信息图标时，将显示字段的描述。
    * **日期格式**：要在此字段中显示的日期格式类型。<!--update this casing - submitted bug for it-->
-   * 从以下格式中选择：
+   * Select的格式：
      * **短**： 6/9/26
      * **Medium**：2026年6月9日
      * **长** 2026年6月9日
-     * **包含时间**：如果要包含时间戳，请选择此选项。 默认情况下，该选项处于未选中状态。 保存字段后不能包含时间。
+     * **包含时间**：如果要包含时间戳，请Select此选项。 默认情况下，该选项处于未选中状态。 保存字段后不能包含时间。
 
-   * 从以下选项中选择：
+   * Select中的以下选项：
 
      * **24hr**：例如：18:00
      * **12hr**：例如：下午6:00
-     * **向所有用户显示相同的时区**，然后选择&#x200B;**时区**：如果想要为所有查看字段的人员显示相同的时间戳，而不考虑他们用户的时区，请选择此选项。 所选时区将添加到此字段的列标题。
+     * **向所有用户显示相同的时区**，然后选择&#x200B;**时区**：如果您希望向所有查看字段的用户显示相同的时间戳，而不考虑他们用户的时区，请选中Select。 所选时区将添加到此字段的列标题。
 
 1. 单击&#x200B;**创建**。
 
@@ -522,7 +529,7 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
     * <span class="preview">**Make this field's values unique for all records**: Activate this setting if you want the field values for all record of this type to be unique. For example, if this field stores a unique number identifier like Serial number, the number must be unique for each record. If the field is imported in a secondary record space of a global record type, the field restriction applies in the secondary workspace as well. However, the values are restricted only for records that belong to the same workspace. As you create or edit records, any duplicate values are highlighted with a warning. The warning applies for all records, regardless how you create or edit them (manually, through importing them, using  request form, or using the Workfront MCP server). </span>
     -->
    * **精度**：要为该字段记录的小数位数。 最多可显示6位小数。
-   * **允许负数**：如果要允许该字段中存在负数，请选择此选项。 默认情况下，此选项处于未选中状态。
+   * **允许负数**：如果要允许该字段中存在负数，请Select此选项。 默认情况下，此选项处于未选中状态。
 
    >[!NOTE]
    >
@@ -552,13 +559,13 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
    * **名称**：字段的名称，它将显示在表或记录页中。
    * **描述**：有关该字段的其他信息。 当您将鼠标悬停在表中的字段列上时，或者在记录的详细信息页面中单击字段名称旁边的信息图标时，将显示字段的描述。
    * **精度**：要为该字段记录的小数位数。 最多可显示6位小数。
-   * **允许负数**：如果要允许此字段中的负百分比值，请选择此选项。 默认情况下，此选项处于未选中状态。
+   * **允许负数**：如果要允许此字段中的负百分比值，请Select此选项。 默认情况下，此选项处于未选中状态。
 
      >[!NOTE]
      >
      >如果选择“允许负数”，并且负值存储在附加字段的记录中，则以后不能再取消选择该设置。
 
-   * **显示为**：从下拉菜单中，选择您希望百分比值在表视图中的显示方式。 从以下选项中选择：
+   * **显示为**：从下拉菜单中，选择您希望百分比值在表视图中的显示方式。 Select中的以下选项：
      * **数字**：百分比值显示为一个数字，后跟百分比符号。
      * **栏**：百分比值在百分比数字旁边显示为栏。 栏的填充颜色表示百分比值。 这是默认选项。
      * **Circle**：百分比值在百分比数字旁边显示为圆形的轮廓。 圆轮廓的填充颜色指示百分比值。
@@ -763,16 +770,16 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
 
    * **名称**：字段的名称，它将显示在表或记录页中。<!--this might change and they might prepopulate it with "Created date"-->
    * **描述**：有关该字段的其他信息。 当您将鼠标悬停在表中的字段列上时，或者在记录的详细信息页面中单击字段名称旁边的信息图标时，将显示字段的描述。
-   * **日期格式**：从以下格式中选择：
+   * **日期格式**：来自以下格式的Select：
 
      * **区域设置**：与浏览器的区域设置匹配。
      * **标准**： 05/16/2023
      * **长**：2023年5月16日
      * **欧洲**： 16/05/2023
      * **ISO**： 2023-05-16
-   * **包含时间**：如果要包含时间戳，请选择此选项。 默认情况下，该选项处于未选中状态。 保存字段后不能包含时间。
+   * **包含时间**：如果要包含时间戳，请Select此选项。 默认情况下，该选项处于未选中状态。 保存字段后不能包含时间。
 
-     从以下选项中选择：
+     Select中的以下选项：
 
      * **24hr**：例如：18:00
      * **12hr**：例如：下午6:00
@@ -812,16 +819,16 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
 
    * **名称**：字段的名称，它将显示在表或记录页中。<!--this might change and they might prepopulate it with "Created date"-->
    * **描述**：有关该字段的其他信息。 当您将鼠标悬停在表中的字段列上时，或者在记录的详细信息页面中单击字段名称旁边的信息图标时，将显示字段的描述。
-   * **日期格式**：从以下格式中选择：
+   * **日期格式**：来自以下格式的Select：
 
      * **区域设置**：与浏览器的区域设置匹配。
      * **标准**： 05/16/2023
      * **长**：2023年5月16日
      * **欧洲**： 16/05/2023
      * **ISO**： 2023-05-16
-   * **包含时间**：如果要包含时间戳，请选择此选项。 默认情况下，该选项处于未选中状态。 保存字段后不能包含时间。
+   * **包含时间**：如果要包含时间戳，请Select此选项。 默认情况下，该选项处于未选中状态。 保存字段后不能包含时间。
 
-     从以下选项中选择：
+     Select中的以下选项：
 
      * **24hr**：例如：18:00
      * **12hr**：例如：下午6:00
