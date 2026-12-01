@@ -39,7 +39,7 @@ Fusion迁移评估技能通过Adobe Workfront Fusion MCP服务器读取场景，
 
 在使用技能之前，您必须：
 
-* 使用Adobe Workfront Fusion MCP服务器将Fusion连接到AI代理平台。 有关信息，请参阅Workfront Fusion文档中的[配置Adobe Workfront Fusion MCP服务器](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/set-up-and-manage-fusion/use-fusion-mcp-server/configure-fusion-mcp-server)。
+* 使用Adobe Workfront Fusion MCP服务器将Fusion连接到AI代理平台。 有关信息，请参阅Workfront Fusion文档中的[配置Adobe Workfront Fusion MCP服务器](https://experienceleague.adobe.com/zh-hans/docs/workfront-fusion/using/set-up-and-manage-fusion/use-fusion-mcp-server/configure-fusion-mcp-server)。
 * 拥有活动的Adobe Workfront Fusion许可证并访问要审查的Fusion组织。
 * 拥有Fusion用户角色和团队角色，这些角色可授予对要审阅的方案的访问权限。
 * 有权访问支持Claude、ChatGPT或Copilot等技能的MCP兼容的人工智能代理平台。
@@ -79,7 +79,7 @@ Fusion迁移评估技能通过Adobe Workfront Fusion MCP服务器读取场景，
 
 如果您可以访问多个Fusion组织，则可以在对话期间切换组织。 要求代理列出您的组织，然后要求它切换到要审阅的组织。 例如： _切换到营销运营组织_。
 
-当您重建场景时，我们建议使用Adobe Workfront统一审查和批准连接器。 有关详细信息，请参阅Workfront Fusion文档中的[Adobe Workfront统一审阅和批准模块](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/references/apps-and-their-modules/adobe-connectors/workfront-review-and-approvals-modules)。
+当您重建场景时，我们建议使用Adobe Workfront统一审查和批准连接器。 有关详细信息，请参阅Workfront Fusion文档中的[Adobe Workfront统一审阅和批准模块](https://experienceleague.adobe.com/zh-hans/docs/workfront-fusion/using/references/apps-and-their-modules/adobe-connectors/workfront-review-and-approvals-modules)。
 
 >[!NOTE]
 >
@@ -91,7 +91,7 @@ Fusion迁移评估技能通过Adobe Workfront Fusion MCP服务器读取场景，
 
 ## 相关文章
 
-* [配置Adobe Workfront Fusion MCP服务器](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/set-up-and-manage-fusion/use-fusion-mcp-server/configure-fusion-mcp-server)
+* [配置Adobe Workfront Fusion MCP服务器](https://experienceleague.adobe.com/zh-hans/docs/workfront-fusion/using/set-up-and-manage-fusion/use-fusion-mcp-server/configure-fusion-mcp-server)
 * [在Adobe云存储上迁移到Workfront](/help/quicksilver/review-and-approve-work/workfront-storage.md)
 * [统一审查和批准概述](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/document-approvals-overview.md)
 * [统一审查和批准入门](/help/quicksilver/review-and-approve-work/get-started-with-unified-approvals.md)
