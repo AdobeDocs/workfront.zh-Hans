@@ -30,7 +30,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
 workflow-type: tm+mt
 source-wordcount: '2016'
 ht-degree: 1%
@@ -248,7 +248,7 @@ Old:
 
    ![与团队共享视图](assets/share-view-with-team-expanding-arrow-highlighted.png)
 
-1. 从下拉菜单中选择以下权限级别之一：
+1. 从下拉菜单中，Select具有以下权限级别之一：
    * 视图
    * 管理
 
@@ -258,7 +258,7 @@ Old:
 
 1. 单击&#x200B;**保存**。
 
-   您共享该视图的用户会收到有关拥有其权限的应用程序内通知和电子邮件通知。
+   您共享该视图的用户会收到有关拥有其权限的应用程序内通知和电子邮件通知。<!--<span class="preview">Shared views display in users' **Shared views** section. </span>-->
 
 1. 与他人共享复制的链接。 接收链接的用户必须是活动用户并登录到Workfront才能访问记录类型页面并在选定视图中显示该页面。
 
@@ -371,7 +371,7 @@ Old:
      ![视图访问请求的应用程序内通知](assets/in-app-notification-for-access-request-for-view.png)
 1. （视情况而定）在Workfront的通知区域中，单击应用程序内通知
 或
-在电子邮件通知中，单击&#x200B;**查看所有通知**，然后单击列表中的通知。
+在电子邮件通知中，单击**查看所有通知**，然后单击列表中的通知。
 
    显示&#x200B;**待处理访问请求**&#x200B;框。
 
@@ -379,7 +379,7 @@ Old:
 1. （可选）对于要批准其权限的用户，从用户名右侧的下拉菜单中选择以下选项之一：
    * **查看**
    * **管理**
-1. 选择要批准或拒绝权限的用户，然后单击&#x200B;**全部批准**&#x200B;或&#x200B;**全部拒绝**。
+1. Select要为其批准或拒绝权限的用户，然后单击&#x200B;**全部批准**&#x200B;或&#x200B;**全部拒绝**。
 1. 单击&#x200B;**待处理访问请求**&#x200B;左侧的左箭头，然后单击&#x200B;**保存**。
 
    如果您批准了请求，用户将添加到视图的共享框中。 请求权限的用户会收到一封电子邮件，确认其请求已被批准。<!--will they also get an in-app notification??-->

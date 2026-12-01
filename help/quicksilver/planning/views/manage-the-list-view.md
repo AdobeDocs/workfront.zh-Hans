@@ -20,7 +20,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 311e830b96b3b2529301f1b8350037928512d411
+source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
 workflow-type: tm+mt
 source-wordcount: '2096'
 ht-degree: 0%
@@ -181,6 +181,7 @@ Removed - more direct steps below:
       >[!TIP]
       >
       >视图在整个系统中共享。 如果您为一个记录类型创建项目视图，则可以在显示所连接项目的其他记录类型上查看该视图。
+      ><!--<span class="preview">You can create custom sections for your views. For more information, see [Manage record views](/help/quicksilver/planning/views/manage-record-views.md). </span>-->
 
    1. 将鼠标悬停在现有视图的名称上，然后单击&#x200B;**更多**&#x200B;菜单![更多](assets/more-menu.png)，然后单击下列选项之一：
       * **重命名**，为视图提供一个新名称
@@ -279,7 +280,7 @@ Removed - more direct steps below:
          格式设置将立即应用于列表视图。
          **设置单元格格式**&#x200B;图标旁有一个蓝点，表示该视图应用了特殊格式。
 
-   1. （可选）单击&#x200B;**分组**&#x200B;图标![分组图标](assets/grouping-icon.png)以按公用字段对列表中的项进行分组。 选择一个选项，或使用搜索栏查找字段。
+   1. （可选）单击&#x200B;**分组**&#x200B;图标![分组图标](assets/grouping-icon.png)以按公用字段对列表中的项进行分组。 Select其中一个选项，或者使用搜索栏查找字段。
 
       该字段必须是列表中的列，然后才能按其分组。 并非所有字段类型都可用于分组。
 
@@ -317,7 +318,7 @@ Removed - more direct steps below:
 
    或
 
-   选择一个或多个项目，并注意列表底部的操作栏，然后单击下列选项之一（如果可用）。
+   Select显示一个或多个项目，请注意列表底部的操作栏，然后单击以下操作之一（如果可用）。
 
    根据您从哪个区域访问列表视图，单击以下选项之一：
 

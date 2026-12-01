@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 311e830b96b3b2529301f1b8350037928512d411
+source-git-commit: d8cb4b6666f9b113ebe1b085e0045fd1090f6b8d
 workflow-type: tm+mt
-source-wordcount: '3609'
+source-wordcount: '3716'
 ht-degree: 1%
 ---
 # 使用增强列表
@@ -100,8 +100,18 @@ Adobe Workfront的某些区域提供了增强列表。 这些列表使用表格�
 | Adobe云存储上的文档 | 项目，任务，问题，项目组合，项目，模板，模板任务>文档 |
 | 方案计划<!--and initiatives-->的列表 | 主菜单>方案 |
 | 目标和进度指标清单 | <ul><li>主菜单>目标</li><li>主菜单>目标>进度指示器</li></ul> |
-
-
+<!--
+| <span class="preview">List of iterations</span> | <span class="preview">Team > Iterations</span> |
+| <span class="preview">List of risks on a project</span> | <span class="preview">Project > Risks</span> |
+| <span class="preview">List of schedules</span> | <span class="preview">Setup > Schedules</span> |
+| <span class="preview">List of group schedules</span> | <span class="preview">Setup > Groups > Group > Schedules</span> |
+| <span class="preview">List of access levels</span> | <span class="preview">Setup > Access Levels</span> |
+| <span class="preview">List of Email Templates</span> | <span class="preview">Setup > Email > Notifications > Email Templates</span> |
+| <span class="preview">List of Reminder Notifications</span> | <span class="preview">Setup > Email > Notifications > Reminder Notifications</span> |
+| <span class="preview">List of Expense Types</span> | <span class="preview">Setup > Expense Types</span> |
+| <span class="preview">List of Billing records for a project</span> | <span class="preview">Project > Billing records</span> |
+| <span class="preview">List of Milestone Paths</span> | <span class="preview">Setup > Processes > Milestone Paths</span> |
+-->
 <!--
 | List of expense types | Setup > Expense Types |
 | List of rate cards | Setup > Rate Cards |
@@ -122,11 +132,15 @@ Last, under Scenario Planner
 
 ## 将项目添加到增强列表
 
+>[!NOTE]
+>
+>并非所有增强型列表都具有本节中介绍的所有元素。
+
 根据您查看的增强列表，执行以下操作之一：
 
-1. 单击列表右上角的蓝色按钮。 此选项会打开一个对话框，您可以在其中输入信息。 数据将另存为表中的新行。
+1. 单击列表右上角的&#x200B;**新建**&#x200B;或&#x200B;**添加**&#x200B;蓝色按钮。 此选项会打开一个对话框，您可以在其中输入信息。 数据将另存为表中的新行。
 
-   或者
+   或
 
 1. 单击列表底部的&#x200B;**新行**。 此选项向表中添加一个新行。 在单元格中双击以输入信息。 每个单元格表示列表项的字段。 字段必须先存在，您才能在列表中看到它们。
 
@@ -137,10 +151,10 @@ Last, under Scenario Planner
    * 货币：必须以数字格式输入信息，该格式前面带有货币符号。
    * 日期：使用日历选择日期。
    * 日期和时间：使用日历选择日期和时间。
-   * 单选或多选下拉菜单：从下拉菜单中选择一个或多个选项。 如果列表支持此选项，则在未找到结果时，可以直接从下拉列表中创建新选项。
+   * 单选或多选下拉菜单：从下拉菜单中Select一个或多个选项。 如果列表支持此选项，则在未找到结果时，可以直接从下拉列表中创建新选项。
    * 预输入：键入现有对象的名称（例如，组或项目的名称），并从建议列表中选择名称。
    * 段落：您可以输入多行字母数字信息。
-   * 被分派人（一个或多个用户）：选择一个或多个用户作为列表项的被分派人。
+   * 被分派人（一个或多个用户）：Select一个或多个用户作为列表项的被分派人。
    * 拾色器：从选取器中选择一种颜色，或键入代码，如十六进制或RGB。
 
    Assignee、Single-select和Multi-select下拉字段支持以下键盘命令：
@@ -174,7 +188,7 @@ Last, under Scenario Planner
 
 您可以使用增强列表中的操作栏来编辑列表中的项目。 并非所有操作栏都包含相同的选项。 此外，某些列表可能不允许您选择项目，并且操作栏不可用。
 
-1. 选中增强列表中项目旁边的复选框。
+1. Select增强列表中项目旁边的复选框。
 
    操作栏显示在屏幕底部。
 
@@ -235,7 +249,7 @@ Last, under Scenario Planner
 
 1. 将鼠标悬停在该列上，然后单击向下箭头并选择&#x200B;**重命名**。
 
-   ![选择列](assets/glist-rename-or-sort-column.png)上的重命名
+   ![列](assets/glist-rename-or-sort-column.png)上的Select重命名
 
 1. 在&#x200B;**重命名**&#x200B;对话框中，在&#x200B;**自定义标签**&#x200B;字段中键入列的名称，然后单击&#x200B;**保存**。
 
@@ -327,14 +341,14 @@ Last, under Scenario Planner
 
 1. 单击&#x200B;**视图**&#x200B;下拉列表并选择现有视图以将其应用于列表
 
-   或者
+   或
 
    单击&#x200B;**新建视图**&#x200B;以创建一个视图。
 
 1. （视情况而定）若要添加新视图，请输入视图的名称，然后单击&#x200B;**创建**。
 1. （可选）隐藏、显示或重新排列列。 有关详细信息，请参阅[自定义增强列表](#customize-columns-in-an-enhanced-list)中的列。
 1. （可选）筛选列表。 有关详细信息，请参阅[增强列表](#filter-items-in-an-enhanced-list)中的筛选项。
-1. （可选）对列表中的项目进行分组。 有关详细信息，请参阅增强列表[&#128279;](#group-items-in-an-enhanced-list)中的分组项。
+1. （可选）对列表中的项目进行分组。 有关详细信息，请参阅本文中的[增强列表](#group-items-in-an-enhanced-list)中的组项目部分。
 
    对视图的更改会自动保存。 下次应用此视图时，列和筛选器设置将保持其设置方式。
 
@@ -344,13 +358,15 @@ Last, under Scenario Planner
 >
 >并非所有增强型列表都具有本节中介绍的所有元素。
 
-在&#x200B;**视图**&#x200B;下拉列表中，您可能会看到三类视图：
+在&#x200B;**视图**&#x200B;下拉列表中，您可能会看到按以下三个部分组织的视图：
 
 * **系统视图**：系统管理员分配给您的视图。 您无法共享系统视图。
 * **共享视图**：其他用户与您共享的视图。
 * **我的视图**：您创建的可与他人共享的视图。 您可以与其他用户、团队或组共享视图。
 
 共享视图时，将包含所有视图元素（列、筛选器和分组）。
+
+您还可以创建自定义分区。 有关信息，请参阅本文中的[为视图](#create-custom-sections-for-views)创建自定义分区。
 
 要共享视图：
 
@@ -379,7 +395,7 @@ Last, under Scenario Planner
 
 当您与他人共享没有编辑权限的视图时，您可以复制该视图并使用新名称保存它。 必须先更改视图，然后才能复制它。
 
-1. 在“视图”下拉列表中，将鼠标悬停在您修改了设置并要复制的&#x200B;**共享视图**&#x200B;中的视图上，单击&#x200B;**更多**&#x200B;菜单![更多菜单](assets/more-icon.png)，然后单击&#x200B;**使用首选项复制** <!--<span class="preview">or **Copy with my changes**</span>-->。
+1. 在“视图”下拉列表中，将鼠标悬停在您修改了设置并要复制的&#x200B;**共享视图**&#x200B;中的视图上，单击&#x200B;**更多**&#x200B;菜单![更多菜单](assets/more-icon.png)，然后单击&#x200B;**使用首选项复制**。
 
    系统会自动创建新视图。 复制的视图的名称遵循以下模式： `Original view name (copy)`它显示在视图的&#x200B;**我的视图**&#x200B;部分。
 
@@ -387,7 +403,78 @@ Last, under Scenario Planner
 
    >[!NOTE]
    >
-   >**带有首选项的复制** <!--<span class="preview">or **Copy with my changes**</span>-->选项仅在您对与您共享的视图进行更改后可用。
+   >仅当您对与您共享的视图进行更改时，**复制并首选项**&#x200B;选项才可用。
+
+<!--
+At release, replace "Copy a view" section above with this:
+
+### Copy a view
+
+Depending on which environment you use to copy a view, do one of the following actions, described in the next two sections. 
+
+#### Copy a view in the Production environment
+
+>[!NOTE]
+>
+>Not all enhanced lists have all the elements described in this section.
+
+When a view is shared with you to which you do not have permission to edit, you can copy the view and save it with a new name. You must first make changes to the view before you can copy it.
+
+1. In the Views dropdown, hover over the view in **Shared Views** that you modified the settings of and want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy with preferences**.
+
+   A new view is created automatically. The name of the copied view follows the pattern `Original view name (copy)`, and it displays in the **My Views** section of views.
+   
+   You are the owner of this view, and you can rename, edit, share, or delete it. If the owner of the original view removes your shared access to that view, you still have access to the view that you created by copying the shared original.
+
+   >[!NOTE]
+   >
+   >The **Copy with preferences** option is only available when you have made changes to a view that was shared with you.
+
+<div class="preview">
+
+#### Copy a view in the Preview environment
+
+>[!NOTE]
+>
+>Not all enhanced lists have all the elements described in this section.
+
+There are two ways to copy a view:
+
+* Copy a view with its original settings. This copy option is available for views that you manage, in the **My Views** section, as well as views that you do not have permission to edit, such as system views and views that were shared with you.
+
+   This option removes any settings that you changed in the view and copies the original settings.
+
+* Copy a view that you have modified. This copy option is available for views that you do not have permission to edit, such as system views and views that were shared with you.
+
+   This option copies all modifications that you have made to the view settings.
+
+To copy a view with its original settings:
+
+1. In the Views dropdown, hover over the view in **System Views**, **Shared Views**, or **My Views** that you want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy**.
+
+   A new view is created automatically. The name of the copied view follows the pattern `Original view name (copy)`, and it displays in the **My Views** section of views.
+   
+   You are the owner of this view, and you can rename, edit, share, or delete it. If the original view was shared with you and its owner removes your shared access to that view, you still have access to the view that you created by copying the original.
+
+   >[!NOTE]
+   >
+   >The **Copy** option is available on all views.
+
+To copy a view with your modifications:
+
+1. In the Views dropdown, hover over the view in **System Views** or **Shared Views** that you modified the settings of and want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy with my changes**.
+
+   A new view is created automatically. The name of the copied view follows the pattern `Original view name (copy)`, and it displays in the **My Views** section of views.
+   
+   You are the owner of this view, and you can rename, edit, share, or delete it. If the owner of the original view removes your shared access to that view, you still have access to the view that you created by copying the original.
+
+   >[!NOTE]
+   >
+   >The **Copy with my changes** option is only available when you have made changes to a system view or a view that was shared with you.
+
+</div>
+
+-->
 
 ### 重置视图
 
@@ -463,8 +550,8 @@ Last, under Scenario Planner
 
 1. 单击列表上方的&#x200B;**筛选器**。
 1. 在“筛选器”框中，单击&#x200B;**添加条件**。
-1. 选择要作为筛选依据的字段。
-1. 选择过滤器修饰符，例如“为任意”、“不为”、“早于”或“晚于”。 根据过滤依据的字段类型，修改量选项会有所不同。
+1. Select要作为筛选依据的字段。
+1. Select过滤器修饰符，例如“为任何”、“不为”、“早于”或“晚于”。 根据过滤依据的字段类型，修改量选项会有所不同。
 
    <!--
 
@@ -485,7 +572,7 @@ Last, under Scenario Planner
 
    -->
 
-1. 选择一个或多个字段值。 根据筛选依据的字段类型，系统可能会提示您从列表中选择项目、搜索该项目或使用日历选择日期范围。
+1. Select字段值。 根据筛选依据的字段类型，系统可能会提示您从列表中选择项目、搜索该项目或使用日历选择日期范围。
 
    ![在增强列表中过滤](assets/glist-filter-with-options.png)
 
@@ -526,9 +613,9 @@ Last, under Scenario Planner
 Workfront提供了有限数量的预定义分组，您无法对其进行修改。
 
 1. 单击列表上方的&#x200B;**分组**。
-1. 选择分组以组织列表。
+1. Select分组，用于整理您的列表。
 
-   ![选择分组](assets/glist-grouping-choose-a-group-by.png)
+   ![Select分组](assets/glist-grouping-choose-a-group-by.png)
 
 1. 单击&#x200B;**全部折叠**&#x200B;以显示包含所有分组的列表。 默认选项是显示展开所有分组的列表。<!--Delete this line at January release-->
 1. 应用分组后，您可以再次打开分组选项以一次折叠或展开所有分组，将分组更改为按其他字段分组，或清除所有分组。
@@ -569,7 +656,7 @@ Workfront提供了有限数量的预定义分组，您无法对其进行修改�
    >
    >排序顺序因您排序的字段类型而异。
 
-### 在增强列表中搜索
+## 在增强列表中搜索
 
 >[!NOTE]
 >
@@ -586,5 +673,50 @@ Workfront提供了有限数量的预定义分组，您无法对其进行修改�
    >[!NOTE]
    >
    >搜索将查看所有列表项中的所有列。 如果列表较长，则搜索将包含您可能需要滚动才能查看的项目。 过滤列表后，搜索仅查看当前显示的内容。
+
+## 导出增强列表
+
+>[!NOTE]
+>
+>并非所有增强型列表都具有本节中介绍的所有元素。
+
+您可以将增强型列表中的某些信息导出为.CSV或Excel文件。
+
+1. 在增强列表中，单击页面右上角的&#x200B;**导出**。
+1. Select提供以下任一选项：
+
+   * CSV
+   * XLSX
+1. 浏览到保存文件的位置，然后保存该文件。
+
+<!--
+
+<div class="preview">
+
+## Create custom sections for views
+
+>[!NOTE]
+>
+>Not all enhanced lists have all the elements described in this section.
+
+In addition to the default sections that list views are organized by, you can add custom sections.
+
+1. (Optional) From a view you created or that is shared with you, hover over the name of the view, then click the **More** menu ![More menu](assets/more-icon.png) > **Move to section** > choose a section to move the view to another section
+
+   Or
+
+   Click **New section** to create a section.
+
+   The **New section** box opens.
+1. (Conditional) In the **New section** box, add a name for the section, then click **Create**.
+
+
+   The view you selected is placed under the new section. You can move views between sections any time.
+   Sections you create are visible only to you. Other users can create their own sections.
+
+1. (Optional) Hover over the name of a section, click the **More** menu ![More menu](assets/more-icon.png), then click **Rename** to rename a section.
+
+</div>
+-->
 
 
