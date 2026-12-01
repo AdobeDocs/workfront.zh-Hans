@@ -30,7 +30,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
 workflow-type: tm+mt
 source-wordcount: '1394'
 ht-degree: 2%
@@ -234,6 +234,23 @@ Old:
   >
   >某些视图元素并非对所有视图都可用。
 
+<!--    
+<div class="preview">
+
+* Record views are organized in the following sections, by default: 
+
+    * **My views**: Views you created. 
+    * **Shared views**: Views shared with you by others. 
+    * **System views**: Views created by the system. System views are available only for list views. 
+
+    You cannot rename of modify default view sections. 
+
+* You can create custom sections for your views and move your views or the views shared with you to the custom sections. You cannot move system views to a custom view. 
+
+</div>
+-->
+
+<!--above - check for casing, right now it shows capital "V" for these sections-->
 
 ## 记录视图之间的异同
 
@@ -293,13 +310,15 @@ Old:
 
 1. 单击当前视图名称旁边的下拉图标![下拉图标](assets/drop-down-icon.png)，然后单击&#x200B;**+新建视图**。
 
-1. 从以下视图类型中选择：
+1. Select中的以下视图类型：
 
    * 表
    * 时间线
    * 日程表
 
-1. 选择视图类型，然后单击&#x200B;**创建**。 新视图将添加到下拉菜单中。
+1. 选择视图类型，然后单击&#x200B;**创建**。 新视图已添加到下拉菜单<!--<span class="preview">in the **My views** section</span>-->。
+
+   <!--<span class="preview">Shared views are listed under the **Shared views** section. </span>-->
 
    >[!TIP]
    >
@@ -312,6 +331,17 @@ Old:
 
    ![创建视图框](assets/create-view-box.png)
 
+   <!--
+    1. <span class="preview">(Optional) From a view you created or that is shared with you, hover over the name of the view, then click the **More** menu ![More menu](assets/more-menu.png) > **Move to section** > choose a section to move the view to another section</span>
+        <span class="preview">Or</span>
+        <span class="preview">Click **New section** to create a section.</span>
+        <span class="preview">The **New section** box opens.</span>
+    1. <span class="preview">(Conditional) In the **New section** box, add a name for the section, then click **Create**.</span>
+        <span class="preview">![New section box for views](assets/new-section-box-with-create-button.png)</span>
+        <span class="preview">The view you selected is placed under the new section. You can move views between sections any time.</span>
+        <span class="preview">Sections you create are visible only to you. Other users can create their own sections.</span>
+    1. <span class="preview">(Optional) Hover over the name of a section, click the **More** menu ![More menu](assets/more-menu.png), then click **Rename** to rename a section.</span>
+    -->
 1. （可选）要编辑现有视图，请单击当前视图名称右侧的下拉菜单，然后在&#x200B;**搜索**&#x200B;字段中键入视图名称，然后按键盘上的Enter键。
 
    >[!TIP]
@@ -337,7 +367,7 @@ Old:
 
    该数字是自动生成的增量。
 
-1. （视情况而定）为将在时间轴或日历视图中显示的记录选择&#x200B;**开始**&#x200B;和&#x200B;**结束日期**。
+1. （视情况而定）对于将在时间轴或日历视图中显示的记录，Select显示&#x200B;**开始**&#x200B;和&#x200B;**结束日期**。
 
    >[!NOTE]
    >

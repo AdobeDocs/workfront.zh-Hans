@@ -28,7 +28,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f826fcc29be7293fe13b40d8e55e2d412341b615
+source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
 workflow-type: tm+mt
 source-wordcount: '4376'
 ht-degree: 2%
@@ -362,7 +362,7 @@ Old:
      * 上次修改者
      * 记录 ID
    * 公式字段和查找字段具有与其字段格式对应的聚合。
-   * 聚合器显示计算屏幕上加载的所有记录（而非所有可用记录）时的结果。
+   * &#x200B;<!--column-level <span class="preview">or group-level</span>-->聚合器显示计算屏幕上加载的所有记录而不是所有可用记录时的结果。
 
 
 
