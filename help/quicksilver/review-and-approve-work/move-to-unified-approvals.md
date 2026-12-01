@@ -6,7 +6,7 @@ description: 了解当您的组织迁移到支持统一审批的Workfront版本�
 author: Courtney
 feature: System Setup and Administration, Work Management, Digital Content and Documents
 role: Admin
-source-git-commit: 4f63b6c4f4c73bedba707aed6b02c9046f9b356c
+source-git-commit: 090bfa3ad1685d5f760abd7ddb0763290a4e9304
 workflow-type: tm+mt
 source-wordcount: '396'
 ht-degree: 1%
@@ -41,7 +41,7 @@ ht-degree: 1%
 ## 准备迁移
 
 * 与最终用户共享[统一审核和批准入门](/help/quicksilver/review-and-approve-work/get-started-with-unified-approvals.md)文章。
-* 查看现有Workfront Fusion场景。 如果您使用带有校对的旧文档审批，在将团队引入Workfront云存储之前，请参阅[更新Adobe Fusion方案以进行统一审阅和审批](/help/quicksilver/review-and-approve-work/tips-tricks-troubleshooting-approvals/fusion-remediation-for-unified-approvals.md)。
+* 查看现有Workfront Fusion场景。 如果您使用带有校对的旧文档审批，在将团队引入Workfront云存储之前，请参阅[更新Adobe Fusion方案以进行统一审阅和审批](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md)。
 * 在画布功能板中设置审阅和批准功能板以替换任何旧版批准报表。 有关详细信息，请参阅[创建审核和批准仪表板](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/create-review-and-approval-dashboard.md)。
 
 

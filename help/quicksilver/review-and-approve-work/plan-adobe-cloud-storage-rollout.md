@@ -9,7 +9,7 @@ feature: System Setup and Administration, Work Management, Digital Content and D
 role: Admin
 recommendations: noDisplay, noCatalog
 exl-id: b4413742-c250-4110-9097-6d38842355a4
-source-git-commit: 2b5d95ed0a5c72062700bf026a18b8301e4be421
+source-git-commit: 090bfa3ad1685d5f760abd7ddb0763290a4e9304
 workflow-type: tm+mt
 source-wordcount: '832'
 ht-degree: 0%
@@ -72,7 +72,7 @@ Adobe云存储强制实施严格的命名规则，并且Workfront会自动重命
 
 ### 围绕Workfront Fusion规划
 
-现有的基于验证的Fusion方案将继续用于旧版项目，但不会自动用于Adobe云存储项目。 在将依赖这些方案的团队引入Adobe云存储之前，请将每个方案分类为“编辑”、“重建”或“弃用”。 有关详细信息，请参阅[更新Workfront Fusion方案以进行统一审查和批准](/help/quicksilver/review-and-approve-work/tips-tricks-troubleshooting-approvals/fusion-remediation-for-unified-approvals.md)。
+现有的基于验证的Fusion方案将继续用于旧版项目，但不会自动用于Adobe云存储项目。 在将依赖这些方案的团队引入Adobe云存储之前，请将每个方案分类为“编辑”、“重建”或“弃用”。 有关详细信息，请参阅[更新Workfront Fusion方案以进行统一审查和批准](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md)。
 
 ### 计划报告更改
 
