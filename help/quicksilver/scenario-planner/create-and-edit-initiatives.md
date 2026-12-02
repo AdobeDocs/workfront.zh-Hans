@@ -28,11 +28,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 55a9d9feae8cc1128e3427a8874414ba734dd467
 workflow-type: tm+mt
-source-wordcount: 1611
+source-wordcount: '1611'
 ht-degree: 1%
-
 ---
-
 # 在[!DNL Scenario Planner]中创建和编辑计划
 
 <!--Audited: 07/2024-->
@@ -121,7 +119,7 @@ Old:
 
 您必须先创建计划，或者另一个用户必须与您共享计划，然后才能在该计划中创建计划。 有关创建计划的信息，请参阅[在 [!DNL Scenario Planner]](../scenario-planner/create-and-edit-plans.md)中创建和编辑计划。
 
-有关什么是计划的详细信息，请参阅 [!DNL Scenario Planner][&#128279;](../scenario-planner/initiatives-overview.md)中的计划概述。
+有关什么是计划的详细信息，请参阅 [!DNL Scenario Planner]&#x200B;[&#128279;](../scenario-planner/initiatives-overview.md)中的计划概述。
 
 ## 创建计划
 
