@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: aa951653bbba2ceb5089f5533ef1391f64d10410
 workflow-type: tm+mt
-source-wordcount: '1485'
+source-wordcount: '1537'
 ht-degree: 3%
 ---
 # 审核日志概述
@@ -282,20 +282,25 @@ Business Rules仅适用于已购买Ultimate Workfront包的客户。 有关详�
 <!--Delete me October 2026-->
 
 <!--
-
-The system generates a Login Attempt audit log entry when a user does one of the following actions:
-
-* Logs in, logs out, or fails a login attempt in Workfront (in a browser and in the mobile app)
-* Logs in, logs out, or fails a login attempt in any Workfront integration (such as Workfront for Slack)
-* Logs in or logs out of the Workfront API
-
-Login Attempt Logs do not record when a Workfront administrator uses the Log In As feature.
-
+I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this is still working, so I made the note available again
 -->
+
+当用户执行以下操作之一时，系统会生成“登录尝试”审核日志条目：
+
+* 登录、注销或失败Workfront（在浏览器和移动设备应用程序中）的登录尝试
+* 在任何Workfront集成（例如，适用于Slack的Workfront）中登录、注销或登录尝试失败
+* 登录或注销Workfront API
+
+Workfront管理员使用“登录身份”功能时，不会记录登录尝试日志。
+
+<!--
+
+I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this is still working, so I made the note available again (above) and I hid this note because they said this is inaccurate: 
 
 >[!NOTE]
 >
->由于所有组织都已登记到Adobe Admin Console，因此该功能不再可用。如果需要更多信息，请咨询您的网络或IT管理员。
+>Because all organizations have been onboarded to the Adobe Admin Console, this feature is no longer available.See your network or IT administrator if you need more information.
+-->
 
 ### 优先级 {#priority}
 
