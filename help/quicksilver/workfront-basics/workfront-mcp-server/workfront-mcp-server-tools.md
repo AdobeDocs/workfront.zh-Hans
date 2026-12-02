@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: b836c42f007e31be8533e89cb0c2f3095c9ace9a
+source-git-commit: 13131dd1a22f35a1ff6700575fd3b02c1bdfcf34
 workflow-type: tm+mt
-source-wordcount: '3801'
+source-wordcount: '3627'
 ht-degree: 3%
 ---
 
@@ -369,24 +369,27 @@ https://mcp.workfront.adobe.com/mcp/v1/workfront?toolsets=core,comment-stream
 
 产品要求：所有客户
 
-### 展示板
+<!--
 
-| 标题 | 工具名称 | 作用 | 操作 |
+### Boards
+
+| Title | Tool name | What it does | Action |
 | --- | --- | --- | --- |
-| 获取讨论区 | `boards_get_board` | 在不同细节级别获取主板数据。 | 读取 |
-| 获取信息卡 | `boards_get_card` | 按展示板ID和展示板ID获取一张展示板。 | 读取 |
-| 创建信息卡 | `boards_create_card` | 在给定列中的展示板上创建新信息卡。 | 写入 |
-| 更新信息卡 | `boards_update_card` | 更新信息卡，包括标量字段、移动、存档状态、标记、成员，或将其与Workfront断开连接。 | 写入 |
-| 连接卡 | `boards_connect_card` | 创建Workfront任务或问题并将其链接到信息卡。 | 写入 |
-| 创建展示板标记 | `boards_create_board_tag` | 在展示板的标记目录中创建新标记。 | 写入 |
-| 创建清单项目 | `boards_create_checklist_item` | 将清单项目或子任务添加到信息卡。 | 写入 |
-| 更新清单项目 | `boards_update_checklist_item` | 更新清单项目的名称、描述、截止日期、状态或估计。 | 写入 |
-| 删除清单项目 | `boards_delete_checklist_item` | 从清单项目的父信息卡中删除清单项目。 | 写入 |
-| 创建列 | `boards_create_column` | 向展示板中添加新的纯列。 | 写入 |
-| 更新列 | `boards_update_column` | 重命名展示板列。 | 写入 |
-| 删除列 | `boards_delete_column` | 删除展示板列，如果需要，请先移动展示板。 | 写入 |
-| 创建展示板 | `boards_create_board` | 在工作区中创建一个新的基本展示板（可选）。 | 写入 |
+| Get board | `boards_get_board` | Fetches board data at varying detail levels. | Read |
+| Get card | `boards_get_card` | Fetches a single card by board ID and card ID. | Read |
+| Create card | `boards_create_card` | Creates a new card on a board in a given column. | Write |
+| Update card | `boards_update_card` | Updates a card, including scalar fields, moves, archive state, tags, members, or disconnecting it from Workfront. | Write |
+| Connect card | `boards_connect_card` | Creates a Workfront task or issue and links it to a card. | Write |
+| Create board tag | `boards_create_board_tag` | Creates a new tag in a board's tag catalog. | Write |
+| Create checklist item | `boards_create_checklist_item` | Adds a checklist item or subtask to a card. | Write |
+| Update checklist item | `boards_update_checklist_item` | Updates a checklist item's name, description, due date, status, or estimate. | Write |
+| Delete checklist item | `boards_delete_checklist_item` | Deletes a checklist item from its parent card. | Write |
+| Create column | `boards_create_column` | Adds a new plain column to a board. | Write |
+| Update column | `boards_update_column` | Renames a board column. | Write |
+| Delete column | `boards_delete_column` | Deletes a board column, moving cards first if needed. | Write |
+| Create board | `boards_create_board` | Creates a new basic board, optionally inside a workspace. | Write |
 
+-->
 
 ### 画布仪表板
 
