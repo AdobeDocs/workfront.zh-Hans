@@ -6,9 +6,9 @@ description: 了解有关Adobe云存储对象的主要差异，包括新的“�
 author: Courtney
 feature: System Setup and Administration, Work Management, Digital Content and Documents
 role: Admin
-source-git-commit: 090bfa3ad1685d5f760abd7ddb0763290a4e9304
+source-git-commit: cfb774ed82c0d5c0dc8fccd6e64dfd280cf82be3
 workflow-type: tm+mt
-source-wordcount: '1714'
+source-wordcount: '1744'
 ht-degree: 0%
 ---
 # Adobe云存储有什么不同之处
@@ -39,7 +39,7 @@ Adobe云存储最大的日常更改是新的“文档”区域和Frame.io查看�
 | [文档权限](#document-permissions) | 文档从链接的项目、任务或问题继承权限。 | 您无法共享或设置单个文档的权限。 您可以通过Workfront中的对象共享模式来管理所有访问权限，该模式会级联到系统生成的文档文件夹。 |
 | [对象权限映射](#object-permissions-mapping) | “管理”和“贡献”权限映射到Frame.io中的“编辑”和“共享”。 查看映射到“仅注释”。 | 您可以在Workfront中管理权限。 Manage和Contribute用户都可以在Frame.io中获得外部共享功能。 |
 | [审阅和批准查看者](#review-and-approval-viewer) | Frame.io查看器将取代Workfront校对查看器。 | 它包含所有Workfront用户，包括分配给审阅或审批的外部用户。 它支持标记、带有时间戳的注释、版本历史记录、移动设备、40多种格式以及最大500 GB的文件。 |
-| [对象命名规则](#object-naming-rules) | 适用严格的命名规则：项目组合或项目中的唯一名称、无特殊字符、无尾随句点或空格，以及255个字符的限制。 | 出现冲突时，Workfront会自动重命名对象。 审核生成新项目名称和结构的模板。 |
+| [对象命名规则](#object-naming-rules) | 适用严格的命名规则：项目组合或项目中的唯一名称、无特殊字符、无尾随句点或空格，以及255个字符的限制。 | Workfront会自动重命名项目组合和项目名称中的无效字符。 它显示程序、任务、问题和请求的错误。 审核生成新项目名称和结构的模板。 |
 | [对象可移植性](#object-portability) | 在大多数情况下，您只能在类似存储模型之间移动、复制和转换对象。 | 您可以在三个特定情况下将旧版对象转换为Adobe云存储。 在转换过程中，文档和文档文件夹不会从旧存储中移动。 |
 | [功能不可用](#capabilities-not-available-on-adobe-cloud-storage-objects) | Workfront Proof、Workfront文档查看器、收藏夹文档和请求文档不在体验中。 | 旧版对象保留这些功能。 Workfront Proof将不会获得新投资，并将在未来版本中停用。 |
 | [存储配额](#storage-quota) | 存储池将存放旧版Workfront项目和Adobe云存储项目，每个许可用户为60 GB，且无硬限制。 | 系统管理员可以在“设置”的“客户信息”页面上查看存储使用情况。 |
@@ -111,7 +111,7 @@ Adobe云存储强制实施严格的命名和结构规则，以使存储层在Ado
 | 尾随字符 | 项目、项目组合、模板、任务、问题和文档文件夹不能包含以句点或空格结尾的名称。 |
 | 名称长度限制 | 对象名称限制为255个字符。 |
 
-如果名称与这些规则冲突，Workfront会自动重命名对象以解决冲突。
+如果您在项目组合或项目名称中输入无效字符，Workfront会自动重命名名称。 如果您在项目、任务、问题或请求名称中输入无效字符，Workfront将显示错误。
 
 >[!TIP]
 >
