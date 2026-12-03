@@ -32,12 +32,14 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 4dfc527b7be90a1d9cba77bad4fa0bf79ea6f50a
 workflow-type: tm+mt
-source-wordcount: '527'
+source-wordcount: '531'
 ht-degree: 7%
 ---
 # 使用布局模板自定义固定页面
+
+{{preview-fast-release-general}}
 
 在布局模板中，您可以将希望用户始终可用的页面固定在Adobe Workfront顶部。 这些页面可以通过主菜单![主菜单图标](assets/main-menu-icon-left-nav.png)访问，也可以是功能板。
 
@@ -88,7 +90,7 @@ ht-degree: 7%
 
 1. 在出现的下拉菜单中，执行以下任一操作：
 
-   * 从以下区域中选择：
+   * Select包括以下方面：
 
      * 日程表
      * 仪表板
@@ -109,6 +111,11 @@ ht-degree: 7%
      * 用户
      * Blueprint
      * 规划中
+     * <span class="preview">自定义应用程序</span>
+
+     >[!NOTE]
+     >
+     > <span class="preview">自定义应用程序必须单独创建，然后才能作为主菜单选项使用。 有关详细信息，请参阅[使用Adobe App Builder为Workfront创建自定义应用程序](/help/quicksilver/app-builder/app-builder.md)。</span>
 
      >[!IMPORTANT]
      >
@@ -120,18 +127,21 @@ ht-degree: 7%
      >
      >* 有关Workfront Planning的信息，请参阅[Adobe Workfront Planning入门](/help/quicksilver/planning/general/planning-overview.md)。
 
-   * 单击&#x200B;**添加仪表板**
-     * 在&#x200B;<!--**Quick link name**-->**自定义名称**&#x200B;字段中键入描述性名称
-     * 在&#x200B;**添加仪表板**&#x200B;字段<!-- dropdown for existing or canvas dashboard, called "Choose a dashboard" now -->中选择仪表板
+   * 单击&#x200B;**添加仪表板**。
+     * 在&#x200B;**快速链接名称**&#x200B;字段中键入描述性名称。
+     * Select功能板类型，然后选择功能板。
      * 单击&#x200B;**添加**。
 
 1. 重复上一步以固定任何其他页面。
 
-1. （可选）若要移动图钉，请将鼠标悬停在该图钉上，然后单击该图钉名称旁边的“更多”菜单图标![更多图标](assets/more-icon.png)，然后单击&#x200B;**向左移动**&#x200B;或&#x200B;**向右移动**&#x200B;以按所选方向移动图钉，或单击&#x200B;**移动到前面**&#x200B;以将图钉移动到最左侧位置。
+1. （可选）要重命名、重新排序和删除固定页面，请执行以下操作：
 
-1. （可选）若要重命名某个图钉，请将鼠标悬停在该图钉上，单击该图钉名称旁边的“更多”菜单图标![更多图标](assets/more-icon.png)，然后单击&#x200B;**重命名图钉**。 输入新名称，然后单击&#x200B;**保存**。
+   1. 单击大头针行中的“更多”菜单图标![更多图标](assets/more-icon.png)，然后选择&#x200B;**管理大头针**。
+   1. 在&#x200B;**管理Pin**&#x200B;框中，执行以下一项或多项操作：
 
-1. （可选）若要删除pin，请将鼠标悬停在pin上，单击pin名称旁边的“更多”菜单图标![更多图标](assets/more-icon.png)，然后单击&#x200B;**删除pin**。
+      * 单击&#x200B;**编辑**&#x200B;图标可重命名固定页面。 键入新名称，然后单击复选标记图标以进行确认。
+      * 按您希望它们显示的顺序拖放固定页面。
+      * 单击&#x200B;**删除**&#x200B;图标可从列表中删除固定页面。
 
 1. 继续自定义布局模板。 您可以随时单击&#x200B;**应用**&#x200B;以保存进度。
 
