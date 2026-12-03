@@ -5,10 +5,10 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 9a7d78f5d4d248a7335e9ae53e72c42b5eb2a9f0
+source-git-commit: 08273a42d24aa68533cc5c2034a09e85e61e5627
 workflow-type: tm+mt
-source-wordcount: '2682'
-ht-degree: 2%
+source-wordcount: '2723'
+ht-degree: 1%
 ---
 
 # 2027年第一季度发行版概述
@@ -61,7 +61,7 @@ ht-degree: 2%
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">用于在批量编辑中应用高级显示逻辑的新系统首选项</a></p>
-                <p>[!BADGE Workflow Prime或更高版本]{type=Informational}</p>
+                <p>[！BADGE Workflow Prime或更高版本]{type=Informational}</p>
                 <p>现在，您可以使用系统首选项中的新设置来配置批量编辑对象时高级显示逻辑是否正常工作。</p>
             </td>
             <td><p>2026年12月3日</p></td>
@@ -71,7 +71,7 @@ ht-degree: 2%
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">将基本显示逻辑转换为高级显示逻辑</a></p>
-                <p>[!BADGE Workflow Prime或更高版本]{type=Informational}</p>
+                <p>[！BADGE Workflow Prime或更高版本]{type=Informational}</p>
                 <p>打开高级逻辑选项时，现有的基本显示逻辑会自动转换为高级显示逻辑公式。</p>
             </td>
             <td><p>2026年12月3日</p></td>
@@ -128,7 +128,7 @@ ht-degree: 2%
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">可用于Workfront Planning的环境升级</a></p>
-                <p>[!BADGE Off Schedule]{type=Neutral}</p>
+                <p>[！BADGE Off Schedule]{type=Neutral}</p>
                 <p>Workfront管理员现在可以将Workfront Planning工作区及其对象从一个环境提升到另一个环境。</p>
             </td>
             <td><p>2026年12月17日</p></td>
@@ -165,7 +165,7 @@ ht-degree: 2%
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">更改历史记录现在跟踪画布功能板对象</a></p>
-                <p>[!BADGE Off Schedule]{type=Neutral}</p>
+                <p>[！BADGE Off Schedule]{type=Neutral}</p>
                 <p>更改历史记录现在记录创建、更新或删除画布功能板或报表的人员、更改时间和更改内容。</p>
             </td>
             <td><p>2026年10月29日</p></td>
@@ -211,6 +211,24 @@ ht-degree: 2%
         </tr>
         <tr>
             <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">新增面向AI协作者的添加协作者页面</a></p>
+                <p>添加AI Collaborator时，新的“添加Collaborator”页面可组织自定义、Adobe Native和现成的协作者，并添加“触发器”区域。</p>
+            </td>
+            <td><p>2026年12月3日</p></td>
+            <td><p>2026年12月17日</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">新的现成预建AI协作者</a></p>
+                <p>现在，您可以从添加Collaborator页面中打开元数据管理器、生产专家、版本比较器和上下文摘要生成器预建AI协作者。</p>
+            </td>
+            <td><p>2026年12月3日</p></td>
+            <td><p>2026年12月17日</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
+            <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">规划日历和时间线事件现在可通过Workfront MCP服务器使用</a></p>
                 <p>您现在可以使用Workfront MCP服务器中的Planning日历工具创建和管理Workfront Planning日历、假日和自定义事件。</p>
             </td>
@@ -220,17 +238,8 @@ ht-degree: 2%
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">配置生产专家预构建AI协作器</a></p>
-                <p>管理员现在可以将Production Specialist（预建AI协作器）配置为工作代理，以生成所需各种大小的图像。</p>
-            </td>
-            <td><p>2026年12月3日</p></td>
-            <td><p>2026年12月17日</p></td>
-            <td><p>2027年1月21日</p></td>
-        </tr>
-        <tr>
-            <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">配置摄取协调器预建AI协作器</a></p>
-                <p>[!BADGE Concurrent release]{type=Neutral}</p>
+                <p>[！BADGE Concurrent release]{type=Neutral}</p>
                 <p>管理员现在可以将引入协调器（预建的AI协作器）配置为工作代理，以检查问题中是否缺少信息、信息不明确或信息不一致。</p>
             </td>
             <td><p>2026年11月12日</p></td>
@@ -240,7 +249,7 @@ ht-degree: 2%
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">使用Writer行动手册创建工作代理</a></p>
-                <p>[!BADGE Concurrent release]{type=Neutral}</p>
+                <p>[！BADGE Concurrent release]{type=Neutral}</p>
                 <p>您现在可以使用Writer行动手册创建工作代理。</p>
             </td>
             <td><p>2026年11月12日</p></td>
@@ -250,7 +259,7 @@ ht-degree: 2%
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">工作代理：Adobe本机支持</a></p>
-                <p>[!BADGE Concurrent release]{type=Neutral}</p>
+                <p>[！BADGE Concurrent release]{type=Neutral}</p>
                 <p>您现在可以创建使用CX Enterprise Coworker collaborator（由CX Enterprise Coworker Agent Orchestrator提供支持的Adobe代理）的工作代理，而无需配置外部平台或输入外部凭据。</p>
             </td>
             <td><p>2026年11月12日</p></td>
@@ -302,8 +311,8 @@ ht-degree: 2%
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">Adobe Cloud Drive v1.2.0中的新增功能</a></p>
-                <p>[!BADGE Concurrent release]{type=Neutral}</p>
-                <p>[!BADGE Workflow Ultimate]{type=Informational}</p>
+                <p>[！BADGE Concurrent release]{type=Neutral}</p>
+                <p>[！BADGE Workflow Ultimate]{type=Informational}</p>
                 <p>Adobe Cloud Drive v1.2.0中引入了直接上传、暂停和恢复同步、版本历史记录、本地存储管理、同步活动和在Workfront中打开。</p>
             </td>
             <td><p>2026年11月25日</p></td>
@@ -430,7 +439,7 @@ ht-degree: 2%
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-projects.md">不可用状态指南</a></p>
-                <p>[!BADGE Off Schedule]{type=Neutral}</p>
+                <p>[！BADGE Off Schedule]{type=Neutral}</p>
                 <p>当保存的问题、任务或项目状态不可用时，现在会出现一条警告，说明原因并显示保存的状态代码。</p>
             </td>
             <td><p>2026年11月4</p></td>
@@ -693,7 +702,7 @@ ht-degree: 2%
 
 * 将基础框架(Electron)更新到在Chrome版本156上运行的最新版本，以提高性能和安全性。
 
-有关下载和更新桌面验证查看器的信息，请参阅[更新桌面验证查看器](https://experienceleague.adobe.com/zh-hans/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer)。
+有关下载和更新桌面验证查看器的信息，请参阅[更新桌面验证查看器](https://experienceleague.adobe.com/en/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer)。
 
 ## 公告
 
@@ -735,14 +744,14 @@ Workfront Planning现在包括创意空间，这是一个协作区域，团队�
 
 作为报告中的替换，您可以使用建议的文本模式代码（根据需要使用`costRates`或`billingRates`）：
 
-    &grave;&grave;
+    ``
     displayname=Test
     listdelimiter=&lt;br>
     listmethod=nested(costRates)。lists
     type=iterate
     valueexpression=CONCAT({startDate}，&quot; - &quot;，{endDate}，&quot;： &quot;，{value})
     valueformat=HTML
-    &grave;&grave;
+    ``
 
 有关工作角色费率的信息，请参阅[创建和管理工作角色](/help/quicksilver/administration-and-setup/set-up-workfront/organizational-setup/create-manage-job-roles.md)。
 
@@ -750,10 +759,10 @@ Workfront Planning现在包括创意空间，这是一个协作区域，团队�
 
 ### Workfront Maintenance Updates
 
-For information about the maintenance updates made during the First Quarter 2027 release, see [Workfront Maintenance Updates](https://experienceleague.adobe.com/docs/workfront-known-issues/releases/current-updates.html?lang=zh-Hans).
+For information about the maintenance updates made during the First Quarter 2027 release, see [Workfront Maintenance Updates](https://experienceleague.adobe.com/docs/workfront-known-issues/releases/current-updates.html).
 
 -->
 
 ### 培训更新
 
-浏览每个Adobe Workfront产品版本的学习计划、学习路径、视频和指南的最新更新。 有关详细信息，请参阅[Workfront教程页面](https://experienceleague.adobe.com/docs/workfront-learn/tutorials-workfront/home.html?lang=zh-Hans)的“新增功能”部分。
+浏览每个Adobe Workfront产品版本的学习计划、学习路径、视频和指南的最新更新。 有关详细信息，请参阅[Workfront教程页面](https://experienceleague.adobe.com/docs/workfront-learn/tutorials-workfront/home.html)的“新增功能”部分。
