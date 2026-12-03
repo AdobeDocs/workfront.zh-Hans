@@ -38,9 +38,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4ee702aeded88e330ec456a0e6b5cf1813bfb64e
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '2873'
+source-wordcount: '2953'
 ht-degree: 1%
 ---
 # 创建并提交请求
@@ -51,6 +51,10 @@ ht-degree: 1%
 <p>(NOTE: Linked to the UI - do not change/ remove; THIS IS NOW SPLIT IN THREE ARTICLES>> MAKE SURE THE TRANSITION TO THE OTHER TWO IS CLEAR SINCE THIS IS LINKED TO UI)</p>
 <p>(NOTE: this article is linked from Submitting Workfront Requests from Salesforce) </p>
 -->
+
+<span class="preview">此页面上高亮显示的信息引用了尚未公开的功能。 它仅在“预览”环境中对所有客户可用。 在发布到“预览”版之后，启用了“快速发布”的客户的生产环境中每月还会提供相同的功能。</span>
+
+<span class="preview">有关快速发布的信息，请参阅[为您的组织启用或禁用快速发布](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)。</span>
 
 在Adobe Workfront中，计划工作由项目和任务表示。 但是，您可能是在这样一种环境中工作：随时都可能以请求形式进行非计划工作。 Workfront通过使用请求队列提供了一个工作流来适应这种类型的环境。
 
@@ -158,7 +162,7 @@ Workfront管理员必须创建请求队列的以下组件：
 
 {{step1-to-requests}}
 
-1. （可选且视情况而定）选择屏幕右上角的&#x200B;**切换到新体验**&#x200B;设置。
+1. （可选且有条件）Select屏幕右上角的&#x200B;**切换到新体验**&#x200B;设置。
 
 1. （视情况而定）如果您使用的是旧版请求体验，请单击页面右上角的&#x200B;**新请求**。
 
@@ -169,13 +173,17 @@ Workfront管理员必须创建请求队列的以下组件：
 
    将打开&#x200B;**新请求**&#x200B;框。
 
-1. （视情况而定）如果您已切换到新Experience，请选择一个Workfront请求队列路径或表单，或者单击搜索栏。
+1. （视情况而定）如果您切换到新体验，请执行以下操作之一：
 
-   单击搜索栏时，会显示一个下拉列表，其中首先显示最近使用的队列和表单。 从列表中选择一个队列，或开始键入并在队列或表单出现时将其选定。
+   * Select Workfront请求队列路径或表单之一
+   * 单击页面顶部的对话框
+   * <span class="preview">在“预览”环境中，单击对话框中的&#x200B;**请求**。</span>
 
-   >[!TIP]
-   >
-   >该列表包括Workfront请求队列和Workfront Planning请求表单
+     单击对话框时，会显示一个下拉列表，其中首先显示最近使用的队列和表单。 从列表中Select一个队列，或开始键入并选择出现时的队列或表单。
+
+     >[!TIP]
+     >
+     >该列表包括Workfront请求队列和Workfront Planning请求表单。
 
 1. （视情况而定）如果切换到新体验，请选择主题组和队列主题并继续更新表单。
 
@@ -234,7 +242,7 @@ Workfront管理员必须创建请求队列的以下组件：
 
 1. 在&#x200B;**新请求**&#x200B;表单中，执行以下操作之一：
 
-   * （视情况而定）从“请求类型”字段下显示的通知消息中选择可用的草稿。
+   * （视情况而定）Select请求类型字段下显示的通知消息中的可用草稿。
 
      仅当之前保存了草稿而未提交时，此区域才会显示。
 

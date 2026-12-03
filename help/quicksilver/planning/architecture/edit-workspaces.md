@@ -30,18 +30,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 578d30796b90bde9123847cc231e1a7948de4d52
 workflow-type: tm+mt
-source-wordcount: '819'
-ht-degree: 1%
+source-wordcount: '952'
+ht-degree: 0%
 ---
 # 编辑工作区
 
-<!--
-<span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">此页面上的信息引用了尚未公开的功能。 它仅在“预览”环境中对所有客户可用。 在发布到“预览”版之后，启用了“快速发布”的客户的生产环境中每月还会提供相同的功能。</span>
+
+<span class="preview">有关快速发布的信息，请参阅[为您的组织启用或禁用快速发布](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)。</span>
+
 
 
 {{planning-important-intro}}
@@ -185,6 +185,12 @@ Old:
    >无法在&#x200B;**示例工作区**&#x200B;选项卡上编辑工作区。 我们建议使用多工作区模板捆绑包来创建与“示例工作区”选项卡上工作区类似的工作区，并编辑您自己的工作区。 有关信息，请参阅[创建工作区](/help/quicksilver/planning/architecture/create-workspaces.md)。
 1. （可选）单击&#x200B;**显示全部**&#x200B;以显示其他工作区。 仅当您拥有两行以上的工作区信息卡时，才会显示&#x200B;**显示所有**&#x200B;链接。
 1. （可选） ClicK **显示更少**&#x200B;以限制屏幕上显示的工作区数。
+1. <span class="preview">（可选且有条件）在&#x200B;**工作区**&#x200B;选项卡上，将鼠标悬停在工作区卡片上，单击&#x200B;**更多**&#x200B;菜单，然后单击&#x200B;**固定**。</span>
+
+   <span class="preview">工作区已固定到选项卡顶部。 所有其他工作区按字母顺序显示在固定工作区之后。</span>
+
+1. <span class="preview">（可选且有条件）单击固定工作区或&#x200B;**更多**&#x200B;菜单上的&#x200B;**固定**&#x200B;图标![](assets/pin-icon.png)，然后单击&#x200B;**取消固定**&#x200B;以从选项卡顶部的固定工作区区域删除工作区。</span>
+
 1. 要编辑工作区，请执行下列操作之一：
 
    * 将鼠标悬停在工作区信息卡上，然后单击该信息卡右上角的&#x200B;**更多**&#x200B;菜单![更多](assets/more-menu.png)
@@ -210,7 +216,7 @@ Old:
 
    * 添加工作区的名称。<!--did they add a label for this field?-->
    * **描述**：添加有关工作区的信息。
-   * 选择要与工作区关联的图标。
+   * Select用于与工作区关联的图标。
 
 1. 单击&#x200B;**保存**&#x200B;以关闭“编辑工作区”框并应用更改。
 
@@ -227,7 +233,7 @@ Old:
 1. （可选）要删除工作区部分，请执行以下操作：
 
    1. 将鼠标悬停在节名称上，然后单击&#x200B;**更多**&#x200B;菜单![更多菜单](assets/more-menu.png)，然后单击&#x200B;**删除**。<!--add screen shot when UI is final?-->
-   1. 选择新分区以将所有记录类型移动到该分区，然后单击&#x200B;**删除**。<!--check the button name; logged a bug to change it to "Delete" from "Delete section".-->
+   1. Select新分区以将所有记录类型移动到该分区，然后单击&#x200B;**删除**。<!--check the button name; logged a bug to change it to "Delete" from "Delete section".-->
 
       所有记录类型都将移到选择部分，并删除该部分。
 

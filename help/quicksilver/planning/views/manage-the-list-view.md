@@ -20,9 +20,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '2096'
+source-wordcount: '2189'
 ht-degree: 0%
 ---
 
@@ -127,6 +127,10 @@ although list views in Planning are very similar to Workfront enhanced lists, ke
 
 ## 管理列表视图 {#manage-a-list-view}
 
+>[!NOTE]
+>
+>并非使用列表视图显示的所有区域都具有本节中介绍的所有元素。
+
 Workfront Planning列表视图类似于Workfront的增强列表。 在Workfront Planning中，增强型视图中的大多数元素也存在于列表视图中。
 
 有关详细信息，请参阅[使用增强列表](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md)。
@@ -181,14 +185,17 @@ Removed - more direct steps below:
       >[!TIP]
       >
       >视图在整个系统中共享。 如果您为一个记录类型创建项目视图，则可以在显示所连接项目的其他记录类型上查看该视图。
-      ><!--<span class="preview">You can create custom sections for your views. For more information, see [Manage record views](/help/quicksilver/planning/views/manage-record-views.md). </span>-->
+      ><span class="preview">您可以为视图创建自定义分区。 有关详细信息，请参阅[管理记录视图](/help/quicksilver/planning/views/manage-record-views.md)。</span>
 
-   1. 将鼠标悬停在现有视图的名称上，然后单击&#x200B;**更多**&#x200B;菜单![更多](assets/more-menu.png)，然后单击下列选项之一：
-      * **重命名**，为视图提供一个新名称
-      * **共享**，以与他人共享视图。 当有人与您共享视图时，该视图将显示在“视图”下拉菜单的&#x200B;**共享视图**&#x200B;区域中。
-      * **删除**，以删除该视图。
-      * **使用首选项复制** <span class="preview"><!--or **Copy with my changes**</span>-->，以使用您所做的更改复制视图，而不是复制与您共享的原始视图。 这仅在“系统视图”和“共享视图”中可用。
-        <!--* <span class="preview">**Copy**, to copy the view</span>-->
+   1. 将鼠标悬停在现有视图的名称上，然后单击&#x200B;**更多**&#x200B;菜单![更多菜单](assets/more-menu.png)，然后，根据您访问的视图类型，单击下列选项之一：
+      * **重命名**，为视图提供一个新名称。 这仅适用于&#x200B;**我的视图**。
+      * **共享**，以与他人共享视图。 当有人与您共享视图时，该视图将显示在“视图”下拉菜单的&#x200B;**共享视图**&#x200B;区域中。 可用于&#x200B;**我的视图**&#x200B;和&#x200B;**共享视图**。
+      * **删除**，以删除该视图。 不适用于&#x200B;**系统视图**。
+      * <span class="preview">**复制**，以复制视图。</span>
+      * **使用首选项复制** <span class="preview">或&#x200B;**使用我的更改复制**</span>，以使用您所做的更改复制视图，而不是复制与您共享的原始视图。 这仅适用于&#x200B;**系统视图**&#x200B;和&#x200B;**共享视图**。
+      * <span class="preview">移动到分区以将视图移动到您创建的现有分区或新分区。 有关详细信息，请参阅[管理记录视图](/help/quicksilver/planning/views/manage-record-views.md)。</span>
+
+
 
       >[!NOTE]
       >

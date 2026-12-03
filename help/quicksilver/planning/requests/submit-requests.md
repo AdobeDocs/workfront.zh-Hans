@@ -32,9 +32,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf5e862df3570b568d7eb03cbf9b44674cff19ed
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '3288'
+source-wordcount: '3300'
 ht-degree: 1%
 ---
 # 提交Adobe Workfront Planning请求以创建记录
@@ -185,8 +185,8 @@ Not sure how to change the request status, but dev also said: Changing the names
 
 {{step1-to-requests}}
 
-1. 打开屏幕右上角的&#x200B;**使用新体验**&#x200B;设置。
-启用此设置后，Workfront计划请求表单将在Workfront的&#x200B;**请求**&#x200B;区域中可用。
+1. 打开屏幕右上角的&#x200B;**使用新体验**设置。
+启用此设置后，Workfront计划请求表单将在Workfront的**请求**&#x200B;区域中可用。
 
    >[!TIP]
    >
@@ -197,8 +197,12 @@ Not sure how to change the request status, but dev also said: Changing the names
    >
    >* 您有权查看至少一个工作区。
 
-1. 单击&#x200B;**您要提交什么请求？** 栏打开请求表单列表。
-1. 从列表中选择一个请求表单，或开始键入请求表单名称，然后在此表单出现在列表中时将其选定。
+1. 单击&#x200B;**您要提交什么请求？** 用于打开请求表单列表的对话框
+
+   或
+
+   <span class="preview">在预览环境中，单击对话框中的&#x200B;**请求**。</span>
+1. 从列表中Select请求表单，或开始键入请求表单名称，然后在此表单出现在列表中时将其选定。
 
    此时将打开一个窗口，其中顶部显示请求表单名称。
 

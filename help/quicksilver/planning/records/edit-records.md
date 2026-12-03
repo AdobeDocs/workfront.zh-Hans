@@ -30,18 +30,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '3191'
+source-wordcount: '3314'
 ht-degree: 0%
 ---
 # 编辑记录
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">此页面上高亮显示的信息引用了尚未公开的功能。 它仅在“预览”环境中对所有客户可用。 在发布到“预览”版之后，启用了“快速发布”的客户的生产环境中每月还会提供相同的功能。</span>
+
+<span class="preview">有关快速发布的信息，请参阅[为您的组织启用或禁用快速发布](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)。</span>
+
 
 {{planning-important-intro}}
 
@@ -191,13 +191,17 @@ Old:
   * [在记录类型的日历视图中编辑记录](#edit-a-record-in-the-calendar-view-of-a-record-type)
   * [在记录类型的时间线视图中编辑记录](#edit-a-record-in-the-timeline-view-of-a-record-type)
 
-<!--
 <div class="preview">
 
-* Single-line text and number fields can be set to have unique values. Any duplicate values are highlighted with a warning. For information, see [Create fields](/help/quicksilver/planning/fields/create-fields.md). 
+* 单行文本和数字字段可以设置为具有唯一值。 任何重复的值都会以警告突出显示，并且不会保存。
+
+  空值将被忽略。
+
+  重复项不会在记录的详细信息页面中突出显示。
+
+  有关信息，请参阅[创建字段](/help/quicksilver/planning/fields/create-fields.md)。
 
 </div>
--->
 
 ## 编辑记录
 
@@ -249,8 +253,6 @@ Old:
 
 1. 单击记录行内部以开始编辑有关内联记录的信息。
 
-   ![使用格式化表格视图编辑记录段落字段](assets/edit-record-paragraph-field-with-formatting-table-view.png)
-
    >[!TIP]
    >
    >  您无法编辑以下字段的信息，因为它们是只读的，Workfront会自动更新它们：
@@ -267,13 +269,11 @@ Old:
    * 添加项目符号列表
    * 添加编号列表
 
-   <!--update screen shot at release of new rich test box and move it below the next step-->
-
    ![段落字段上的富文本工具栏](assets/rich-text-toolbar-on-paragraph-field.png)
 
-   <!--
-    1. <span class="preview">(Optional) Click the **Expand** icon ![Expand icon](assets/expand-icon.png) in the upper-right corner of the rich-text editing box to enlarge it, add your changes, then click **Save**.</span>
-    -->
+
+1. <span class="preview">（可选）单击富文本编辑框右上角的&#x200B;**展开编辑器**&#x200B;图标![展开图标](assets/expand-icon.png)以将其放大、添加更改，然后单击&#x200B;**保存**。</span>
+
 
 1. （可选）双击连接的记录字段以将连接的记录或对象添加到另一记录。 有关详细信息，请参阅[连接记录](/help/quicksilver/planning/records/connect-records.md)。
 1. 按键盘上的&#x200B;**Enter**&#x200B;键或单击行外以保存更改。 更改将自动保存。 **已保存**&#x200B;指示器短暂显示在表格视图的右上角，表示已保存更改。
@@ -409,7 +409,7 @@ Old:
    >  * 以下类型的字段：“创建者”、“创建日期”、“上次修改者”、“上次修改日期”和“公式”字段。
 
 1. （可选）单击记录名称左侧的颜色圆圈以更改记录颜色。
-在创建记录时，会自动为其分配颜色。 单击&#x200B;**色板**&#x200B;或&#x200B;**自定义**&#x200B;以选择新颜色。
+在创建记录时，会自动为其分配颜色。 单击**色板**&#x200B;或&#x200B;**自定义**&#x200B;以选择新颜色。
 
 1. （可选）单击&#x200B;**添加封面**&#x200B;以将封面图像添加到记录。 有关详细信息，请参阅[将封面图像添加到记录](/help/quicksilver/planning/records/add-a-cover-image-to-a-record.md)。
 
@@ -425,7 +425,7 @@ Old:
 
    ![实时指示器扩展记录预览框](assets/real-time-indicator-expanded-record-preview-box.png)
 
-1. （可选）单击记录详细信息页面![&#128279;](assets/export-icon-in-record-details-page.png)中的&#x200B;**导出**&#x200B;菜单导出图标以导出记录详细信息。 有关信息，请参阅[导出记录的详细信息](/help/quicksilver/planning/records/export-the-record-page.md)。
+1. （可选）单击记录详细信息页面](assets/export-icon-in-record-details-page.png)中的&#x200B;**导出**&#x200B;菜单![导出图标以导出记录详细信息。 有关信息，请参阅[导出记录的详细信息](/help/quicksilver/planning/records/export-the-record-page.md)。
 
 1. （可选）单击记录预览右上角的&#x200B;**在新标签中打开**&#x200B;图标![在新标签中打开详细信息](assets/open-details-in-a-new-tab-icon.png) <!--check the icon; they are changing it-->以在新标签中打开记录页面。 继续编辑记录，如本文中[从记录的页面](#edit-a-record-from-the-records-page)部分编辑记录中所述。
 
@@ -468,7 +468,7 @@ Old:
 
 1. （可选）单击显示任何字段右侧的信息图标以查看字段的说明。
 1. （可选）单击记录名称左侧的颜色圆圈以更改记录颜色。
-在创建记录时，会自动为其分配颜色。 单击&#x200B;**色板**&#x200B;或&#x200B;**自定义**&#x200B;以选择新颜色。
+在创建记录时，会自动为其分配颜色。 单击**色板**&#x200B;或&#x200B;**自定义**&#x200B;以选择新颜色。
 
    ![记录详细信息框的拾色器框](assets/color-picker-box-for-record-color-in-details-page.png)
 
@@ -494,7 +494,7 @@ Old:
 
    ![实时指示器扩展记录预览框](assets/real-time-indicator-expanded-record-preview-box.png)
 
-1. （可选）单击记录详细信息页面![&#128279;](assets/export-icon-in-record-details-page.png)中的&#x200B;**导出**&#x200B;菜单导出图标以导出记录详细信息。 有关信息，请参阅[导出记录的详细信息](/help/quicksilver/planning/records/export-the-record-page.md)。
+1. （可选）单击记录详细信息页面](assets/export-icon-in-record-details-page.png)中的&#x200B;**导出**&#x200B;菜单![导出图标以导出记录详细信息。 有关信息，请参阅[导出记录的详细信息](/help/quicksilver/planning/records/export-the-record-page.md)。
 
 
 ## 在Planning部分中编辑来自Workfront对象的记录

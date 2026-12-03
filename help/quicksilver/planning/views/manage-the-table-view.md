@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '4376'
+source-wordcount: '4450'
 ht-degree: 2%
 ---
 # 管理表视图
@@ -236,7 +236,7 @@ Old:
 
 在一个表格视图中最多可添加500个字段（或列）。
 
-1. 转到记录类型页面并单击表视图选项卡，或单击&#x200B;**+视图**&#x200B;以添加新视图，然后选择&#x200B;**表**。
+1. 转到记录类型页面，从“视图”下拉菜单中单击表视图名称，或添加新视图，然后选择&#x200B;**表**。
 
 1. 开始添加字段（或列），如[创建字段](/help/quicksilver/planning/fields/create-fields.md)一文中所述。
 
@@ -328,7 +328,7 @@ Old:
 
 1. （视情况而定）根据您查看的字段类型，执行以下操作之一；
 
-   * 对于数字、货币、百分比和公式字段（采用这些字段类型的任意格式），请展开列<!--<span class="preview">or at the bottom of a grouping</span>-->底部的聚合器下拉菜单，然后从以下选项中选择：
+   * 对于数字、货币、百分比和公式字段（采用这些字段类型的任意格式），展开列底部的聚合器下拉菜单，然后从以下选项中进行选择：
 
      * **SUM**：显示列中所有单元格的总数。
      * **MIN**：显示列中所有单元格的最小值。
@@ -362,7 +362,8 @@ Old:
      * 上次修改者
      * 记录 ID
    * 公式字段和查找字段具有与其字段格式对应的聚合。
-   * &#x200B;<!--column-level <span class="preview">or group-level</span>-->聚合器显示计算屏幕上加载的所有记录而不是所有可用记录时的结果。
+   * <span class="preview">在列底部应用聚合器后，如果应用了分组，则聚合器将应用于整个列值（在表底部）和每个分组的底部。</span>
+   * 列级别<span class="preview">或组级别</span>聚合器显示计算屏幕上加载的所有记录（而非所有可用记录）时的结果。
 
 
 
@@ -648,7 +649,7 @@ FROM LISA: This is the old section. I commented it out vs deleting.
 
 * 可以在表格视图和时间线视图中应用分组。 表格视图的分组独立于相同记录类型的时间线视图中的分组。
 * 您可以在视图中应用3个级别的分组。 这些记录按您选择的分组顺序分组。
-&lt;！—！—**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;*** *在使用API时，您最多可以应用4个级别的分组。  — 暂时查看此项**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**—>
+&lt;！—！—*************** *在使用API时，您最多可以应用4个级别的分组。  — 暂时查看此项******************—>
 * 这些分组对于您选择的视图是唯一的。 同一记录类型的两个表视图可以应用不同的分组。 查看同一表格视图的两个用户会看到当前应用的相同分组。
 * 不能为表视图命名您构建的分组。
 * 删除分组会将其从与您访问相同记录类型以及显示与您相同视图的任何人中删除。
@@ -675,13 +676,12 @@ FROM LISA: This is the old section. I commented it out vs deleting.
 
    该分组将自动应用于表，并且记录显示在分组分离行下。
 
-   <!--
-    <div class="preview">
+   <div class="preview">
 
-    500 records display by default. There might be more records that belong to the visible groupings that are not uploaded by default. Continue to scroll to upload all records. 
+   默认情况下显示500条记录。 可能有更多记录属于默认未上传的可见分组。 继续滚动以上传所有记录。
 
-    </div>
-    -->
+   </div>
+
 
 1. （可选）单击&#x200B;**添加条件**&#x200B;并重复上述步骤以添加最多3个分组。
 

@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '466'
+source-wordcount: '470'
 ht-degree: 2%
 ---
 # 从表视图中导出记录
@@ -172,10 +172,10 @@ Old:
 
 要从表格视图或记录类型导出信息，请执行以下操作：
 
-1. 转到记录类型页面，然后单击表格视图选项卡。
+1. 转到记录类型页面，然后在视图下拉菜单中单击表视图。
 1. 执行下列操作之一：
 
-   * 将鼠标悬停在表视图选项卡的名称上，然后单击视图名称右侧的&#x200B;**更多**&#x200B;菜单![更多菜单](assets/more-menu.png)，然后单击&#x200B;**导出**。
+   * 将鼠标悬停在表视图名称上，然后单击视图名称右侧的&#x200B;**更多**&#x200B;菜单![更多菜单](assets/more-menu.png)，然后单击&#x200B;**导出**。
 
    视图上的![更多菜单](assets/view-more-menu-with-duplicate-option.png)
 
@@ -183,7 +183,7 @@ Old:
 
    ![具有记录类型和视图共享选项的“共享”按钮](assets/share-button-with-record-type-and-view-sharing-options.png)
 
-1. 选择以下格式之一：
+1. Select具有以下格式之一：
 
    * **Excel**
    * **CSV**
