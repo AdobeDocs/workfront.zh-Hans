@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '309'
+source-wordcount: '306'
 ht-degree: 2%
 ---
 # 复制记录视图
@@ -178,4 +178,4 @@ Old:
 
    带有选项的视图上的![更多菜单](assets/more-menu-for-views-expanded-with-delete-option.png)
 
-   视图重复，新视图的名称遵循以下模式： `Original view's name (Copy)`。 新的视图选项卡将显示在所有视图选项卡的末尾。
+   视图重复，新视图的名称遵循以下模式： `Original view's name (Copy)`。 新视图显示在&#x200B;<span class="preview">**我的视图**&#x200B;部分</span>中。

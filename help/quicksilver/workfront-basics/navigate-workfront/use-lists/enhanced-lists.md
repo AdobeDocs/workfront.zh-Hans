@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d8cb4b6666f9b113ebe1b085e0045fd1090f6b8d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '3716'
+source-wordcount: '4290'
 ht-degree: 1%
 ---
 # 使用增强列表
@@ -366,7 +366,7 @@ Last, under Scenario Planner
 
 共享视图时，将包含所有视图元素（列、筛选器和分组）。
 
-您还可以创建自定义分区。 有关信息，请参阅本文中的[为视图](#create-custom-sections-for-views)创建自定义分区。
+<span class="preview">您还可以创建自定义分区。 有关信息，请参阅本文中的[为视图](#create-custom-sections-for-views)创建自定义分区。</span>
 
 要共享视图：
 
@@ -389,15 +389,19 @@ Last, under Scenario Planner
 
 ### 复制视图
 
+根据用于复制视图的环境，执行下列操作之一，如下两节所述。
+
+#### 在生产环境中复制视图
+
 >[!NOTE]
 >
 >并非所有增强型列表都具有本节中介绍的所有元素。
 
 当您与他人共享没有编辑权限的视图时，您可以复制该视图并使用新名称保存它。 必须先更改视图，然后才能复制它。
 
-1. 在“视图”下拉列表中，将鼠标悬停在您修改了设置并要复制的&#x200B;**共享视图**&#x200B;中的视图上，单击&#x200B;**更多**&#x200B;菜单![更多菜单](assets/more-icon.png)，然后单击&#x200B;**使用首选项复制**。
+1. 在“视图”下拉列表中，将鼠标悬停在您修改了设置并想要复制的&#x200B;**共享视图**&#x200B;中的视图上，单击&#x200B;**更多**&#x200B;菜单![更多菜单](assets/more-icon.png)，然后单击&#x200B;**使用首选项复制**。
 
-   系统会自动创建新视图。 复制的视图的名称遵循以下模式： `Original view name (copy)`它显示在视图的&#x200B;**我的视图**&#x200B;部分。
+   系统会自动创建新视图。 复制的视图的名称遵循模式`Original view name (copy)`，并显示在视图的&#x200B;**我的视图**&#x200B;部分。
 
    您是此视图的所有者，可以重命名、编辑、共享或删除此视图。 如果原始视图的所有者删除了您对该视图的共享访问权限，则您仍有权访问通过复制共享原始视图而创建的视图。
 
@@ -405,14 +409,53 @@ Last, under Scenario Planner
    >
    >仅当您对与您共享的视图进行更改时，**复制并首选项**&#x200B;选项才可用。
 
+<div class="preview">
+
+#### 在预览环境中复制视图
+
+>[!NOTE]
+>
+>并非所有增强型列表都具有本节中介绍的所有元素。
+
+复制视图的方法有两种：
+
+* 复制具有原始设置的视图。 此复制选项适用于您在&#x200B;**我的视图**&#x200B;部分中管理的视图以及您无权编辑的视图，例如系统视图和与您共享的视图。
+
+  此选项会删除您在视图中更改的任何设置，并复制原始设置。
+
+* 复制已修改的视图。 此复制选项适用于您无权编辑的视图，例如系统视图和与您共享的视图。
+
+  此选项会复制您对视图设置所做的所有修改。
+
+要复制具有原始设置的视图，请执行以下操作：
+
+1. 在“视图”下拉列表中，将鼠标悬停在要复制的&#x200B;**系统视图**、**共享视图**&#x200B;或&#x200B;**我的视图**&#x200B;中的视图上，单击&#x200B;**更多**&#x200B;菜单![更多菜单](assets/more-icon.png)，然后单击&#x200B;**复制**。
+
+   系统会自动创建新视图。 复制的视图的名称遵循模式`Original view name (copy)`，并显示在视图的&#x200B;**我的视图**&#x200B;部分。
+
+   您是此视图的所有者，可以重命名、编辑、共享或删除此视图。 如果原始视图已与您共享，并且其所有者移除了您对该视图的共享访问权限，则您仍有权访问通过复制原始视图而创建的视图。
+
+   >[!NOTE]
+   >
+   >**复制**&#x200B;选项在所有视图中均可用。
+
+要复制包含您修改的视图，请执行以下操作：
+
+1. 在“视图”下拉菜单中，将鼠标悬停在您修改了设置并要复制的&#x200B;**系统视图**&#x200B;或&#x200B;**共享视图**&#x200B;中的视图上，单击&#x200B;**更多**&#x200B;菜单![更多菜单](assets/more-icon.png)，然后单击&#x200B;**复制我的更改**。
+
+   系统会自动创建新视图。 复制的视图的名称遵循模式`Original view name (copy)`，并显示在视图的&#x200B;**我的视图**&#x200B;部分。
+
+   您是此视图的所有者，可以重命名、编辑、共享或删除此视图。 如果原始视图的所有者删除您对该视图的共享访问权限，则您仍可以访问通过复制原始视图创建的视图。
+
+   >[!NOTE]
+   >
+   >仅当您对系统视图或与您共享的视图进行更改时，**复制我的更改**&#x200B;选项才可用。
+
+</div>
+
 <!--
-At release, replace "Copy a view" section above with this:
-
+Old info - replaced - Dec 3, 2026: 
 ### Copy a view
-
-Depending on which environment you use to copy a view, do one of the following actions, described in the next two sections. 
-
-#### Copy a view in the Production environment
 
 >[!NOTE]
 >
@@ -420,61 +463,17 @@ Depending on which environment you use to copy a view, do one of the following a
 
 When a view is shared with you to which you do not have permission to edit, you can copy the view and save it with a new name. You must first make changes to the view before you can copy it.
 
-1. In the Views dropdown, hover over the view in **Shared Views** that you modified the settings of and want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy with preferences**.
+1. In the Views dropdown, hover over the view in **Shared Views** that you modified the settings of and which want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy with preferences** .
 
-   A new view is created automatically. The name of the copied view follows the pattern `Original view name (copy)`, and it displays in the **My Views** section of views.
+   A new view is created automatically. The name of the copied view follows the following pattern: `Original view name (copy)`and it displays in the **My Views** section of views.
    
    You are the owner of this view, and you can rename, edit, share, or delete it. If the owner of the original view removes your shared access to that view, you still have access to the view that you created by copying the shared original.
 
    >[!NOTE]
    >
-   >The **Copy with preferences** option is only available when you have made changes to a view that was shared with you.
-
-<div class="preview">
-
-#### Copy a view in the Preview environment
-
->[!NOTE]
->
->Not all enhanced lists have all the elements described in this section.
-
-There are two ways to copy a view:
-
-* Copy a view with its original settings. This copy option is available for views that you manage, in the **My Views** section, as well as views that you do not have permission to edit, such as system views and views that were shared with you.
-
-   This option removes any settings that you changed in the view and copies the original settings.
-
-* Copy a view that you have modified. This copy option is available for views that you do not have permission to edit, such as system views and views that were shared with you.
-
-   This option copies all modifications that you have made to the view settings.
-
-To copy a view with its original settings:
-
-1. In the Views dropdown, hover over the view in **System Views**, **Shared Views**, or **My Views** that you want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy**.
-
-   A new view is created automatically. The name of the copied view follows the pattern `Original view name (copy)`, and it displays in the **My Views** section of views.
-   
-   You are the owner of this view, and you can rename, edit, share, or delete it. If the original view was shared with you and its owner removes your shared access to that view, you still have access to the view that you created by copying the original.
-
-   >[!NOTE]
-   >
-   >The **Copy** option is available on all views.
-
-To copy a view with your modifications:
-
-1. In the Views dropdown, hover over the view in **System Views** or **Shared Views** that you modified the settings of and want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy with my changes**.
-
-   A new view is created automatically. The name of the copied view follows the pattern `Original view name (copy)`, and it displays in the **My Views** section of views.
-   
-   You are the owner of this view, and you can rename, edit, share, or delete it. If the owner of the original view removes your shared access to that view, you still have access to the view that you created by copying the original.
-
-   >[!NOTE]
-   >
-   >The **Copy with my changes** option is only available when you have made changes to a system view or a view that was shared with you.
-
-</div>
-
+   >The **Copy with preferences**  option is only available when you have made changes to a view that was shared with you.
 -->
+
 
 ### 重置视图
 
@@ -689,34 +688,32 @@ Workfront提供了有限数量的预定义分组，您无法对其进行修改�
    * XLSX
 1. 浏览到保存文件的位置，然后保存该文件。
 
-<!--
-
 <div class="preview">
 
-## Create custom sections for views
+## 创建视图的自定义部分
 
 >[!NOTE]
 >
->Not all enhanced lists have all the elements described in this section.
+>并非所有增强型列表都具有本节中介绍的所有元素。
 
-In addition to the default sections that list views are organized by, you can add custom sections.
+除了组织列表视图的默认部分之外，您还可以添加自定义部分。
 
-1. (Optional) From a view you created or that is shared with you, hover over the name of the view, then click the **More** menu ![More menu](assets/more-icon.png) > **Move to section** > choose a section to move the view to another section
+1. （可选）在您创建的或与您共享的视图中，将鼠标悬停在视图名称上，然后单击&#x200B;**更多**&#x200B;菜单![更多](assets/more-icon.png) > **移动到节** >选择一个节以将视图移动到另一个节
 
-   Or
+   或
 
-   Click **New section** to create a section.
+   单击&#x200B;**新建分区**&#x200B;以创建分区。
 
-   The **New section** box opens.
-1. (Conditional) In the **New section** box, add a name for the section, then click **Create**.
+   将打开&#x200B;**新分区**&#x200B;框。
+1. （视情况而定）在&#x200B;**新建节**&#x200B;框中，添加节的名称，然后单击&#x200B;**创建**。
 
 
-   The view you selected is placed under the new section. You can move views between sections any time.
-   Sections you create are visible only to you. Other users can create their own sections.
+   所选视图将位于新截面下。 可随时在截面之间移动视图。
+   您创建的部分仅对您可见。 其他用户可以创建自己的部分。
 
-1. (Optional) Hover over the name of a section, click the **More** menu ![More menu](assets/more-icon.png), then click **Rename** to rename a section.
+1. （可选）将鼠标悬停在节名称上，单击&#x200B;**更多**&#x200B;菜单![更多](assets/more-icon.png)，然后单击&#x200B;**重命名**&#x200B;以重命名节。
 
 </div>
--->
+
 
 

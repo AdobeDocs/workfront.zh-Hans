@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '1009'
+source-wordcount: '1272'
 ht-degree: 1%
 ---
 # Adobe Workfront Planning访问概述
@@ -40,11 +40,11 @@ ht-degree: 1%
 <!--do not use the snippet for IMPORTANT , as it links to this article-->
 
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">此页面上高亮显示的信息引用了尚未公开的功能。 它仅在“预览”环境中对所有客户可用。 在发布到“预览”版之后，启用了“快速发布”的客户的生产环境中每月还会提供相同的功能。</span>
+
+<span class="preview">有关快速发布的信息，请参阅[为您的组织启用或禁用快速发布](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)。</span>
+
 
 >[!IMPORTANT]
 >
@@ -128,11 +128,17 @@ ht-degree: 1%
    <tr>
    <td role="rowheader"><p>版面模板</p></td>
    <td> 
-   <p>Planning Standard用户和管理员默认启用Planning区域。</p>
-   <p> 必须为具有工作流指示灯或Planning参与者许可证的用户分配一个布局模板，该模板包括以下区域中的Planning选项：</p>
-   <ul><li>主菜单</li>
-   <li>项目、项目组合和程序的左侧面板</li>
-   </ul>   
+   <p>在生产环境中：</p>
+   <ul><li>工作流标准用户和管理员默认启用Planning区域</li>
+   <li><p> 必须为具有工作流精简版或参与者许可证的用户分配一个布局模板，该布局模板包括主菜单和项目、项目组合和程序的左侧面板中的“规划”选项</li></ul>
+
+<div class="preview">
+
+<p>在“预览”环境中：</p>
+   <ul><li>Planning Standard用户和管理员默认启用Planning区域</li>
+   <li><p> 必须为具有Planning Light或Contributor许可证的用户分配一个布局模板，该模板包括主菜单和项目、项目组合和程序的左侧面板中的Planning选项</li></ul>
+
+</div>
    </td>
   </tr>
  </tbody>
@@ -209,19 +215,43 @@ ht-degree: 1%
 
 <!--First, contact your account manager to obtain access to the current Workfront Planning program.-->
 
-默认情况下，标准用户和系统管理员在以下区域中启用Planning区域：
+存在以下情况：
 
-* 主菜单
-* 项目、项目组合或项目的左侧面板
+* 在生产环境中：
 
-如果您拥有任何其他Workfront许可证并且需要对Workfront规划工作做出贡献，您的系统管理员必须将Planning区域添加到您。
+  * 具有“工作流标准”或“系统管理员”许可证的用户在默认情况下会在以下区域中启用Planning区域：
 
-管理员可以通过修改布局模板并将您分配给该模板，将Planning选项添加到以下区域：
+    * 主菜单
+    * 项目、项目组合或项目的左侧面板
 
-* 主菜单
-* 登陆页面
-* 项目、项目组合和项目的左侧面板
-* 固定
+  * 对于所有其他Workflow许可用户，您的Workfront管理员可以通过修改布局模板并将其分配给来将Planning选项添加到以下区域：
+
+    * 主菜单
+    * 登陆页面
+    * 项目、项目组合和项目的左侧面板
+    * 固定
+
+<div class="preview">
+
+* 在“预览”环境中，您的工作流许可证并不决定您对Planning的访问权限。 相反，以下用户可能拥有对Planning的以下访问权限，具体取决于其Planning许可证和分配的布局模板：
+
+  * 所有用户对Planning的访问权限取决于其分配的布局模板。 如果他们在所分配的布局模板中包含了Planning区域，则无论他们的Planning许可证如何，都将访问Planning。
+  * 如果用户未分配布局模板，则Workfront将根据其Planning许可证确定谁有权访问Planning区域：
+
+    * 具有Planning Standard或系统管理员许可证的用户在默认情况下在以下区域中启用Planning区域：
+
+      * 主菜单
+      * 项目、项目组合或项目的左侧面板
+
+    * 默认情况下，所有其他获得Planning许可的用户没有Planning访问权限。 需要将这些用户分配到布局模板，该模板应包括访问以下区域的权限：
+
+      * 主菜单
+      * 登陆页面
+      * 项目、项目组合和项目的左侧面板
+      * 固定
+
+
+</div>
 
 要从Workfront实例的用户中添加或删除Workfront Planning区域，请执行以下操作：
 

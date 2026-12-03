@@ -3,9 +3,9 @@ user-guide-title: Workfront 指南
 user-guide-description: 使用文档、教程和其他资源，了解如何在组织中实施和有效使用 Adobe Workfront。
 role: User
 feature-set: Workfront
-source-git-commit: 48d02c946361b528b95998d8bf6288d6ae5d1de7
+source-git-commit: cdcd1ea61a6af7982ffd5ce990fcda488fba242d
 workflow-type: tm+mt
-source-wordcount: '14791'
+source-wordcount: '14801'
 ht-degree: 2%
 ---
 # Workfront 指南 {#using}
@@ -23,8 +23,10 @@ ht-degree: 2%
       * [2027年第一季度Agile增强功能](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-agile.md)
       * [2027年第一季度人工智能增强功能](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md)
       * [2027年第一季度文档增强](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md)
-      * {hide-from-toc}[2027年第一季度Financial Management增强功能](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md)
+      * [2027年第一季度财务管理增强功能](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md)
       * [2027年第一季度项目增强功能](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-projects.md)
+      * [2027年第一季度报告增强功能](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md)
+      * [2027年第一季度请求增强功能](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-requests.md)
       * [2027年第一季度其他增强功能](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md)
     * 2026年第四季度发行 {#release-26-q4}
       * [2026年第四季度发行版概述](/help/quicksilver/product-announcements/product-releases/26-q4-release-activity/26-q4-release-overview.md)

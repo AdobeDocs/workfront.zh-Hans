@@ -25,12 +25,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d2f7cb46001ac260801ef28a0d0e936249cc1cfa
+source-git-commit: 6160084b5c3bafd50c86fe70b40bc02b184b0553
 workflow-type: tm+mt
-source-wordcount: '938'
+source-wordcount: '1085'
 ht-degree: 3%
 ---
 # 设置汇率
+
+{{preview-fast-release-general}}
 
 <!--
 <p data-mc-conditions="QuicksilverOrClassic.Draft mode">*** DON'T DELETE, DRAFT OR HIDE THIS ARTICLE. IT IS LINKED TO THE PRODUCT, THROUGH THE CONTEXT SENSITIVE HELP LINKS. **</p>
@@ -96,7 +98,7 @@ ht-degree: 3%
 1. 单击&#x200B;**添加**&#x200B;以添加新货币及其汇率。
 1. （可选）要更改基本（默认）货币，请执行下列操作之一：
 
-   * 选中货币名称旁边的复选框，然后在屏幕底部的操作栏中选择&#x200B;**设为默认值**。
+   * Select货币名称旁边的复选框，然后在屏幕底部的操作栏中选择&#x200B;**设为默认值**。
    * 将鼠标悬停在货币名称上，然后单击显示的&#x200B;**更多**&#x200B;菜单。 然后，选择&#x200B;**设为默认值**。
 
      新的默认货币已更新，其图标为![默认货币图标](assets/default-icon.png)。
@@ -105,7 +107,13 @@ ht-degree: 3%
      >
      >无论列表如何排序，默认货币始终显示在列表中的第一个位置。
 
-1. （可选）要删除货币，请选中货币名称旁边的复选框，然后在屏幕底部的操作栏中选择&#x200B;**删除**。 不能删除默认货币。
+1. <span class="preview">（可选）若要停用汇率中使用的货币，请选中货币名称旁边的复选框，在屏幕底部的操作栏中选择&#x200B;**停用**，然后在确认框中单击&#x200B;**停用**。 您无法停用默认货币。</span>
+
+   <span class="preview">取消激活货币而不是删除货币允许您稍后再次激活。 已停用的货币不会显示在列表中，并且无法将已停用的货币设置为项目上的默认货币。 如果在停用前使用货币和汇率设置了项目，则货币将保留在项目中。</span>
+
+   <span class="preview">已停用的货币将&#x200B;**活动**&#x200B;框显示为未选中。 要重新激活货币，请选中货币名称旁边的复选框，在屏幕底部的操作栏中选择&#x200B;**激活**，然后在确认框中单击&#x200B;**激活**。</span>
+
+1. （可选）要删除货币，请选中货币名称旁边的复选框，在屏幕底部的操作栏中选择&#x200B;**删除**，然后在确认框中单击&#x200B;**删除**。 不能删除默认货币。
 
 ## 设置货币汇率的有效日期
 
@@ -122,7 +130,7 @@ ht-degree: 3%
 {{step-1-to-setup}}
 
 1. 单击&#x200B;**项目首选项** > **汇率**。
-1. 在列表中选择一种货币，然后单击操作栏上的&#x200B;**管理日期**。
+1. Select是列表中的货币，然后单击操作栏上的&#x200B;**管理日期**。
 1. 在&#x200B;**（货币名称）日期有效汇率**&#x200B;对话框中，为当前汇率选择&#x200B;**结束日期**。
 
    或

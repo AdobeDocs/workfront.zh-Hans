@@ -34,10 +34,10 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 16e4d70d45e4f312d31f3cd491754820ef0c9b9d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '3223'
-ht-degree: 2%
+source-wordcount: '3468'
+ht-degree: 1%
 ---
 # 在Adobe Workfront Planning中创建和管理申请表单
 
@@ -171,6 +171,11 @@ ht-degree: 2%
    将打开&#x200B;**创建请求表单**&#x200B;框。
 
 1. 在&#x200B;**创建请求表单**&#x200B;框中，更新请求表单的名称。 默认情况下，表单的名称为&#x200B;**无标题表单**。<!--check this; you logged a bug to rename it to 'Untitled request form' but was it fixed?-->
+1. （推荐）单击请求表单名称旁边的&#x200B;**更多**&#x200B;菜单，然后单击&#x200B;**重命名**&#x200B;以更新其名称
+
+   或
+
+   <span class="preview">在“预览”环境中，单击请求表单上的表单名称字段以更新名称。</span>
 1. （可选）为请求表单添加&#x200B;**描述**。
 
    <!--Not possible yet: The Description is visible when you access the request form from the Requests area of Workfront.-->
@@ -216,7 +221,7 @@ ht-degree: 2%
 
      * 单击&#x200B;**对选项A-Z进行排序**&#x200B;以自动对其进行排序。
      * 手动拖放选项或对其进行排序。
-     * 单击&#x200B;**设置**&#x200B;图标![设置图标](assets/settings-icon.png)，然后单击&#x200B;**默认选择**&#x200B;以指示默认选项，或单击&#x200B;**隐藏选项**&#x200B;以隐藏它。
+     * 单击&#x200B;**设置**&#x200B;图标![设置图标](assets/settings-icon.png)，然后单击&#x200B;**默认情况下Select**&#x200B;以指示默认选项，或单击&#x200B;**隐藏选项**&#x200B;以隐藏它。
 
    >[!TIP]
    >
@@ -227,7 +232,7 @@ ht-degree: 2%
    * **生成必填字段**：选定后，该字段必须具有值。 否则，无法提交表单。
    * **添加逻辑**：定义必须满足哪些条件才能显示或隐藏字段。 仅当字段是单选字段和多选字段或字段前面有此类字段时，“添加逻辑”才可用。 验证和默认值规则并非适用于所有字段类型。
 
-   从以下选项中选择：
+   Select中的以下选项：
 
    * **显示区**
    * **跳过**
@@ -273,7 +278,7 @@ ht-degree: 2%
 
 完成选项允许您设置请求是在创建请求对象时标记为完成，还是在创建对象完成时标记为完成。 您可以根据指定的条件定义对象的完成时间。
 
-使用请求表单的“设置”区域中的“权限”部分，定义请求者<!--and non-requestors-->对使用该表单创建的请求的默认权限。
+使用请求表单的“设置”区域中的“权限”部分定义请求者<span class="preview">和非请求者</span>对使用该表单创建的请求的默认权限。
 
 要配置表单设置，请执行以下操作：
 
@@ -289,7 +294,7 @@ ht-degree: 2%
    有关添加审批的详细信息，请参阅[将审批添加到请求表单](/help/quicksilver/planning/requests/add-approval-to-request-form.md)。
 
 1. 单击左侧面板上的&#x200B;**请求完成选项**。
-1. 从以下选项中选择：
+1. Select中的以下选项：
 
    * **请求在创建请求对象时完成**：这将在创建记录时完成请求。
    * **请求在请求的对象完成时完成**：当记录标记为完成时，这将完成请求。
@@ -297,43 +302,51 @@ ht-degree: 2%
 1. （视情况而定）如果已选择在请求的对象完成时将请求标记为完成，请选择字段以及指示对象完成时间的值。 例如，当创建的对象的状态设置为Complete时，您可以选择字段Status和值Complete以完成请求。
 
 1. 单击左侧面板上的&#x200B;**权限**&#x200B;以配置用户在使用此表单提交的请求中默认拥有的权限。 您在此处授予的权限将对未来的请求立即生效，并且不会影响现有请求。
-1. &#x200B;<!--<span class="preview">In the **Requestor access** section,</span>--> 为使用此表单提交请求的用户选择提交到此表单的请求的权限级别：
+1. <span class="preview">在&#x200B;**请求者访问**&#x200B;部分，</span>Select中，对于使用此表单提交请求的用户而言，其提交到此表单的请求的权限级别：
 
    * **查看**：所有请求者都可以评论并共享表单。
    * **Contribute**：所有请求者都可以评论、共享和编辑表单。
    * **管理**：所有请求者都可以评论、共享、编辑和删除表单。 这是默认权限。
 
-1. （可选） <!--<span class="preview">In the **Requestor access** section,</span>-->取消选择每个权限级别的任何粒度权限，以防止请求者执行以下操作：
+1. （可选） <span class="preview">在&#x200B;**请求者访问**&#x200B;部分中，</span>取消选择每个权限级别的任何粒度权限，以阻止&#x200B;**提交此请求的任何人**&#x200B;执行以下操作：
 
    * 注释
    * 共享
    * 编辑。 不可用于查看。
    * 删除。 不可用于Contribute和View。
 
+     >[!TIP]
+     >
+     >从请求页面与那些用户共享请求时，您在此处取消选择的粒度权限将灰显。
+
+1. <span class="preview">在&#x200B;**其他用户访问权限**&#x200B;分区中，为&#x200B;**此工作区中的每个人**&#x200B;选择提交到此表单的请求的权限级别： </span>
+
+   <div class="preview">
+
+   * **无访问权限**：工作区中的任何用户都不能访问使用此表单提交的请求。
+   * **查看**： Workspace用户可以评论并共享表单。 这是默认权限。
+   * **Contribute**： Workspace用户可以评论、共享和编辑表单。
+   * **管理**： Workspace用户可以评论、共享、编辑和删除表单。
+
+   </div>
+
+1. <span class="preview">（可选）在可能的权限列表中，取消选择每个权限级别的任何粒度权限，以防止工作区用户执行以下操作：</span>
+
+   <div class="preview">
+
+   * 注释
+   * 共享
+   * 编辑。 不可用于查看。
+   * 删除。 不可用于Contribute和View。
+
+   </div>
+
+1. <span class="preview">在此部分下半部分提供的框中添加人员、组、团队和公司的角色，以指示哪些未提交请求的用户将具有指定的权限。</span>
+
+1. <span class="preview">在&#x200B;**搜索人员、组、团队、角色和公司**&#x200B;字段中，开始添加实体并授予他们查看、贡献或管理权限。</span>
    >[!TIP]
    >
-   >从请求页面与那些用户共享请求时，您在此处取消选择的粒度权限将灰显。
-
-   <!--
-   1. <span class="preview">In the **Additional access** section (*************check UI name, submitted a bug********), select the permission level to the requests submitted to this form for **Everyone in this workspace**: </span>
-      <div class="preview">
-      * **No access**: No users in the workspace can access requests submitted using this form. 
-      * **View**: Workspace users can comment on and share the form. This is the default permission. 
-      * **Contribute**: Workspace users can comment on, share, and edit the form.
-      * **Manage**: Workspace users can comment on, share, edit, and delete the form. 
-      </div>
-   1. <span class="preview">(Optional) In the **Additional access** section,</span>, deselect any of the granular permissions for each permission level to prevent workspace users to perform the following actions:</span>
-      <div class="preview">
-      * Comment
-      * Share
-      * Edit. Not available for View. 
-      * Delete. Not available for Contribute and View. 
-      </div>
-   1. <span class="preview"> In the **Search for people, groups, teams, roles and companies** field, start adding entities and grant them View, Contribute, or Manage permissions.</span> 
-      >[!TIP]
-      >
-      ><span class="preview">The granular permission you deselect here will be dimmed when sharing the request with those users from the request page.</span>
-   -->
+   ><span class="preview">从请求页面与这些用户共享请求时，您在此处取消选择的粒度权限将灰显。</span>
 
 1. <span class="preview">在提交请求时使用&#x200B;**填写表单**&#x200B;功能时，单击&#x200B;**AI表单填写**&#x200B;以配置自定义提示。</span>
 

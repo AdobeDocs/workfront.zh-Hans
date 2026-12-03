@@ -4,9 +4,9 @@ description: 2027年第一季度文档增强
 author: Becky
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: a80733494dbf95ddb5a43b70dd02f2ea6a10038d
+source-git-commit: ff4e9e992a9f0cb216bc788a5811e7a34fb51f1b
 workflow-type: tm+mt
-source-wordcount: '548'
+source-wordcount: '624'
 ht-degree: 0%
 ---
 
@@ -15,6 +15,20 @@ ht-degree: 0%
 本页介绍了在2027年第一季度发布中对“预览”环境所做的文档增强。 如上所述，这些增强功能将在“生产”环境中提供。
 
 有关2027年第一季度发布周期中此时可用的所有更改列表，请参阅[&#x200B; 2027年第一季度发布概述](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-release-overview.md)。
+
+## 委托统一文档审批
+
+>[!NOTE]
+>
+>预览： 2026年12月3日
+>生产快速发布： 2026年12月17日
+>适用于所有人的生产： 2027年1月21日
+
+您现在可以将您的统一文档审批委托给其他用户，该用户可以在委托期间代表您批准、拒绝或标记审核完成。 委托的决策在审批工作流中显示这两个名称，因此可以明确每个决策的制定者。
+
+旧版文档和验证审批仍不受支持。
+
+有关详细信息，请参阅[委托审批请求](/help/quicksilver/review-and-approve-work/manage-approvals/delegate-approval-requests.md)。
 
 ## 评估Adobe云存储的Workfront Fusion方案以及统一审查和批准
 
@@ -51,24 +65,6 @@ Adobe Cloud Drive v1.2.0中引入了上传文件、管理同步和使用云内�
 * **在Workfront中打开：**&#x200B;直接从Finder、文件资源管理器或同步活动中打开项目的Workfront位置。
 
 有关详细信息，请参阅[使用Adobe Cloud Drive](/help/quicksilver/documents/adobe-cloud-drive/use-adobe-cloud-drive.md)和[Adobe Cloud Drive疑难解答](/help/quicksilver/documents/adobe-cloud-drive/troubleshoot-adobe-cloud-drive.md)。
-
-<!--
-
-## Delegate unified document approvals
-
->[!NOTE]
->
->Preview: October 29, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
-You can now delegate your unified document approvals to another user, who can approve, reject, or mark reviews complete on your behalf during the delegation period. Delegated decisions show both names in the approval workflow, so it's clear who made each decision.
-
-Legacy document and proof approvals remain unsupported.
-
-For more information, see [Delegate approval request](/help/quicksilver/review-and-approve-work/manage-approvals/delegate-approval-requests.md).
-
--->
 
 <!--
 

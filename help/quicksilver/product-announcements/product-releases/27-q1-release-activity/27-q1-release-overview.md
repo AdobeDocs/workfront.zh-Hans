@@ -5,9 +5,9 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: a80733494dbf95ddb5a43b70dd02f2ea6a10038d
+source-git-commit: 9a7d78f5d4d248a7335e9ae53e72c42b5eb2a9f0
 workflow-type: tm+mt
-source-wordcount: '1837'
+source-wordcount: '2682'
 ht-degree: 2%
 ---
 
@@ -41,7 +41,10 @@ ht-degree: 2%
 * [Agile增强功能](#agile-enhancements)
 * [AI增强](#ai-enhancements)
 * [文档增强功能](#documents-enhancements)
+* [Financial Management增强功能](#financial-management-enhancements)
 * [项目增强功能](#project-enhancements)
+* [报表增强功能](#reporting-enhancements)
+* [请求增强功能](#requesting-enhancements)
 * [其他增强功能](#other-enhancements)
 
 ### 管理员增强功能
@@ -54,6 +57,73 @@ ht-degree: 2%
             <td><strong>预览</strong></td>
             <td><strong>快速发布</strong></td>
             <td><strong>每季度</strong></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">用于在批量编辑中应用高级显示逻辑的新系统首选项</a></p>
+                <p>[!BADGE Workflow Prime或更高版本]{type=Informational}</p>
+                <p>现在，您可以使用系统首选项中的新设置来配置批量编辑对象时高级显示逻辑是否正常工作。</p>
+            </td>
+            <td><p>2026年12月3日</p></td>
+            <td><p>2026年12月17日</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">将基本显示逻辑转换为高级显示逻辑</a></p>
+                <p>[!BADGE Workflow Prime或更高版本]{type=Informational}</p>
+                <p>打开高级逻辑选项时，现有的基本显示逻辑会自动转换为高级显示逻辑公式。</p>
+            </td>
+            <td><p>2026年12月3日</p></td>
+            <td><p>2026年12月17日</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">在布局模板中将自定义应用程序添加为固定页面</a></p>
+                <p>管理员现在可以将自定义应用程序作为固定页面添加到布局模板中。</p>
+            </td>
+            <td><p>2026年12月3日</p></td>
+            <td><p>2026年12月17日</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+<!--
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">Control MCP tools access by access level</a></p>
+                <p>You can now control what each user can do through the Workfront MCP server by setting an MCP tools access level on each access level.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">Share companies</a></p>
+                <p>You can now share companies the same way you share other objects such as projects and tasks.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+-->
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">自定义季度更改</a></p>
+                <p>“设置”中的“自定义季度”区域已重命名为“日期”和“事件”，并为还拥有Planning包的客户添加了新部分。</p>
+            </td>
+            <td><p>2026年12月3日</p></td>
+            <td><p>2026年12月17日</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">公式常量</a></p>
+                <p>管理员现在可以创建可在计算字段中引用的全局定义的可重用表达式。</p>
+            </td>
+            <td><p>2026年12月2日</p></td>
+            <td><p>待定</p></td>
+            <td><p>待定</p></td>
         </tr>
         <tr>
             <td>
@@ -76,8 +146,8 @@ ht-degree: 2%
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">将自定义字段标记为收藏</a></p>
-                <p>现在，您可以将自定义字段标记为收藏，以便在构建筛选器、视图和分组时显示在可用字段的顶部，并显示在表单设计器字段库中。</p>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">将自定义字段标记为特色字段</a></p>
+                <p>现在，您可以将自定义字段标记为特色字段，以便在构建筛选器、视图和分组时显示在可用字段的顶部，并且显示在表单设计器字段库中。</p>
             </td>
             <td><p>2026年10月29日</p></td>
             <td><p>2026年12月17日</p></td>
@@ -141,6 +211,24 @@ ht-degree: 2%
         </tr>
         <tr>
             <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">规划日历和时间线事件现在可通过Workfront MCP服务器使用</a></p>
+                <p>您现在可以使用Workfront MCP服务器中的Planning日历工具创建和管理Workfront Planning日历、假日和自定义事件。</p>
+            </td>
+            <td><p>2026年12月3日</p></td>
+            <td><p>2026年12月17日</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">配置生产专家预构建AI协作器</a></p>
+                <p>管理员现在可以将Production Specialist（预建AI协作器）配置为工作代理，以生成所需各种大小的图像。</p>
+            </td>
+            <td><p>2026年12月3日</p></td>
+            <td><p>2026年12月17日</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
+            <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">配置摄取协调器预建AI协作器</a></p>
                 <p>[!BADGE Concurrent release]{type=Neutral}</p>
                 <p>管理员现在可以将引入协调器（预建的AI协作器）配置为工作代理，以检查问题中是否缺少信息、信息不明确或信息不一致。</p>
@@ -192,7 +280,16 @@ ht-degree: 2%
             <td><strong>快速发布</strong></td>
             <td><strong>每季度</strong></td>
         </tr>
-            <tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">委托统一文档审批</a></p>
+                <p>您现在可以将统一文档审批委托给其他用户，该用户可以代表您批准、拒绝或标记审核完成。</p>
+            </td>
+            <td><p>2026年12月3日</p></td>
+            <td><p>2026年12月17日</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">评估Adobe云存储的Workfront Fusion方案以及统一审查和批准</a></p>
                 <p>您现在可以使用Fusion迁移评估技能来找出哪些Workfront Fusion方案需要更新，然后再迁移到支持Adobe云存储和统一审阅和批准的Workfront版本。 </p>
@@ -235,17 +332,6 @@ ht-degree: 2%
             <td><p>January 21, 2027</p></td>
         </tr>
 -->
-<!--
-        <tr>
-            <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">Delegate unified document approvals</a></p>
-                <p>You can now delegate your unified document approvals to another user, who can approve, reject, or mark reviews complete on your behalf.</p>
-            </td>
-            <td><p>October 29, 2026</p></td>
-            <td><p>November 12, 2026</p></td>
-            <td><p>January 21, 2027</p></td>
-        </tr>
--->
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">配置统一的审核和批准电子邮件通知</a></p>
@@ -258,32 +344,48 @@ ht-degree: 2%
     </tbody>
 </table>
 
-<!--
-
-### Financial Management enhancements
+### Financial Management增强功能
 
 <table>
     <tbody>
         <tr>
-            <td><strong>Feature</strong>
+            <td><strong>功能</strong>
             </td>
-            <td><strong>Preview</strong></td>
-            <td><strong>Fast release</strong></td>
-            <td><strong>Quarterly</strong></td>
+            <td><strong>预览</strong></td>
+            <td><strong>快速发布</strong></td>
+            <td><strong>每季度</strong></td>
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md">Deactivate exchange rates</a></p>
-                <p>System administrators can now deactivate currencies from the list of exchange rates and activate them again later.</p>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md">用户的工作角色生效日期</a></p>
+                <p>您现在可以为用户指定不同时间段的不同工作角色，Workfront使用工作日期的活跃角色来计算财务信息。</p>
             </td>
-            <td><p>October 29, 2026</p></td>
-            <td><p>November 12, 2026</p></td>
+            <td><p>2026年12月3日</p></td>
+            <td><p>2026年12月17日</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+<!--
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md">Apply markup to billable expenses</a></p>
+                <p>You can now apply markup to billable expenses, which is added to the planned and actual revenue of the project.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
             <td><p>January 21, 2027</p></td>
+        </tr>
+-->
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md">停用汇率</a></p>
+                <p>系统管理员现在可以从汇率列表中停用货币，并稍后再次激活。</p>
+            </td>
+            <td><p>2026年12月3日</p></td>
+            <td><p>2026年12月17日</p></td>
+            <td><p>2027年1月21日</p></td>
         </tr>
     </tbody>
 </table>
-
--->
 
 ### 项目增强功能
 
@@ -296,6 +398,26 @@ ht-degree: 2%
             <td><strong>快速发布</strong></td>
             <td><strong>每季度</strong></td>
         </tr>
+<!--
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-projects.md">Project hierarchy now available</a></p>
+                <p>The new Hierarchy area of a project, program, or portfolio shows a collapsible list of all associated projects, tasks, and issues.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-projects.md">Associate projects with a parent project</a></p>
+                <p>You can now group related projects under a parent project to create object hierarchies that represent the relationships between projects.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+-->
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-projects.md">解决评论会话</a></p>
@@ -327,6 +449,106 @@ ht-degree: 2%
     </tbody>
 </table>
 
+### 报表增强功能
+
+<table>
+    <tbody>
+        <tr>
+            <td><strong>功能</strong>
+            </td>
+            <td><strong>预览</strong></td>
+            <td><strong>快速发布</strong></td>
+            <td><strong>每季度</strong></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">在画布仪表板的Workfront对象报表中包含连接的Planning记录</a></p>
+                <p>现在，您可以在画布功能板报表中包含连接到Workfront对象的Planning记录数据。</p>
+            </td>
+            <td><p>2026年12月3日</p></td>
+            <td><p>2026年12月17日</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">在表格和明细中按时间段对日期字段分组</a></p>
+                <p>当您在表中按日期字段分组或进行深入分析时，现在可以选择作为分组依据的时间段，如天、周、月或年。</p>
+            </td>
+            <td><p>2026年12月3日</p></td>
+            <td><p>2026年12月17日</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">请求对无法查看的仪表板的访问权限</a></p>
+                <p>您现在可以直接从您没有查看权限的仪表板请求访问权限。</p>
+            </td>
+            <td><p>2026年12月3日</p></td>
+            <td><p>2026年12月17日</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">画布仪表板中的表格报表排序首选项</a></p>
+                <p>报表创建者现在最多可以在画布功能板表格报表中保存三个默认排序级别。</p>
+            </td>
+            <td><p>2026年12月3日</p></td>
+            <td><p>2026年12月17日</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">“画布”功能板中的“规划段落”字段的过滤和快速搜索</a></p>
+                <p>您现在可以在Canvas功能板中按其富文本（段落）字段的内容查找Planning记录。</p>
+            </td>
+            <td><p>2026年12月3日</p></td>
+            <td><p>2026年12月17日</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">在“画布功能板”中更轻松地查找和选择现有传统报表</a></p>
+                <p>现在，当您将报表列表添加到画布仪表板时，该报表列表会为您提供更多查找正确经典报表的方式。</p>
+            </td>
+            <td><p>2026年12月3日</p></td>
+            <td><p>2026年12月17日</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">旧版报表和列表的PDF导出中保留的富文本格式</a></p>
+                <p>在将旧版报表或列表导出到PDF时，现在会显示您在富文本自定义字段中应用的格式。</p>
+            </td>
+            <td><p>2026年12月3日</p></td>
+            <td><p>2026年12月17日</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+    </tbody>
+</table>
+
+### 请求增强功能
+
+<table>
+    <tbody>
+        <tr>
+            <td><strong>功能</strong>
+            </td>
+            <td><strong>预览</strong></td>
+            <td><strong>快速发布</strong></td>
+            <td><strong>每季度</strong></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-requests.md">针对新的请求体验重新设计了请求登陆页面</a></p>
+                <p>请求登陆页面具有重新设计的页面标题，用于查找请求队列的搜索框现在具有+请求按钮。</p>
+            </td>
+            <td><p>2026年12月2日</p></td>
+            <td><p>2026年12月17日</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+    </tbody>
+</table>
+
 ### 其他增强功能
 
 <table>
@@ -340,6 +562,44 @@ ht-degree: 2%
         </tr>
         <tr>
             <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">重新设计了增强列表中的新按钮和导出按钮</a></p>
+                <p>现在，增强型列表中的“新建”、“添加”和“导出”按钮相匹配，其中新增了“新建”和“添加”蓝色按钮，并标记了“导出”按钮。</p>
+            </td>
+            <td><p>2026年12月3日</p></td>
+            <td><p>2026年12月17日</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">添加自定义部分以组织增强视图</a></p>
+                <p>您现在可以在增强列表中创建自定义部分，以组织您的视图，以及我的视图、共享视图和系统视图。</p>
+            </td>
+            <td><p>2026年12月3日</p></td>
+            <td><p>2026年12月17日</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">更改了在增强列表中复制视图的操作</a></p>
+                <p>新的“复制”选项可复制您无法编辑的视图，“复制带有首选项的视图”现在为“复制带有我的更改”，您可以复制您管理的视图。</p>
+            </td>
+            <td><p>2026年12月3日</p></td>
+            <td><p>2026年12月17日</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+<!--
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">Filter date fields by relative dates in enhanced lists</a></p>
+                <p>You can now filter date fields by relative dates, such as "Is today" or "Is this month," in enhanced lists.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+-->
+        <tr>
+            <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">更新了任务、问题和文档的摘要面板的外观</a></p>
                 <p>“摘要”面板的外观已更新，其中信息和字段被组织到单独的选项卡中。</p>
             </td>
@@ -347,17 +607,6 @@ ht-degree: 2%
             <td><p>2026年12月17日</p></td>
             <td><p>2027年1月21日</p></td>
         </tr>
-<!--
-        <tr>
-            <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">Enhanced list button and icon improvements</a></p>
-                <p>Button text and icons in all enhanced lists now match for a more consistent interface across Workfront.</p>
-            </td>
-            <td><p>November 5, 2026</p></td>
-            <td><p>December 17, 2026</p></td>
-            <td><p>January 21, 2027</p></td>
-        </tr>
--->
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">在增强列表中查看记录总数</a></p>
@@ -376,17 +625,6 @@ ht-degree: 2%
             <td><p>2026年11月12日</p></td>
             <td><p>2027年1月21日</p></td>
         </tr>
-<!--
-        <tr>
-            <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">Add sections to organize enhanced views</a></p>
-                <p>You can now create sections in the View dropdown menu of an enhanced list to organize related views.</p>
-            </td>
-            <td><p>October 29, 2026</p></td>
-            <td><p>November 12, 2026</p></td>
-            <td><p>January 21, 2027</p></td>
-        </tr>
--->
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">增强列表更新</a></p>

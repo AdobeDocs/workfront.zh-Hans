@@ -38,9 +38,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d00e08bb44ff533f6bbdbbe6f932a85533514269
+source-git-commit: 79d16240fafd23700fc6dcfb297aad66747ad7cc
 workflow-type: tm+mt
-source-wordcount: '1543'
+source-wordcount: '1642'
 ht-degree: 7%
 ---
 # 配置系统偏好设置
@@ -50,6 +50,8 @@ DON'T DELETE, DRAFT OR HIDE THIS ARTICLE. IT IS LINKED TO THE PRODUCT, THROUGH T
 -->
 
 <!--Audited: 05/2024-->
+
+{{preview-fast-release-general}}
 
 {{important-admin-console-onboard}}
 
@@ -95,7 +97,7 @@ DON'T DELETE, DRAFT OR HIDE THIS ARTICLE. IT IS LINKED TO THE PRODUCT, THROUGH T
 
 1. 在左侧面板中，单击&#x200B;**系统** > **首选项**。
 
-1. 选择以下任一字段来建立组织的设置：
+1. Select以下任意字段来建立组织的设置：
 
    <table style="table-layout:auto"> 
     <col> 
@@ -162,6 +164,10 @@ DON'T DELETE, DRAFT OR HIDE THIS ARTICLE. IT IS LINKED TO THE PRODUCT, THROUGH T
       <td><p>允许您选择在批量编辑对象时是否强制用户在必填字段中输入信息。</p> <p>选择此选项时，必填字段必须具有值，才能以批量编辑模式保存。 如果必填字段至少缺少一个批量选定对象的值，则不允许保存。</p> <p>如果未选择此选项，则只有在用户修改必填字段时，才会强制执行该字段。 如果未修改字段，则会将其视为可选字段，且不会验证该字段。</p></td>
      </tr>
      <tr>
+      <td><span class="preview">在批量编辑中启用高级显示逻辑</span></td>
+      <td><span class="preview"><p>允许您选择在批量编辑对象时是否应用高级显示逻辑。 (请注意，该选项仅适用于高级显示逻辑。 您的组织必须在工作流Prime或更高版本的包上才能访问此逻辑类型。)</p> <p>选择此选项后，将在批量编辑对象期间计算并应用高级显示逻辑。 字段的可见性和行为可根据配置的规则和条件动态控制。</p> <p>未选择此选项时，逻辑不会应用于批量选定对象上的字段。</p></span></td>
+     </tr>
+     <tr>
       <td role="rowheader">在 Admin Console 中创建的用户的访问级别</td>
       <td>允许您选择默认访问级别，以自动分配给通过Adobe Admin Console在Workfront中创建的用户。 如果不设置默认值，这些用户将继续获得“参与者”或“请求者”访问级别。 系统管理员和外部用户访问级别不作为默认设置提供，并且此设置不适用于将Workfront Planning作为独立产品的组织。<p><b>注意</b>：当访问级别设置为默认级别时，您无法删除该级别。 要删除默认访问级别，请先选择其他默认访问级别。</p></td>
      </tr>
@@ -172,7 +178,7 @@ DON'T DELETE, DRAFT OR HIDE THIS ARTICLE. IT IS LINKED TO THE PRODUCT, THROUGH T
       <ul><li><b>默认值</b>：选择旧版Workfront存储或Adobe云存储</li>
       <li><b>允许用户选择存储提供程序</b>：这允许用户在创建Workfront对象时在这两种存储类型之间进行选择。</li>
       <li><b>应用于</b>：选择默认设置是应用于整个组织还是应用于特定组</li>
-      <li><b>选择要转换为Adobe云存储的项目组合</b>：选择要自动从Workfront旧存储转换为Adobe云存储的项目组合。 保存系统首选项时，将转换项目组合。</li></ul>     
+      <li><b>要转换为Adobe云存储的Select产品组合</b>：要自动从Select旧存储转换为Workfront云存储的Adobe产品组合。 保存系统首选项时，将转换项目组合。</li></ul>     
     有关Adobe云存储的详细信息，请参阅<a href="/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-esm.md">为您的组织启用Adobe云存储</a>。</td></tr>
     <tr> 
       <td role="rowheader">选择要转换为 Adobe 云存储的项目组合 </td> 

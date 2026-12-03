@@ -30,20 +30,17 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '1394'
-ht-degree: 2%
+source-wordcount: '1653'
+ht-degree: 1%
 ---
 # 管理记录视图
 
-<!--
+<span class="preview">此页面上高亮显示的信息引用了尚未公开的功能。 它仅在“预览”环境中对所有客户可用。 在发布到“预览”版之后，启用了“快速发布”的客户的生产环境中每月还会提供相同的功能。</span>
 
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
+<span class="preview">有关快速发布的信息，请参阅[为您的组织启用或禁用快速发布](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)。</span>
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
-
--->
 
 {{planning-important-intro}}
 
@@ -234,23 +231,20 @@ Old:
   >
   >某些视图元素并非对所有视图都可用。
 
-<!--    
 <div class="preview">
 
-* Record views are organized in the following sections, by default: 
+* 默认情况下，记录视图分为以下部分：
 
-    * **My views**: Views you created. 
-    * **Shared views**: Views shared with you by others. 
-    * **System views**: Views created by the system. System views are available only for list views. 
+  * **我的视图**：您创建的视图。
+  * **共享视图**：其他人与您共享的视图。
+  * **系统视图**：系统创建的视图。 系统视图仅适用于列表视图。
 
-    You cannot rename of modify default view sections. 
+  不能重命名修改默认视图节。
 
-* You can create custom sections for your views and move your views or the views shared with you to the custom sections. You cannot move system views to a custom view. 
+* 您可以为视图创建自定义分区，并将视图或与您共享的视图移动到自定义分区。 您无法将系统视图移动到自定义视图。
 
 </div>
--->
 
-<!--above - check for casing, right now it shows capital "V" for these sections-->
 
 ## 记录视图之间的异同
 
@@ -284,6 +278,8 @@ Old:
 | 全屏显示 | ✓ | ✓ | ✓ |  |
 | 在视图中创建记录 | ✓ | ✓ | ✓ | ✓ |
 | 按连接划分记录 |          | ✓ |    |  |
+| 复制或复制视图 | ✓ | ✓ | ✓ | ✓ |
+| <span class="preview">查看自定义分区</span> | ✓ | ✓ | ✓ | ✓ |
 
 ## 创建或编辑视图 {#create-or-edit-views}
 
@@ -316,9 +312,9 @@ Old:
    * 时间线
    * 日程表
 
-1. 选择视图类型，然后单击&#x200B;**创建**。 新视图已添加到下拉菜单<!--<span class="preview">in the **My views** section</span>-->。
+1. 选择视图类型，然后单击&#x200B;**创建**。 新视图已添加到&#x200B;**我的视图**&#x200B;部分</span>中的下拉菜单<span class="preview">。
 
-   <!--<span class="preview">Shared views are listed under the **Shared views** section. </span>-->
+   <span class="preview">共享视图列在&#x200B;**共享视图**&#x200B;部分下。</span>
 
    >[!TIP]
    >
@@ -331,17 +327,25 @@ Old:
 
    ![创建视图框](assets/create-view-box.png)
 
-   <!--
-    1. <span class="preview">(Optional) From a view you created or that is shared with you, hover over the name of the view, then click the **More** menu ![More menu](assets/more-menu.png) > **Move to section** > choose a section to move the view to another section</span>
-        <span class="preview">Or</span>
-        <span class="preview">Click **New section** to create a section.</span>
-        <span class="preview">The **New section** box opens.</span>
-    1. <span class="preview">(Conditional) In the **New section** box, add a name for the section, then click **Create**.</span>
-        <span class="preview">![New section box for views](assets/new-section-box-with-create-button.png)</span>
-        <span class="preview">The view you selected is placed under the new section. You can move views between sections any time.</span>
-        <span class="preview">Sections you create are visible only to you. Other users can create their own sections.</span>
-    1. <span class="preview">(Optional) Hover over the name of a section, click the **More** menu ![More menu](assets/more-menu.png), then click **Rename** to rename a section.</span>
-    -->
+
+1. <span class="preview">（可选）在您创建的或与您共享的视图中，将鼠标悬停在视图名称上，然后单击&#x200B;**更多**&#x200B;菜单![更多](assets/more-menu.png) > **移动到节** >选择一个节以将视图移动到另一个节</span>
+
+   <span class="preview">或</span>
+
+   <span class="preview">单击&#x200B;**新建分区**&#x200B;以创建分区。</span>
+
+   <span class="preview">将打开&#x200B;**新分区**&#x200B;框。</span>
+
+1. <span class="preview">（有条件）在&#x200B;**新建节**&#x200B;框中，添加节的名称，然后单击&#x200B;**创建**。</span>
+
+   <span class="preview">![视图的新分区框](assets/new-section-box-with-create-button.png)</span>
+
+   <span class="preview">您选择的视图将放在新分区下。 您可以随时在节之间移动视图。</span>
+
+   <span class="preview">您创建的分区仅对您可见。 其他用户可以创建自己的分区。</span>
+
+1. <span class="preview">（可选）将鼠标悬停在节名称上，单击&#x200B;**更多**&#x200B;菜单![更多菜单](assets/more-menu.png)，然后单击&#x200B;**重命名**&#x200B;以重命名节。</span>
+
 1. （可选）要编辑现有视图，请单击当前视图名称右侧的下拉菜单，然后在&#x200B;**搜索**&#x200B;字段中键入视图名称，然后按键盘上的Enter键。
 
    >[!TIP]
@@ -382,7 +386,6 @@ Old:
    该视图将显示为新选项卡。 视图会按照其创建或与您共享时的时间顺序显示。
 1. （可选）单击最后一个视图旁边的&#x200B;**更多**&#x200B;菜单![更多向下插入符号图标视图](assets/more-caret-down-icon-views.png)以显示所选记录类型的所有视图。
 
-   其他视图显示在最后一个视图选项卡之后的&#x200B;**更多**&#x200B;菜单下。 **更多**&#x200B;菜单旁边的数字显示其他视图的数量。
 1. （可选）要在创建视图后重命名视图，请单击“视图”下拉菜单，然后单击&#x200B;**更多**&#x200B;菜单![更多](assets/more-menu.png) > **重命名**&#x200B;以更新视图名称
 
    或
