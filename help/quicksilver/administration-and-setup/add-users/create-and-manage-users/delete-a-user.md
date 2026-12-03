@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6275fff5d615a8db678f16d99c38c96319a57155
+source-git-commit: b524776012c6437f9b753b437093ecfd8a8d387b
 workflow-type: tm+mt
 source-wordcount: '608'
 ht-degree: 7%
@@ -43,6 +43,8 @@ ht-degree: 7%
 当用户离开您的组织时，您可以从Adobe Workfront中删除该用户。
 
 必须通过Adobe Admin Console执行用户删除操作。 有关说明，请参阅[单独管理用户](https://helpx.adobe.com/cn/enterprise/using/manage-users-individually.html)一文中的“永久删除用户”一节，或联系您的Adobe Admin Console管理员。
+
+<!-- becky check me: The date-effective job roles feature flag overview says that when a user is deleted, their dated job roles are cleaned up, and that when a user is replaced, roles move into the receiving user's current role period and the replace is blocked if that user has no role for today. No customer-facing text was added here. Confirm whether either behavior should be documented, and where "replace a user" is documented (I could not find an article for it). -->
 
 >[!IMPORTANT]
 >

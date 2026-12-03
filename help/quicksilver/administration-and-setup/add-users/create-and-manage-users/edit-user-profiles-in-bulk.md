@@ -30,12 +30,15 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 8f0db359aea86d62fb75277fbad89deb80a8bea8
 workflow-type: tm+mt
-source-wordcount: '2612'
+source-wordcount: '2675'
 ht-degree: 1%
 ---
 # 批量编辑用户配置文件
+
+<div class="preview">此页面上高亮显示的信息是指尚未普遍可用的功能。 它仅在“预览”环境中对所有客户可用。</div>
+
 
 您可以批量编辑用户帐户。 在批量编辑用户时，只有您专门选择的字段会更新为所有选定用户提供的相同信息。 您未选择的所有其他字段对于每个用户都将保持不变，即使每个用户各自的字段各不相同。
 
@@ -80,7 +83,7 @@ ht-degree: 1%
 
 {{step-1-to-users}}
 
-1. 选择多个用户，然后单击&#x200B;**编辑**&#x200B;图标![编辑图标](assets/edit-icon.png)。
+1. Select多个用户，然后单击&#x200B;**编辑**&#x200B;图标![编辑图标](assets/edit-icon.png)。
 
 1. 在&#x200B;**编辑用户**&#x200B;框中，更改任何部分中的信息，然后随时单击&#x200B;**保存**。
 
@@ -98,7 +101,7 @@ ht-degree: 1%
 
 ### 通知
 
-选择应为用户启用的电子邮件通知。
+Select应该为用户启用的电子邮件通知。
 
 您可以选择即时通知和每日摘要通知。 对于您选择的所有用户，所有每日摘要通知将在同一时间后发送。
 
@@ -108,7 +111,7 @@ ht-degree: 1%
 
 * **用户处于活动状态**：启用此选项可指示用户处于活动状态。 活动用户使用Workfront许可证。 禁用字段将停用用户，并阻止他们登录Workfront。
 
-* **访问级别**：选择要分配给这些用户的访问级别。 您选择的所有用户都将具有相同的访问级别。
+* **访问级别**：Select要分配给这些用户的访问级别。 您选择的所有用户都将具有相同的访问级别。
 
   当用户分配访问级别时，您可以分配等于或低于您自己的访问级别的级别。 （例如，如果您的访问级别为“标准”，则不能分配“管理员”访问级别。）
 
@@ -141,7 +144,7 @@ ht-degree: 1%
 * **公司**：用户的公司。 用户只能与一个公司关联。 必须先创建公司，然后才能将其与用户关联。 列表中只显示有效的公司。 有关创建公司的信息，请参阅[创建和编辑公司](/help/quicksilver/administration-and-setup/set-up-workfront/organizational-setup/create-and-edit-companies.md)。
 * **主团队**：指定用户的主团队。 用户只能有一个主团队。
 * **其他团队**：用户可以属于多个团队。
-* **当前主组**：选择适当的组以分配用户。 这使用户能够访问与组共享的对象。 您还可以与主组共享布局模板。
+* **当前主组**： Select为用户分配适当的组。 这使用户能够访问与组共享的对象。 您还可以与主组共享布局模板。
 
   这是必填字段。 每个用户都必须与主组关联。 如果未选择主组，则会将主组指定为主组。
 
@@ -194,6 +197,8 @@ ht-degree: 1%
 
   有关设置具有管理用户访问权限的用户的详细信息，请参阅[授予用户访问权限](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-other-users.md)。
 
+  <div class="preview">如果用户具有按日期定义的工作角色，则在您批量编辑用户时将保留日期。 要按日期定义工作角色，请编辑用户的配置文件。 有关详细信息，请参阅<a href="/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md">编辑用户配置文件</a>。</div>
+
 * （视情况而定）如果您选择了一个或多个&#x200B;**其他角色**，则将为每个角色显示&#x200B;**FTE可用性百分比**&#x200B;字段。 指定将用户计划的时间百分比分配给每个工作角色。 其他角色的FTE可用性百分比的默认值为0%。
 
   如果其他角色的FTE可用性为0%，则它们不会显示在Resource Planner中，除非将用户分配给这些角色中的任务。
@@ -222,8 +227,8 @@ ht-degree: 1%
   * 作为组管理员，您可以查看系统级时间表配置文件，以及与您管理的组相关联的时间表配置文件。
   * 作为具有Standard或Plan许可证并有权编辑用户的用户，您只能看到系统级时间表配置文件。 有关组级时间表配置文件的详细信息，请参阅[创建、编辑和分配时间表配置文件](/help/quicksilver/timesheets/create-and-manage-timesheets/create-timesheet-profiles.md)。
 
-* **默认小时类型**：为用户选择默认小时类型。 这是用户记录时间时默认使用的小时类型。
-* **可用小时类型**：选择用户应可用的小时类型。 这些小时类型在Workfront中用户可以记录时间的任意位置均可见。 用户只能看到在项目级别以及用户级别启用的小时类型。 有关用户可用的小时类型的详细信息，请参阅[定义小时类型和可用性](/help/quicksilver/timesheets/create-and-manage-timesheets/define-hour-types-and-availability.md)。
+* **默认小时类型**： Select是用户的默认小时类型。 这是用户记录时间时默认使用的小时类型。
+* **可用小时类型**： Select应允许用户使用的小时类型。 这些小时类型在Workfront中用户可以记录时间的任意位置均可见。 用户只能看到在项目级别以及用户级别启用的小时类型。 有关用户可用的小时类型的详细信息，请参阅[定义小时类型和可用性](/help/quicksilver/timesheets/create-and-manage-timesheets/define-hour-types-and-availability.md)。
 * **FTE**：这是用户的等效全职。 仅当系统级别的资源管理首选项设置为默认计划时，Workfront才使用此数字根据默认计划计算用户可用性。
 
   FTE表示用户可在工作上花费的时间。 这包括管理费用以及在项目工作上花费的时间。 例如，在会议或培训中花费的时间也包含在FTE中。
@@ -279,6 +284,7 @@ ht-degree: 1%
 键入要发送给用户的评论以及用户配置文件的更新区域。
 
 <!--
+
    <table style="table-layout:auto"> 
     <col> 
     <col> 
@@ -423,5 +429,6 @@ ht-degree: 1%
      </tr> 
     </tbody> 
    </table>
+
 -->
 

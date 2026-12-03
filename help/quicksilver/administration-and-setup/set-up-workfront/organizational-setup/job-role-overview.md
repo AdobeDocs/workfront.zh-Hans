@@ -32,12 +32,17 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: b524776012c6437f9b753b437093ecfd8a8d387b
 workflow-type: tm+mt
-source-wordcount: '440'
+source-wordcount: '504'
 ht-degree: 3%
 ---
 # 工作角色概述
+
+<!-- becky check me: Added the Preview notice below because this article now has highlighted date-effective job role content. The source says the date-effective-user-job-roles flag is currently on only for some customers (agency package, some sandboxes). Confirm whether the notice should instead say this is limited availability. Remove the notice and the preview highlighting when the feature is GA. -->
+
+<div class="preview">此页面上高亮显示的信息是指尚未普遍可用的功能。 它仅在“预览”环境中对所有客户可用。</div>
+
 
 工作角色表示用户可能填充的功能能力或技能集。 本文介绍了[!DNL Adobe Workfront]中工作角色的各种用法。
 
@@ -50,6 +55,9 @@ ht-degree: 3%
 您可以将工作角色用于以下目的：
 
 * 您可以将用户与工作角色关联，以指明他们能够执行的技能。 您可以将一个用户与多个工作角色关联。 有关信息，请参阅[添加用户](../../../administration-and-setup/add-users/create-and-manage-users/add-users.md)和[编辑用户配置文件](../../../administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md)。
+<!-- becky check me: Added the next bullet to point to date effective job roles. Confirm the wording and placement. -->
+
+* <span class="preview">您可以为不同时间段的用户授予不同的工作角色。 然后，Workfront在计算成本和收入时，会使用在工作日期有效的工作角色。 有关信息，请参阅[编辑用户配置文件](../../../administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md)。</span>
 * 使用[!DNL Workfront]资源管理工具时，必须将用户与工作角色关联。 在某些情况下，这是在[!DNL Workfront]中管理资源的先决条件。 有关信息，请参阅[资源管理入门](../../../resource-mgmt/resource-mgmt-overview/get-started-resource-management.md)。
 * 您可以将工作角色添加到资源池。 与所添加角色关联的所有用户都将成为资源池的一部分。 有关信息，请参阅[创建资源池](../../../resource-mgmt/resource-planning/resource-pools/create-resource-pools.md)
 * 您可将工作角色用作占位符，以便在您还不知道谁可能能够完成工作时将他们分配给工作项。

@@ -13,12 +13,17 @@ product_v2:
 feature_v2:
   - id: a0dacc9f-0e23-495b-8e9f-a77c2e60b40c
     internal-label: Work management
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: b524776012c6437f9b753b437093ecfd8a8d387b
 workflow-type: tm+mt
-source-wordcount: '3627'
+source-wordcount: '3766'
 ht-degree: 0%
 ---
 # 收入和成本层次结构概览
+
+<!-- becky check me: Added the Preview notice below because this article now has highlighted date-effective job role content. The source says the date-effective-user-job-roles flag is currently on only for some customers (agency package, some sandboxes). Confirm whether the notice should instead say this is limited availability. Remove the notice and the preview highlighting when the feature is GA. -->
+
+<div class="preview">此页面上高亮显示的信息是指尚未普遍可用的功能。 它仅在“预览”环境中对所有客户可用。</div>
+
 
 {{ultimate-package}}
 
@@ -49,6 +54,21 @@ Workfront管理员可以选择设置有效日期，以确定记帐费率、成�
 >[!NOTE]
 >
 >未使用有效日期定义任务分配。 相反，分配会从系统提取适用的费率，无论这些费率来自费率卡、用户配置文件还是分配层覆盖。 有效日期可确保根据工作的时间应用正确的费率，但它们不会直接定义分配。
+
+<!-- becky check me: Added the next section to explain date effective job roles on users. Confirm: (1) the hierarchy steps below that use the user's primary job role now use the role that is valid on the date of the hours (actual) or across the planned dates (planned, averaged when the roles change); (2) a rate set on the user's profile still comes first; (3) the Exceptions section above says only the Primary role is used. Confirm that this is still true for dated roles. -->
+
+<div class="preview">
+
+### 用户的工作角色生效日期
+
+如果用户具有生效日期的工作角色，则本文层级中的工作角色费率是工作日期生效的用户工作角色的费率：
+
+* 对于实际成本和收入，Workfront在记录小时数当日使用用户的工作角色。
+* 对于计划成本和收入，Workfront在计划日期间使用用户的工作角色。 如果用户的角色在此期间发生变化，则平均比率。
+
+直接在用户配置文件上设置的费率始终优先于工作角色费率。 有关按日期定义工作角色的信息，请参阅[编辑用户配置文件](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md)。
+
+</div>
 
 ## 开单的工作角色概览
 

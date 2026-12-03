@@ -30,12 +30,17 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 43dda4542793db997d906b2afecaaee1ac829176
 workflow-type: tm+mt
-source-wordcount: '3451'
+source-wordcount: '3800'
 ht-degree: 1%
 ---
 # 编辑用户配置文件
+
+<!-- becky check me: Added the Preview notice below because this article now has highlighted date-effective job role content. The source says the date-effective-user-job-roles flag is currently on only for some customers (agency package, some sandboxes). Confirm whether the notice should instead say this is limited availability. Remove the notice and the preview highlighting when the feature is GA. -->
+
+<div class="preview">此页面上高亮显示的信息是指尚未普遍可用的功能。 它仅在“预览”环境中对所有客户可用。</div>
+
 
 作为Adobe Workfront管理员，您可以创建用户并管理现有用户的配置文件。 有关创建用户的信息，请参阅[添加用户](../../../administration-and-setup/add-users/create-and-manage-users/add-users.md)。
 
@@ -78,7 +83,7 @@ ht-degree: 1%
 
 {{step-1-to-users}}
 
-1. 选择用户，然后单击&#x200B;**编辑**&#x200B;图标![编辑图标](assets/edit-icon.png)。
+1. Select用户，然后单击&#x200B;**编辑**&#x200B;图标![编辑图标](assets/edit-icon.png)。
 
    此时将显示“编辑用户”框。
 
@@ -95,7 +100,7 @@ ht-degree: 1%
 
 * **电子邮件地址**：用户的电子邮件地址也是他们在Workfront中的用户名。 此字段区分大小写，并且必须是唯一的。 如果任何用户尝试在10分钟窗口内添加非唯一电子邮件地址3次，则会显示reCAPTCHA响应。
 
-  选择&#x200B;**我不是自动机**&#x200B;设置，然后才能继续。
+  在继续之前，请Select **我不是机器人**&#x200B;设置。
 
   如果您使用电子邮件允许列表并输入不在列表中的电子邮件域，则用户不会收到电子邮件通知。 有关允许列表的详细信息，请参阅[配置电子邮件](/help/quicksilver/administration-and-setup/get-started-wf-administration/configure-your-email-allowlist.md)。
 
@@ -163,7 +168,7 @@ ht-degree: 1%
 
 ### 通知
 
-选择应为新用户启用的电子邮件通知。
+Select应该为新用户启用的电子邮件通知。
 
 您可以选择即时通知和每日摘要通知。
 
@@ -173,7 +178,7 @@ ht-degree: 1%
 
 * **用户处于活动状态**：启用此选项可指示用户处于活动状态。 活动用户使用Workfront许可证。 禁用字段会取消激活用户并阻止他们登录Workfront。
 
-* **访问级别**：选择要分配给此用户的访问级别。
+* **访问级别**：Select要分配给此用户的访问级别。
 
   当用户分配访问级别时，您可以分配等于或低于您自己的访问级别的级别。 （例如，如果您的访问级别为“标准”，则不能分配“管理员”访问级别。）
 
@@ -208,7 +213,7 @@ ht-degree: 1%
 * **直接下属**：如果您为用户指定了公司，则还可以指定该用户的直接下属。 一个用户可以有多个直接下属。 如果用户没有先与公司关联，则不会显示此字段。
 * **主团队**：指定用户的主团队。 用户只能有一个主团队。 在分配布局模板或为分配给用户的任务和问题定义处理它按钮时，主团队非常重要。
 * **其他团队**：用户可以属于多个团队。 用户可以在主页区域查看分配给其任何团队的工作项。
-* **当前主组**：选择适当的组以分配用户。 这使用户能够访问与组共享的对象。 您还可以与用户的主组共享布局模板。
+* **当前主组**： Select为用户分配适当的组。 这使用户能够访问与组共享的对象。 您还可以与用户的主组共享布局模板。
 
   这是必填字段。 每个用户都必须与主组关联。 如果未选择主组，则您的主组将被指定为新用户的主组。
 
@@ -276,10 +281,36 @@ ht-degree: 1%
   有关配置资源管理首选项的信息，请参阅[配置资源管理首选项](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-resource-mgmt-preferences.md)。
 
 <!--
-<span class="preview">(Optional) Date effective job role assignments are used in financial calculations if the user's job role changes during a project.</span>
-
-  <span class="preview">Click **Define roles by date**, select the **Primary Role** and **Other Roles**, and enter the allocation percentage for each role. The roles could be the same as the existing roles (using different percentages), or new roles. Select the Start date when these roles become active. This can be a future date. When the newest roles become active, you can click **Show previous roles** to see the previous, inactive roles.</span>
+becky check me: Replaced the commented-out date effective job roles text with the content below, based on the feature flag overview for date-effective-user-job-roles. Please check:
+1. The UI labels: Define roles by date, Remove date definition, Show previous roles, and the Start date field. Confirm where the section appears relative to Primary Role and Other Roles.
+2. The source says roles are saved with dates only when the feature is on. When it is off, Job Roles shows without dates. Confirm that nothing else needs to be said about the off state.
+3. Confirm that the allocation percentages for each dated set of roles must also total 100%, as they do for the undated roles.
+4. Confirm the rule that a rate set directly on the user always overrides a role rate, and the list of areas that use the dated roles (actual cost and revenue, planned cost and revenue, staffing plans, Resource Planner).
+5. The example below (Junior Designer, Senior Designer, Art Director) comes from the source. Confirm the dates and wording.
 -->
+
+<div class="preview">
+
+（可选） **按日期定义角色**：如果某个用户的工作角色随时间而更改，您可以为不同时间段的用户提供不同的工作角色。 Workfront在计算财务信息时，会使用在工作日期处于活动状态的工作角色，而不是仅使用用户的当前角色。
+
+单击&#x200B;**按日期定义角色**，选择&#x200B;**主要角色**&#x200B;和&#x200B;**其他角色**，然后输入每个角色的分配百分比。 这些角色可以与现有角色（使用不同的百分比）相同，也可以是新角色。 这些角色生效后，在&#x200B;**开始日期** Select。 这可以是未来的日期。
+
+尚未开始的角色将显示在即将到来的块中，而已结束的角色将显示为已过期。 当最新的角色变为活动角色时，您可以单击&#x200B;**显示以前的角色**&#x200B;以查看以前的非活动角色。 要删除日期，请单击&#x200B;**删除日期定义**。
+
+例如，用户是一月到三月的资深Designer、四月到十二月的资深Designer以及第二年的艺术总监。 2月登录的小时数按Designer初级费率计算成本并记帐，5月登录的小时数按Designer高级费率记帐，即使用户成为艺术总监也是如此。 下一年的计划工作使用“艺术总监”费率。
+
+Workfront在以下方面使用“生效日期”工作角色：
+
+* 实际成本和收入，基于记录小时数日期的用户角色
+* 任务和分配的计划成本和收入。 如果用户的角色在计划日期内发生变化，则将平均费率。
+* 人员配置计划
+* 资源规划者中的每小时成本，即用户日期角色的平均比率
+
+>[!NOTE]
+>
+>直接在用户配置文件上设置的成本费率或记帐费率的优先级始终高于工作角色费率。 仅当用户在配置文件上未设置费率时，工作角色上的日期才会影响费率。
+
+</div>
 
 * **计划**：将计划与用户关联。 用户调度计算用户所分配任务的时间线。
 
@@ -301,9 +332,9 @@ ht-degree: 1%
   * 作为组管理员，您可以查看系统级时间表配置文件，以及与您管理的组相关联的时间表配置文件。
   * 作为具有Standard或Plan许可证并有权编辑用户的用户，您只能看到系统级时间表配置文件。 有关组级时间表配置文件的详细信息，请参阅[创建、编辑和分配时间表配置文件](/help/quicksilver/timesheets/create-and-manage-timesheets/create-timesheet-profiles.md)。
 
-* **默认小时类型**：为用户选择默认小时类型。 这是用户记录时间时默认使用的小时类型。
-* **可用小时类型**：选择用户应可用的小时类型。 这些小时类型在Workfront中用户可以记录时间的任意位置均可见。 用户只能看到在项目级别以及用户级别启用的小时类型。 有关用户可用的小时类型的详细信息，请参阅[定义小时类型和可用性](/help/quicksilver/timesheets/create-and-manage-timesheets/define-hour-types-and-availability.md)。
-* **在**&#x200B;中记录时间：选择用户应在小时还是天中记录工作项的时间。 有关详细信息，请参阅[配置时间是以小时还是天数记录](/help/quicksilver/timesheets/config-timesheet-prefs/config-time-logged-hrs-days.md)。
+* **默认小时类型**： Select是用户的默认小时类型。 这是用户记录时间时默认使用的小时类型。
+* **可用小时类型**： Select用户应可用的小时类型。 这些小时类型在Workfront中用户可以记录时间的任意位置均可见。 用户只能看到在项目级别以及用户级别启用的小时类型。 有关用户可用的小时类型的详细信息，请参阅[定义小时类型和可用性](/help/quicksilver/timesheets/create-and-manage-timesheets/define-hour-types-and-availability.md)。
+* **在**&#x200B;中记录时间： Select用户应在小时还是天为工作项记录时间。 有关详细信息，请参阅[配置时间是以小时还是天数记录](/help/quicksilver/timesheets/config-timesheet-prefs/config-time-logged-hrs-days.md)。
 * **FTE**：这是该用户的等效全职。 仅当系统级别的资源管理首选项设置为默认计划时，Workfront才使用此数字根据默认计划计算用户可用性。
 
   FTE表示用户可在工作上花费的时间。 这包括管理费用以及在项目工作上花费的时间。 例如，在会议或培训中花费的时间也包含在FTE中。
@@ -358,14 +389,14 @@ ht-degree: 1%
 存在费率的Workfront区域（如工作角色和用户）支持费率属性。 将属性应用于用户配置文件后，其分配会自动解析为正确的费率。
 
 1. 单击&#x200B;**添加新集**。
-1. 选择属性值。
+1. Select属性值。
 
    Workfront管理员可设置可用属性。 这些可能包括代理、地点、成本中心、客户或您的组织所需的其他属性。
 
 1. （可选）要添加另一组具有有效日期的属性，请执行以下操作：
 
    1. 单击&#x200B;**添加新集**。
-   1. 为当前属性集选择&#x200B;**结束日期**。
+   1. Select当前属性集的&#x200B;**结束日期**。
 
       将自动添加下一组的&#x200B;**开始日期**。
 
