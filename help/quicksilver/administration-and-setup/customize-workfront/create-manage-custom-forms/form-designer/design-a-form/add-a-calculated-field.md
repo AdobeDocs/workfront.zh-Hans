@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4867969d04ee8f7317558ee0d31a1c707bdf57c0
+source-git-commit: a4641e0761e653ccc6925b4511336386dfadad64
 workflow-type: tm+mt
-source-wordcount: '2792'
+source-wordcount: '2841'
 ht-degree: 1%
 ---
 # 将计算字段添加到表单
@@ -64,6 +64,8 @@ ht-degree: 1%
 >[!NOTE]
 >
 >对直接字段的更改会自动触发计算字段值的更新。 （直接字段是Workfront API Explorer中可用的字段，或者是附加到对象的自定义表单中的自定义字段。） 对引用或公式的更改需要手动重新计算字段值。
+
+<span class="preview">若要在多个自定义表单中重用表达式，可在计算中引用公式常量。 有关详细信息，请参阅[创建和使用公式常量](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/formula-constants.md).</span>
 
 ## 访问权限要求
 
@@ -106,8 +108,8 @@ ht-degree: 1%
 >更改计算表达式可能导致对象上的字段值过时。 要确保始终在这些字段中查看最新计算，请执行以下操作之一：
 >
 >* 在附加的自定义表单中保存已编辑数据的对象后，单击该对象主页上的&#x200B;**更多**&#x200B;图标![更多图标](assets/more-icon.png)，然后&#x200B;**重新计算自定义表达式**。
->* 批量编辑对象时，请选择&#x200B;**重新计算自定义表达式**&#x200B;选项。
->* 在自定义表单上编辑计算的自定义字段时，选择更新以前的计算选项。
+>* 批量编辑对象时，Select的&#x200B;**重新计算自定义表达式**&#x200B;选项。
+>* 在自定义表单上编辑计算的自定义字段时，Select更新以前的计算选项。
 
 要重用现有的计算自定义字段，请执行以下操作：
 
@@ -189,7 +191,7 @@ ht-degree: 1%
      </tr>
      <tr>
       <td>标记为收藏</td>
-      <td><span class="preview">选择此选项可使字段在列表和报表中构建筛选器、视图和分组时显示为建议字段，并显示在表单设计器中的字段库的顶部。</span></td>
+      <td><span class="preview">Select此选项可让字段在列表和报表中构建筛选器、视图和分组时显示为建议字段，并显示在表单设计器中的字段库的顶部。</span></td>
      </tr>
      <tr>
       <td>活动</td>
@@ -215,7 +217,7 @@ ht-degree: 1%
    </table>
 
 1. 在&#x200B;**计算**&#x200B;框中，开始生成计算：
-   1. 单击&#x200B;**最大化**&#x200B;以打开计算编辑器并构建计算。
+   1. 单击&#x200B;**最大化**以打开计算编辑器并构建计算。
       计算通常以表达式开头，后跟括号，其中包含将自定义表单附加到对象时要引用的字段。
 
       每个字段都必须用大括号括起来。 当您开始键入字段名称时，系统会提供建议，您可以选择一个来将其插入到计算中。
@@ -331,6 +333,8 @@ ht-degree: 1%
       展开&#x200B;**字段**&#x200B;下的对象名称以查看该对象的所有可用字段。 此列表限制为200项。 如果您知道字段名称，则可以搜索它。
 
       您也可以在大文本框中开始键入表达式或字段，然后在显示时将其选定。 每个项目都以“F”（表示字段）或“E”（表示表达式）显示。
+
+      <span class="preview">若要插入可重复使用的表达式，请在&#x200B;**公式常量**&#x200B;节中选择公式常量。 有关详细信息，请参阅[创建和使用公式常量](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/formula-constants.md).</span>
 
       如果键入左圆括号，则会自动添加右圆括号。
 
