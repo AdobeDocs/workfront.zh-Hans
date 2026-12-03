@@ -4,9 +4,9 @@ description: 2027年第一季度管理员增强功能
 author: Becky
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 0ea55dca0d6ac19d484741b3418e1238ac68c44e
+source-git-commit: a4449aa9bb4f50e8bb84d12d8ff79b0bed36a141
 workflow-type: tm+mt
-source-wordcount: '558'
+source-wordcount: '1127'
 ht-degree: 0%
 ---
 
@@ -14,7 +14,121 @@ ht-degree: 0%
 
 本页介绍了管理员在2027年第一季度发布中对“预览”环境所做的增强。 如上所述，这些增强功能将在“生产”环境中提供。
 
-有关2027年第一季度发布周期中此时可用的所有更改列表，请参阅[&#x200B; 2027年第一季度发布概述](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-release-overview.md)。
+有关2027年第一季度发布周期中此时可用的所有更改列表，请参阅[ 2027年第一季度发布概述](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-release-overview.md)。
+
+## 用于在批量编辑中应用高级显示逻辑的新系统首选项
+
+>[!NOTE]
+>
+>预览： 2026年12月3日
+>生产快速发布： 2026年12月17日
+>适用于所有人的生产： 2027年1月21日
+>[!BADGE 工作流程Prime或更高版本]{type=Informative}
+
+现在，您可以使用系统首选项中的新设置来配置批量编辑对象时高级显示逻辑是否正常工作。
+
+选择&#x200B;**在批量编辑中启用高级显示逻辑**&#x200B;时，将在批量编辑对象期间计算并应用高级显示逻辑。 字段的可见性和行为可根据配置的规则和条件动态控制。
+
+未选择该选项时，逻辑不会应用于批量选定对象上的字段。
+
+目前，选项仅适用于高级显示逻辑，不适用于任何其他逻辑类型。
+
+有关详细信息，请参阅[配置系统首选项](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md)和[将逻辑规则添加到自定义表单和字段](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/display-skip-logic-form-designer.md)。
+
+## 将基本显示逻辑转换为高级显示逻辑
+
+>[!NOTE]
+>
+>预览： 2026年12月3日
+>生产快速发布： 2026年12月17日
+>适用于所有人的生产： 2027年1月21日
+>[!BADGE 工作流程Prime或更高版本]{type=Informative}
+
+如果将基本显示逻辑应用于自定义表单上的字段，并且启用了高级逻辑选项，则现有的基本逻辑会自动转换为高级显示逻辑公式。 您无需重新创建逻辑。
+
+有关详细信息，请参阅[将逻辑规则添加到自定义表单和字段](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/display-skip-logic-form-designer.md)。
+
+## 在布局模板中将自定义应用程序添加为固定页面
+
+>[!NOTE]
+>
+>预览： 2026年12月3日
+>生产快速发布： 2026年12月17日
+>适用于所有人的生产： 2027年1月21日
+
+系统用户当前能够转到Workfront中的自定义应用程序，并将其设置为个人固定页面。 通过此增强功能，管理员可以将自定义应用程序作为固定页面添加到布局模板中。
+
+自定义应用程序必须单独创建，才能在布局模板中用作固定页面选项。
+
+有关详细信息，请参阅[使用布局模板自定义固定页面](/help/quicksilver/administration-and-setup/customize-workfront/use-layout-templates/customize-pinned-pages.md)和[使用Adobe App Builder为Workfront创建自定义应用程序](/help/quicksilver/app-builder/app-builder.md)。
+
+<!--
+
+## Control MCP tools access by access level
+
+>[!NOTE]
+>
+>Preview: December 3, 2026
+>Production fast release: December 17, 2026
+>Production for everyone: January 21, 2027
+
+You can now control what each user can do through the Workfront MCP server by setting an MCP tools access level on each access level. Choose from No access, Read, Create, or Update/Delete. Users see, and can call, only the MCP tools their access level allows.
+
+You can set the access for a single access level or for multiple access levels at once.
+
+The Read-only MCP tools and Write MCP tools options in System Preferences have been replaced by MCP tools access levels.
+
+For more information, see [Grant access to MCP tools](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-mcp-tools.md).
+
+## Share companies
+
+>[!NOTE]
+>
+>Preview: December 3, 2026
+>Production fast release: December 17, 2026
+>Production for everyone: January 21, 2027
+
+You can now share companies in Adobe Workfront, the same way you share other objects such as projects and tasks. Users with permission to share companies can grant other users, teams, roles, groups, companies, or business profiles View or Manage permissions on a company. You can also set whether only invited people can access a company or everyone in the system can view it, and copy a link to a company to send to someone.
+
+Administrators can control who can share companies by enabling the Share option for companies in an access level.
+
+For more information, see [Share a company](/help/quicksilver/workfront-basics/grant-and-request-access-to-objects/share-a-company.md) and [Grant access to companies](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-companies.md).
+
+-->
+
+## 自定义季度更改
+
+>[!NOTE]
+>
+>预览： 2026年12月3日
+>生产快速发布： 2026年12月17日
+>适用于所有人的生产： 2027年1月21日
+
+“设置”中的“自定义季度”区域已重命名为“日期和事件”。
+
+根据贵公司已购买的包，作为系统管理员，您可能会遇到以下情况：
+
+* 对于具有Workfront包的客户，“设置”中的“自定义季度”区域已重命名为“日期和事件”。 对于这些客户，此区域中的功能没有更改。
+* 对于具有Workfront和规划包的客户，除了将“自定义季度”区域重命名为“日期”和“事件”外，还向新区域添加了以下三个部分：
+  * 自定义季度
+  * 地区节假日
+  * 自定义事件
+
+您现在可以在其他区域（包括假日或自定义事件）中配置自定义日历。 假日和自定义事件显示在Workfront Planning的时间轴和日历视图中。 它们在Workfront中不可见。
+
+有关详细信息，请参阅[配置自定义季度、日期和事件](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md)。
+
+## 公式常量
+
+>[!NOTE]
+>
+>预览： 2026年12月2日
+>生产快速发布：待定
+>为所有人生产：待定
+
+管理员现在可以创建公式常量：可在计算字段中引用的全局定义的可重用表达式。 在&#x200B;**设置** > **自定义Forms** > **公式常量**&#x200B;中定义一次表达式，然后在多个自定义表单的计算字段中使用{CONST:constantName}语法引用该表达式，而不会重复计算逻辑。 公式常量还可以引用其他公式常量。
+
+<!-- NEEDS HELP LINK: the CSV release note has an empty link "For more information, see []()." Add the article before publishing. -->
 
 ## 可用于Workfront Planning的环境升级
 
@@ -48,7 +162,7 @@ Workfront管理员现在可以将Workfront Planning工作区及其对象从一�
 
 有关详细信息，请参阅[共享自定义表单](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/share-access-to-a-custom-form.md)。
 
-## 将自定义字段标记为收藏
+## 将自定义字段标记为特色字段
 
 >[!NOTE]
 >
@@ -56,9 +170,9 @@ Workfront管理员现在可以将Workfront Planning工作区及其对象从一�
 >生产快速发布： 2026年12月17日
 >适用于所有人的生产： 2027年1月21日
 
-现在，您可以在字段列表或自定义表单设计器中将自定义字段标记为收藏。 当您使用某些列表和报告（例如项目、任务和问题列表）并构建过滤器、视图和分组时，收藏字段显示在建议部分中可用字段列表的顶部。
+现在，您可以在字段列表或自定义表单设计器中将自定义字段标记为特色字段。 当您使用某些列表和报告（例如项目、任务和问题列表）并构建筛选器、视图和分组时，这些字段显示在&#x200B;**精选字段**&#x200B;部分中的可用字段列表顶部。
 
-标记为收藏夹的字段也会显示在表单设计器中的字段库顶部。
+标记为精选的字段也会显示在表单设计器中的字段库的顶部。
 
 有关详细信息，请参阅[创建自定义表单](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)。
 
