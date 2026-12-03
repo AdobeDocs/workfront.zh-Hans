@@ -28,12 +28,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 039e2feb5b235023f23405bc17f098cf0872e294
+source-git-commit: 7da34e4e87518dc88dab658c9cc198ca9eef4c0a
 workflow-type: tm+mt
-source-wordcount: '3574'
+source-wordcount: '3612'
 ht-degree: 0%
 ---
 # 向自定义表单和字段添加逻辑规则
+
+{{preview-fast-release-general}}
 
 利用逻辑规则，可进一步自定义表单上的字段。
 
@@ -133,8 +135,8 @@ ht-degree: 0%
 1. 单击&#x200B;**自定义Forms**。
 1. 创建新的自定义表单或打开现有表单。 有关详细信息，请参阅[创建自定义表单](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)。
 1. 根据需要向表单添加字段。 必须在要显示的目标字段之前放置至少一个多选字段（单选按钮、下拉列表或复选框）。
-1. 选择目标字段并单击&#x200B;**添加逻辑**。
-1. 选择逻辑生成器上的&#x200B;**显示**&#x200B;选项卡。
+1. Select目标字段，然后单击&#x200B;**添加逻辑**。
+1. 在逻辑生成器上Select **显示**&#x200B;选项卡。
 1. 单击&#x200B;**添加显示规则**。
 
    ![显示逻辑生成器](assets/simple-display-logic1.png)
@@ -174,7 +176,7 @@ ht-degree: 0%
 
 请注意，`123abc`表示资源管理器的角色ID。
 
-为角色![&#128279;](assets/advanced-display-on-form1.png)显示的表单节
+为角色](assets/advanced-display-on-form1.png)显示的![表单节
 
 具有不同角色ID的相同条件将应用于“项目财务KPI”部分，以定义只有财务顾问角色可以查看该部分。
 
@@ -191,11 +193,15 @@ ht-degree: 0%
 1. 单击&#x200B;**自定义Forms**。
 1. 创建新的自定义表单或打开现有表单。 有关详细信息，请参阅[创建自定义表单](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)。
 1. 根据需要向表单添加字段。
-1. 选择要应用逻辑的字段，然后单击&#x200B;**添加逻辑**。
-1. 选择逻辑生成器上的&#x200B;**显示**&#x200B;选项卡。
+1. Select要应用逻辑的字段，然后单击&#x200B;**添加逻辑**。
+1. 在逻辑生成器上Select **显示**&#x200B;选项卡。
 1. 打开&#x200B;**高级模式**。
 
    对于不支持显示逻辑的简单模式的字段类型，此选项可能会自动启用。
+
+   >[!NOTE]
+   >
+   ><span class="preview">如果基本显示逻辑已应用于该字段，则打开高级模式时，现有的基本逻辑将自动转换为高级显示逻辑公式。 您无需重新创建逻辑。</span>
 
    显示逻辑的![高级模式](assets/advanced-display-logic-blank-editor.png)
 
@@ -216,8 +222,8 @@ ht-degree: 0%
 1. 单击&#x200B;**自定义Forms**。
 1. 创建新的自定义表单或打开现有表单。 有关详细信息，请参阅[创建自定义表单](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)。
 1. 根据需要向表单添加字段。 跳过逻辑的定义字段必须是多选字段（单选按钮、下拉列表或复选框）。
-1. 选择定义字段，然后单击屏幕左下角的&#x200B;**添加逻辑**。
-1. 选择逻辑生成器上的&#x200B;**跳过**&#x200B;选项卡。
+1. Select定义字段，然后单击屏幕左下角的&#x200B;**添加逻辑**。
+1. 在逻辑生成器上Select **跳过**&#x200B;选项卡。
 1. 单击&#x200B;**添加跳过规则**。
 
    ![跳过逻辑生成器](assets/skip-logic1.png)
@@ -227,7 +233,7 @@ ht-degree: 0%
    1. 定义字段显示在生成器中。 这是您选择将跳过逻辑应用到的字段。
    1. 第一个选项是选择选择值。 只有已为该字段定义的值可用。
    1. 第二个选项是&#x200B;**已选择**&#x200B;或&#x200B;**未选择**。 选择&#x200B;**选定**&#x200B;意味着在选择该值时，将显示目标字段并跳过其中的字段。 选择&#x200B;**未选择**&#x200B;表示在定义字段中选择任何其他值时，将显示目标字段并跳过其中的字段。
-   1. 第三个选项是目标字段，或跳至的位置。 选择字段名称或&#x200B;**表单**&#x200B;的结尾。 您可能需要先单击“空”一词，然后再选择一个选项。
+   1. 第三个选项是目标字段，或跳至的位置。 Select字段名称或&#x200B;**表单**&#x200B;的结尾。 您可能需要先单击“空”一词，然后再选择一个选项。
 
       ![跳过逻辑生成器](assets/skip-logic2.png)
 
@@ -268,8 +274,8 @@ IF({status} = 'PLN', ARRAY({description}, ','))
 1. 单击&#x200B;**自定义Forms**。
 1. 创建新的自定义表单或打开现有表单。 有关详细信息，请参阅[创建自定义表单](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)。
 1. 根据需要向表单添加字段。
-1. 选择要应用逻辑的字段，然后单击&#x200B;**添加逻辑**。
-1. 选择逻辑生成器上的&#x200B;**默认值**&#x200B;选项卡。
+1. Select要应用逻辑的字段，然后单击&#x200B;**添加逻辑**。
+1. 在逻辑生成器上Select **默认值**&#x200B;选项卡。
 
    ![默认值逻辑生成器](assets/default-value-blank-editor.png)
 
@@ -313,8 +319,8 @@ IF({DE:Budget Field} < 0,
 1. 单击&#x200B;**自定义Forms**。
 1. 创建新的自定义表单或打开现有表单。 有关详细信息，请参阅[创建自定义表单](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)。
 1. 根据需要向表单添加字段。
-1. 选择要应用逻辑的字段，然后单击&#x200B;**添加逻辑**。
-1. 选择逻辑生成器上的&#x200B;**验证**&#x200B;选项卡。
+1. Select要应用逻辑的字段，然后单击&#x200B;**添加逻辑**。
+1. 在逻辑生成器上Select **验证**&#x200B;选项卡。
 
    ![验证逻辑生成器](assets/validation-logic-blank-editor.png)
 
@@ -355,8 +361,8 @@ IF(
 1. 单击&#x200B;**自定义Forms**。
 1. 创建新的自定义表单或打开现有表单。 有关详细信息，请参阅[创建自定义表单](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)。
 1. 根据需要向表单添加字段。
-1. 选择要应用逻辑的字段，然后单击&#x200B;**添加逻辑**。
-1. 选择逻辑生成器上的&#x200B;**格式化**&#x200B;选项卡。
+1. Select要应用逻辑的字段，然后单击&#x200B;**添加逻辑**。
+1. 在逻辑生成器上Select **格式化**&#x200B;选项卡。
 
    ![正在格式化逻辑生成器](assets/formatting-logic-blank-editor.png)
 
@@ -418,8 +424,8 @@ IF($$USER.{role}.{name}="Resource Manager", true)
 1. 单击&#x200B;**自定义Forms**。
 1. 创建新的自定义表单或打开现有表单。 有关详细信息，请参阅[创建自定义表单](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)。
 1. 根据需要向表单添加字段。
-1. 选择要应用逻辑的字段，然后单击&#x200B;**添加逻辑**。
-1. 选择逻辑生成器上的&#x200B;**可编辑性**&#x200B;选项卡。
+1. Select要应用逻辑的字段，然后单击&#x200B;**添加逻辑**。
+1. 在逻辑生成器上Select **可编辑性**&#x200B;选项卡。
 
    ![可编辑性逻辑生成器](assets/editability-blank-editor.png)
 
