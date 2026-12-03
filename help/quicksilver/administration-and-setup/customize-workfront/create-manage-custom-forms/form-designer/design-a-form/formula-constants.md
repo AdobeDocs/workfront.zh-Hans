@@ -95,14 +95,14 @@ ht-degree: 3%
 >**示例：**&#x200B;以下公式常量计算项目的计划开始日期与自定义发布日期之间的天数。
 >
 ><table style="table-layout:auto">
-&gt; <col>
-&gt; <col>
-&gt; <tbody>
-&gt;  <tr><td role="rowheader">名称</td><td>DaysUntilRelease</td></tr>
-&gt;  <tr><td role="rowheader">表达式</td><td><code>DATEDIFF({DE:releaseDate}, {plannedStartDate})</code></td></tr>
-&gt;  <tr><td role="rowheader">描述</td><td>计算计划开始日期与发布日期之间的天数。</td></tr>
-&gt; </tbody>
-&gt;</table>
+>&gt; <col>
+>&gt; <col>
+>&gt; <tbody>
+>&gt;  <tr><td role="rowheader">名称</td><td>DaysUntilRelease</td></tr>
+>&gt;  <tr><td role="rowheader">表达式</td><td><code>DATEDIFF({DE:releaseDate}, {plannedStartDate})</code></td></tr>
+>&gt;  <tr><td role="rowheader">描述</td><td>计算计划开始日期与发布日期之间的天数。</td></tr>
+>&gt; </tbody>
+>&gt;</table>
 >
 >此表达式将本机字段(`plannedStartDate`)和自定义字段(`releaseDate`)组合在一起。
 
