@@ -32,9 +32,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '1061'
+source-wordcount: '1083'
 ht-degree: 1%
 ---
 # 编辑字段设置
@@ -51,7 +51,11 @@ ht-degree: 1%
 
 您可以在Adobe Workfront规划中编辑现有字段的设置。
 
-有关创建Adobe Workfront Planning字段的信息，请参阅[创建字段](/help/quicksilver/planning/fields/create-fields.md)。
+编辑字段与创建字段类似。 有关创建Adobe Workfront Planning字段的信息，请参阅[创建字段](/help/quicksilver/planning/fields/create-fields.md)。
+
+>[!NOTE]
+>
+>创建和保存字段后，有关字段的某些信息不可编辑。
 
 本文介绍了如何编辑Workfront Planning字段的设置。 有关编辑记录的字段值的信息，请参阅[编辑记录](/help/quicksilver/planning/records/edit-records.md)。
 
@@ -187,7 +191,7 @@ Old:
   >不会通知其他用户字段配置已更改。
 
 * 您可以从连接的记录中编辑现有查找字段。
-* 除了按照本文的[编辑字段设置](#edit-field-settings-1)部分中所述编辑字段外，在表视图中编辑记录时，在更新字段值时，还可以编辑单选或多选字段的选项。 有关信息，请参阅本文中在表视图[&#128279;](#add-new-choices-to-an-existing-select-field-when-editing-records-in-the-table-view)中编辑记录时将新选择添加到现有选择字段。
+* 除了按照本文的[编辑字段设置](#edit-field-settings-1)部分中所述编辑字段外，在表视图中编辑记录时，在更新字段值时，还可以编辑单选或多选字段的选项。 有关信息，请参阅本文中在表视图](#add-new-choices-to-an-existing-select-field-when-editing-records-in-the-table-view)中编辑记录时[将新选择添加到现有选择字段。
 
 <!--at production - April 10, 2025 - remove the last bullet altogether-->
 

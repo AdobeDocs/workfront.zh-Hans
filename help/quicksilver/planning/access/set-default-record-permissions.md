@@ -17,18 +17,16 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '707'
-ht-degree: 3%
+source-wordcount: '973'
+ht-degree: 2%
 ---
 
 # 设置记录的默认权限
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">此页面上高亮显示的信息引用了尚未公开的功能。 它仅在“预览”环境中对所有客户可用。 在发布到“预览”版之后，启用了“快速发布”的客户的生产环境中每月还会提供相同的功能。</span>\
+<span class="preview">有关快速发布的信息，请参阅[为您的组织启用或禁用快速发布](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)。</span>
 
 {{planning-important-intro}}
 
@@ -104,6 +102,11 @@ at GA, check that the Workfront plans article linked below has Planning info
 
 ## 为工作区配置默认记录权限
 
+>[!IMPORTANT]
+>
+><span class="preview">无法再为“预览”环境中的工作区配置默认记录权限。</span>
+
+
 1. 前往工作区> **更多**&#x200B;菜单![更多菜单](assets/more-menu.png) > **设置** > **记录类型**。
 
    ![Workspace记录类型设置区域](assets/workspace-record-types-settings-area.png)
@@ -129,6 +132,10 @@ at GA, check that the Workfront plans article linked below has Planning info
 
 ## 为记录类型配置默认记录权限
 
+根据您用于访问记录的环境，为记录类型配置默认记录权限会有所不同。
+
+### 为生产中的记录类型配置默认记录权限
+
 1. 转到记录类型> **更多**&#x200B;菜单![更多菜单](assets/more-menu.png) > **设置** > **记录设置**。
 
    ![记录类型设置区域中的“记录设置”选项卡](assets/record-settings-tab-in-record-type-settings-area.png)
@@ -146,3 +153,27 @@ at GA, check that the Workfront plans article linked below has Planning info
    >* 您只能选择对记录类型具有Contribute或Manage权限的实体。
 
    更改会自动保存。 保存后，规则将立即生效，并自动应用于为该记录类型创建的所有记录。
+
+
+<div class="preview">
+
+### 在预览中为记录类型配置默认记录权限
+
+1. 转到记录类型> **更多**&#x200B;菜单![更多菜单](assets/more-menu.png) > **设置** > **记录设置**。
+
+   ![记录类型设置区域中的“记录设置”选项卡](assets/record-settings-tab-in-record-type-settings-area-with-only-invited-drop-down.png)
+1. Select **有权访问该记录类型的所有人都可以在“权限”下拉菜单中查看**，以授予每个人查看该记录类型中所有记录的权限。
+1. （可选）从记录类型中取消选择&#x200B;**继承权限**&#x200B;的&#x200B;**关闭**&#x200B;设置。 取消选择此项时，没有用户将从记录类型继承权限。
+
+   记录创建者始终有权管理其记录。
+
+1. 从“权限”下拉菜单中，选择&#x200B;**只有受邀人员才能访问**，然后在&#x200B;**Select人员**&#x200B;字段中添加用户、组、团队、角色或公司。
+1. 调整您添加的每个实体的权限。
+
+   >[!NOTE]
+   >
+   >记录创建者始终包括在内，不能删除。
+
+   更改会自动保存。 保存后，规则将立即生效，并自动应用于为该记录类型创建的所有记录。
+
+</div>

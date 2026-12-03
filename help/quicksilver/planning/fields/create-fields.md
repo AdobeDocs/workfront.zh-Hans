@@ -32,13 +32,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
+source-git-commit: a9ad793f64b8a9399ba158a49adfff62de076bfa
 workflow-type: tm+mt
-source-wordcount: '6105'
+source-wordcount: '6309'
 ht-degree: 1%
 ---
 <!--
-Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=zh-Hans ??
+Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=en ??
 -->
 
 <!--
@@ -249,9 +249,9 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
 
    >[!TIP]
    >
-   >不能在其辅助工作区<!--in the Production environment-->中为全局记录类型创建字段。
+   >您无法在生产环境的辅助工作区中为全局记录类型创建字段。
    >
-   ><!--<span class="preview">You can create fields for a global record type in the secondary workspace in the Preview environment.</span>-->
+   ><span class="preview">您可以在预览环境的辅助工作区中为全局记录类型创建字段。 辅助工作区的本地字段仅在该工作区中可见。</span>
 
 
 1. 单击记录类型的卡。
@@ -309,12 +309,9 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
 
    >[!IMPORTANT]
    >
-   >保存字段后，无法更改该字段的字段类型。
-
-   <!--
-    Add this to the IMPORTANT above and make it a NOTE - should do directly to Prod:
-    * You can use any keyword that might be related to any of the field type names. For example, a search for "Budget" will display the Number or Currency field type.
-    -->
+   >* 保存字段后，无法更改该字段的字段类型。
+   >
+   >* 您可以使用可能与任何字段类型名称相关的任何关键字。 例如，搜索“Budget”将显示数字或货币字段类型。
 
 1. 继续添加每个字段，如下节所述。
 1. （可选和条件）添加字段后，将鼠标悬停在表视图列标题中的字段名称上，单击&#x200B;**更多**&#x200B;下拉菜单，然后单击&#x200B;**编辑字段**&#x200B;以编辑该字段。
@@ -605,6 +602,23 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
    * **描述**：有关该字段的其他信息。 当您将鼠标悬停在表中的字段列上时，或者在记录的详细信息页面中单击字段名称旁边的信息图标时，将显示字段的描述。
    * **货币**：要在此字段中显示的货币类型。 这是国际标准化组织(ISO)的货币列表。
    * **精度**：要为该字段记录的小数位数。 您最多可以显示6个小数。
+
+   <div class="preview">
+
+   * **财务数据访问类型**： Select是用户在其访问级别中查看或编辑此字段之前必须拥有的财务数据访问类型的选项。 从以下选项访问Select；
+
+     * **无需权限**：他们将不需要财务数据访问权限来访问此字段。
+     * **常规**：如果具有&#x200B;**查看常规财务**，则可以查看该字段；如果具有&#x200B;**编辑常规财务**，则可以编辑字段值。
+     * **计费**：如果他们具有&#x200B;**查看计费费率**，则可以查看该字段；如果他们具有&#x200B;**编辑计费费率**，则可以编辑字段值。
+     * **成本**：如果他们具有&#x200B;**查看成本费率**，则可以查看该字段；如果他们具有&#x200B;**编辑成本费率**，则可以编辑该字段值。
+
+     >[!NOTE]
+     >
+     >只有货币类型字段需要拥有财务数据的权限。 有关信息，请参阅[授予对财务数据的访问权限](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md)。
+
+
+   </div>
+
    * **允许负数**：如果要允许此字段中的货币值为负数，请Select此选项。 默认情况下，此选项处于未选中状态。
    * **字段访问权限**：指示您希望其他用户对此字段具有的权限。
 
