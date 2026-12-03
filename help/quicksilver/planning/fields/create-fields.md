@@ -32,13 +32,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
+source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
 workflow-type: tm+mt
-source-wordcount: '5688'
+source-wordcount: '6105'
 ht-degree: 1%
 ---
 <!--
-Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=zh-Hans ??
+Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=en ??
 -->
 
 <!--
@@ -340,9 +340,9 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
    * **名称**：字段的名称，它将显示在表或记录的详细信息页面中。<!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **描述**：有关该字段的其他信息。 当您将鼠标悬停在表中的字段列标题上，或者单击记录详细信息页面中字段名称旁边的信息图标时，将显示字段说明。
 
-   <!--
-    * <span class="preview">**Make this field's values unique for all records**: Activate this setting if you want the field values for all record of this type to be unique. For example, if this field stores a unique text identifier like Serial code, the code must be unique for each record. If the field is imported in a secondary record space of a global record type, the field restriction applies in the secondary workspace as well. However, the values are restricted only for records that belong to the same workspace. As you create or edit records, any duplicate values are highlighted with a warning. The warning applies for all records, regardless how you create or edit them (manually, through importing them, using  request form, or using the Workfront MCP server). </span>
-    -->
+   * <span class="preview">**使此字段值对于所有记录唯一**：如果您希望此类型的所有记录的字段值是唯一的，请激活此设置。 例如，如果此字段存储唯一文本标识符（如序列代码），则每个记录的代码必须是唯一的。 如果在全局记录类型的次记录空间中导入字段，则字段限制也将在次工作区中应用。 但是，只有属于同一工作区的记录才会限制这些值。 创建或编辑记录时，任何重复的值都会以警告突出显示。 警告适用于所有记录，无论您如何创建或编辑记录（通过手动导入记录、使用请求表单或使用Workfront MCP服务器）。</span>
+
+   * **字段访问权限**：指示您希望其他用户对此字段具有的权限。
 1. 单击&#x200B;**创建**。
 
    新的单行字段作为列添加到记录类型，其值可以与记录相关联。
@@ -369,6 +369,7 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
 1. 在&#x200B;**新建字段**&#x200B;选项卡中添加以下信息：
    * **名称**：字段的名称，它将显示在表或记录的详细信息页面中。<!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **描述**：有关该字段的其他信息。 当您将鼠标悬停在表中的字段列上时，或者在记录的详细信息页面中单击字段名称旁边的信息图标时，将显示字段的描述。
+   * **字段访问权限**：指示您希望其他用户对此字段具有的权限。
 1. 单击&#x200B;**创建**。
 
    新的段落字段作为列添加到记录类型，其值可以与记录相关联。
@@ -425,6 +426,7 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
    > ![显示值切换](assets/show-values-toggle-and-choices-with-values.png)
 
 1. （可选）在API调用和其他集成中使用选项值。
+1. 更新&#x200B;**字段访问权限**&#x200B;字段，以指示您希望其他用户对此字段具有的权限。
 
 ### 单选 {#single-select}
 
@@ -475,6 +477,7 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
    > ![显示值切换](assets/show-values-toggle-and-choices-with-values.png)
 
 1. （可选）在API调用和其他集成中使用选项值。
+1. 更新&#x200B;**字段访问权限**&#x200B;以指示您希望其他用户对此字段具有的权限。
 
 ### 日期 {#date}
 
@@ -501,6 +504,7 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
      * **24hr**：例如：18:00
      * **12hr**：例如：下午6:00
      * **向所有用户显示相同的时区**，然后选择&#x200B;**时区**：如果您希望向所有查看字段的用户显示相同的时间戳，而不考虑他们用户的时区，请选中Select。 所选时区将添加到此字段的列标题。
+   * **字段访问权限**：指示您希望其他用户对此字段具有的权限。
 
 1. 单击&#x200B;**创建**。
 
@@ -525,11 +529,12 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
 
    * **名称**：字段的名称，它将显示在表或记录页中。
    * **描述**：有关该字段的其他信息。 当您将鼠标悬停在表中的字段列上时，或者在记录的详细信息页面中单击字段名称旁边的信息图标时，将显示字段的描述。
-   <!--
-    * <span class="preview">**Make this field's values unique for all records**: Activate this setting if you want the field values for all record of this type to be unique. For example, if this field stores a unique number identifier like Serial number, the number must be unique for each record. If the field is imported in a secondary record space of a global record type, the field restriction applies in the secondary workspace as well. However, the values are restricted only for records that belong to the same workspace. As you create or edit records, any duplicate values are highlighted with a warning. The warning applies for all records, regardless how you create or edit them (manually, through importing them, using  request form, or using the Workfront MCP server). </span>
-    -->
+
+   * <span class="preview">**使此字段值对于所有记录唯一**：如果您希望此类型的所有记录的字段值是唯一的，请激活此设置。 例如，如果此字段存储唯一编号标识符（如序列号），则每个记录的编号必须是唯一的。 如果在全局记录类型的次记录空间中导入字段，则字段限制也将在次工作区中应用。 但是，只有属于同一工作区的记录才会限制这些值。 创建或编辑记录时，任何重复的值都会以警告突出显示。 警告适用于所有记录，无论您如何创建或编辑记录（通过手动导入记录、使用请求表单或使用Workfront MCP服务器）。</span>
+
    * **精度**：要为该字段记录的小数位数。 最多可显示6位小数。
    * **允许负数**：如果要允许该字段中存在负数，请Select此选项。 默认情况下，此选项处于未选中状态。
+   * **字段访问权限**：指示您希望其他用户对此字段具有的权限。
 
    >[!NOTE]
    >
@@ -569,6 +574,7 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
      * **数字**：百分比值显示为一个数字，后跟百分比符号。
      * **栏**：百分比值在百分比数字旁边显示为栏。 栏的填充颜色表示百分比值。 这是默认选项。
      * **Circle**：百分比值在百分比数字旁边显示为圆形的轮廓。 圆轮廓的填充颜色指示百分比值。
+   * **字段访问权限**：指示您希望其他用户对此字段具有的权限。
 
    >[!NOTE]
    >
@@ -600,6 +606,7 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
    * **货币**：要在此字段中显示的货币类型。 这是国际标准化组织(ISO)的货币列表。
    * **精度**：要为该字段记录的小数位数。 您最多可以显示6个小数。
    * **允许负数**：如果要允许此字段中的货币值为负数，请Select此选项。 默认情况下，此选项处于未选中状态。
+   * **字段访问权限**：指示您希望其他用户对此字段具有的权限。
 
    >[!NOTE]
    >
@@ -620,6 +627,7 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
 1. 在&#x200B;**新建字段**&#x200B;选项卡中添加以下信息：
    * **名称**：字段的名称，它将显示在表或记录页中。<!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **描述**：有关该字段的其他信息。 当您将鼠标悬停在表中的字段列上时，或者在记录的详细信息页面中单击字段名称旁边的信息图标时，将显示字段的描述。
+   * **字段访问权限**：指示您希望其他用户对此字段具有的权限。
 1. 单击&#x200B;**创建**。
 
    新的复选框字段作为列添加到记录类型，其值可以与记录相关联。
@@ -639,6 +647,7 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
    * **名称**：输入新字段的名称。
    * **描述**：添加有关新字段的信息。 当您将鼠标悬停在表中的字段列上时，或者在记录的详细信息页面中单击字段名称旁边的信息图标时，将显示字段的描述。
    * **公式**：开始键入至少一个字符以访问表达式，然后在表达式显示在列表中时将其选定。
+   * **字段访问权限**：指示您希望其他用户对此字段具有的权限。
 
 1. 单击所选表达式以显示定义并查看其格式。
 
@@ -733,6 +742,8 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
    >[!TIP]
    >
    >取消激活在此设置中选择为默认用户的用户时，会将用户的名称保留为默认值。 它不会从字段值中删除已停用的用户，也不会向其他人指出该用户已被停用。
+
+1. 更新&#x200B;**字段访问权限**&#x200B;字段以指示您希望其他用户对此字段具有的权限。
 
 1. 单击&#x200B;**创建**。
 
