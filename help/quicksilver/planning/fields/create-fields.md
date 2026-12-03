@@ -32,13 +32,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a9ad793f64b8a9399ba158a49adfff62de076bfa
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '6309'
+source-wordcount: '6327'
 ht-degree: 1%
 ---
 <!--
-Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=zh-Hans ??
+Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=en ??
 -->
 
 <!--
@@ -612,12 +612,12 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
      * **计费**：如果他们具有&#x200B;**查看计费费率**，则可以查看该字段；如果他们具有&#x200B;**编辑计费费率**，则可以编辑字段值。
      * **成本**：如果他们具有&#x200B;**查看成本费率**，则可以查看该字段；如果他们具有&#x200B;**编辑成本费率**，则可以编辑该字段值。
 
-     >[!NOTE]
-     >
-     >只有货币类型字段需要拥有财务数据的权限。 有关信息，请参阅[授予对财务数据的访问权限](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md)。
-
-
    </div>
+
+   >[!NOTE]
+   >
+   ><span class="preview">只有货币类型字段才需要财务数据的权限。 有关信息，请参阅[授予对财务数据的访问权限](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md)。</span>
+
 
    * **允许负数**：如果要允许此字段中的货币值为负数，请Select此选项。 默认情况下，此选项处于未选中状态。
    * **字段访问权限**：指示您希望其他用户对此字段具有的权限。
@@ -715,6 +715,9 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
      >[!WARNING]
      >
      >如果公式的结果与所选格式不匹配，则字段将显示错误消息。
+
+1. 
+   * 更新&#x200B;**字段访问权限**&#x200B;字段以指示您希望其他用户对此字段具有的权限。
 
 1. 单击&#x200B;**创建**。
 

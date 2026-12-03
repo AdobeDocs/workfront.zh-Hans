@@ -5,9 +5,9 @@ feature: Workfront Planning
 role: User, Admin
 author: Alina
 recommendations: noDisplay, noCatalog
-source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '1376'
+source-wordcount: '1495'
 ht-degree: 2%
 ---
 <!--add to TOC-->
@@ -71,17 +71,17 @@ ht-degree: 2%
   </tr>
   <tr> 
    <td>[!DNL Adobe Workfront] 许可证</td> 
-   <td><p>[!UICONTROL Workflow Standard]（如果购买了工作流包）</p>
+   <td><p>[！UICONTROL Workflow Standard]（如果购买了工作流包）</p>
        <p></p></td>
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront Planning] 许可证</td> 
-   <td><p>[!UICONTROL 规划标准]</p>
+   <td><p>[！UICONTROL规划标准]</p>
        <p></p></td>
   </tr> 
   <tr> 
    <td>访问级别配置</td> 
-   <td>[!UICONTROL 系统管理员]</td> 
+   <td>[！UICONTROL系统管理员]</td> 
   </tr> 
  </tbody> 
 </table>
@@ -133,13 +133,17 @@ ht-degree: 2%
 
 1. （可选且视情况而定）要在Workfront Planning中查看自定义季度和周，请转到记录类型页面并打开时间线视图。 该视图显示新的自定义季度和周。
 
+   >[!TIP]
+   >
+   >如果刚刚配置了这些参数，则可能需要刷新页面。
+
+
    有关信息，请参阅[管理时间线视图](/help/quicksilver/planning/views/manage-the-timeline-view.md)。
 
    >[!IMPORTANT]
    >
    > 如果自定义季度之间存在间隔或重叠，则无法保存这些季度。
-   >![带有重叠警告的自定义季度](assets/custom-quarters-with-overlap-warning-red-outline.png)
-   >季度之间的间隔和重叠仅允许[!DNL Workfront]个客户使用。
+   >![包含重叠警告的自定义季度](assets/custom-quarters-with-overlap-warning-red-outline.png)
 
    <!--
     1. (Optional and conditional) If your company purchased only [!DNL Workfront], without [!DNL Workfront Planning], create a reporting element that refers to the fiscal quarters.
@@ -174,6 +178,8 @@ ht-degree: 2%
 #### 配置自定义季度
 
 1. 开始按如上所述配置&#x200B;**日期和事件**，然后单击&#x200B;**自定义季度**。
+
+   计划的![自定义季度](assets/custom-quarters-in-setup-dates-and-times-for-planning.png)
 
 1. 键入自定义季度名称。 例如，“2021年第一季度财政年度。”
 1. 自定义季度的Select开始和结束日期。
@@ -221,11 +227,14 @@ ht-degree: 2%
 
    ![设置中的区域假日](assets/regional-holidays-in-setup.png)
 
-1. 在&#x200B;**未选择的日历**&#x200B;搜索框中开始键入国家/地区的名称，然后单击+图标以将其添加到“已选择的日历”列表中。
+1. 在&#x200B;**未选择的日历**&#x200B;搜索框中开始键入国家/地区名称，然后单击+图标以将其添加到&#x200B;**已选择的日历**&#x200B;列表，或选择要添加到日历的个别假日。
 
-   在右侧的日历预览中，您开始看到与该日历关联的假日。
+   在右侧的日历预览中，您开始看到与所选日历或假日关联的假日。
 
    Workfront配置可用的日历，并且无法编辑它们。
+1. （可选）展开其中一个选定的日历，并取消选择不想包含的假日。
+
+   日历会自动保存。
 
 1. 转到&#x200B;**主菜单** > **计划** >工作区>记录类型>时间线视图，查看时间线视图顶部的&#x200B;**假日和事件**&#x200B;部分。 您必须选择以在视图的&#x200B;**设置**&#x200B;中显示此分区。
 
@@ -246,8 +255,13 @@ ht-degree: 2%
      >自定义事件日历默认可用，但管理员可能会对其进行重命名。
    * 从&#x200B;**下拉菜单**&#x200B;中，选择其他日历，或单击&#x200B;**新建活动日历**&#x200B;以创建一个日历。 添加&#x200B;**名称**，然后单击&#x200B;**创建**。
    * 单击&#x200B;**上载文件**&#x200B;可添加包含您的事件的CSV、Excel或iCalendar (.ics)文件。
+   * 双击日历中的某一天以打开&#x200B;**新事件**&#x200B;框并添加自定义事件，选择&#x200B;**名称**、**事件日历**、**颜色**、**开始日期**&#x200B;和&#x200B;**结束日期**&#x200B;以保存它。
 
    在右侧的日历预览中，您开始看到选定日历中的事件。
+
+   日历会自动保存。
+1. （可选）要从日历中删除事件，请将鼠标悬停在日历左侧列表中该事件的名称上，然后单击“**更多**”>“**删除**”。 该事件将立即从日历中删除，并且无法恢复。
+
 1. 转到&#x200B;**主菜单** > **计划** >工作区>记录类型>时间线视图，查看时间线视图顶部的&#x200B;**假日和事件**&#x200B;部分。 您必须选择以在视图的&#x200B;**设置**&#x200B;中显示此分区。
 
    有关信息，请参阅[管理时间线视图](/help/quicksilver/planning/views/manage-the-timeline-view.md)。

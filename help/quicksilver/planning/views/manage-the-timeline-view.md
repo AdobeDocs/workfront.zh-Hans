@@ -28,7 +28,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
 source-wordcount: '5209'
 ht-degree: 1%
@@ -227,7 +227,7 @@ Old:
    >在“设置”区域中设置自定义季度后，时间线视图显示自定义季度，而不是传统季度。
    >有关信息，请参阅[启用自定义季度和周](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md)。
 
-1. （视情况而定）如果您是Workfront管理员，请单击&#x200B;**转到设置**&#x200B;以设置您的季度。 如果没有，请单击“确定”**&#x200B;**，然后要求您的Workfront管理员设置自定义季度。
+1. （视情况而定）如果您是Workfront管理员，请单击&#x200B;**转到设置**&#x200B;以设置您的季度。 如果没有，请单击“确定”****，然后要求您的Workfront管理员设置自定义季度。
 
    >[!TIP]
    >
@@ -689,8 +689,12 @@ Old:
 
 1. <span class="preview">（有条件且可选）如果您是系统管理员，请单击以下任一选项以转到“设置”区域并设置事件或假日日历：</span>
 
-   * <span class="preview">**编辑事件日历**</span>
-   * <span class="preview">**编辑假日日历**</span>
+   <div class="preview">
+
+   * **编辑事件日历**
+   * **编辑假日日历**
+
+   </div>
 
    有关信息，请参阅[为Adobe Workfront计划配置自定义季度](/help/quicksilver/planning/architecture/configure-dates-and-events-for-planning.md)。
 

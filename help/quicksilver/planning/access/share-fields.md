@@ -19,10 +19,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '1654'
-ht-degree: 1%
+source-wordcount: '1551'
+ht-degree: 2%
 ---
 
 # 共享Workfront规划字段
@@ -135,12 +135,7 @@ ht-degree: 1%
 
 * 您可以要求用户在访问货币类型字段之前，具有对其访问级别的财务数据的访问权限。
 
-  以下列表列出了他们需要对Financial Data的访问权限以及他们将在字段中收到的权限：
-
-  * **无需权限**：他们不需要财务数据访问权限即可访问该字段。
-  * **常规**：如果他们具有&#x200B;**查看常规财务**&#x200B;的访问权限，则可以查看该字段；如果具有&#x200B;**编辑常规财务**，则可以编辑字段值。
-  * **计费**：如果他们具有&#x200B;**查看记帐费率**&#x200B;的访问权限，则可以查看该字段；如果他们具有&#x200B;**编辑记帐费率**，则可以编辑该字段值。
-  * **成本**：如果他们具有&#x200B;**查看成本费率**&#x200B;的访问权限，则可以查看该字段；如果他们具有&#x200B;**编辑成本费率**，则可以编辑该字段值。
+  有关信息，请参阅[创建字段](/help/quicksilver/planning/fields/create-fields.md)文章中的“货币”部分。
 
   >[!NOTE]
   >

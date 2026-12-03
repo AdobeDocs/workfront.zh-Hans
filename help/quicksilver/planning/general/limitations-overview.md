@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '653'
+source-wordcount: '652'
 ht-degree: 3%
 ---
 <!--keep the 30 connection limit in yellow till Jan 2026-->
@@ -80,7 +80,7 @@ Adobe Workfront Planning对实例中可创建的对象数量存在限制。 设�
 | <span class="preview">每个记录类型的长文本查找字段数</span> | 5 |
 | <span class="preview">单个长文本查找字段单元格的值中的字符数（在表格视图中）</span> | 50,000个字符 |
 | <span class="preview">全局记录类型可以导入到</span>中的工作区数 | 100 |
-| <span class="preview">全局记录类型可以具有</span>的字段数 | 主原始工作区中的<span class="preview">500 <br>所有其他辅助工作区中的100个本地字段</span> |
+| <span class="preview">全局记录类型可以具有</span>的字段数 | 主要原始工作区中的<span class="preview">500 <br>辅助工作区中的100个本地字段</span> |
 
 
 
