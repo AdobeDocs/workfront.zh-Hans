@@ -71,17 +71,17 @@ ht-degree: 2%
   </tr>
   <tr> 
    <td>[!DNL Adobe Workfront] 许可证</td> 
-   <td><p>[！UICONTROL Workflow Standard]（如果购买了工作流包）</p>
+   <td><p>[!UICONTROL Workflow Standard]（如果购买了工作流包）</p>
        <p></p></td>
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront Planning] 许可证</td> 
-   <td><p>[！UICONTROL规划标准]</p>
+   <td><p>[!UICONTROL 规划标准]</p>
        <p></p></td>
   </tr> 
   <tr> 
    <td>访问级别配置</td> 
-   <td>[！UICONTROL系统管理员]</td> 
+   <td>[!UICONTROL 系统管理员]</td> 
   </tr> 
  </tbody> 
 </table>
