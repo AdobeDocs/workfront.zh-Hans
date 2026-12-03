@@ -3,9 +3,9 @@ user-guide-title: Workfront 指南
 user-guide-description: 使用文档、教程和其他资源，了解如何在组织中实施和有效使用 Adobe Workfront。
 role: User
 feature-set: Workfront
-source-git-commit: d1b135e77f5cc702d46306c7dd7efaba08fb58b1
+source-git-commit: 48d02c946361b528b95998d8bf6288d6ae5d1de7
 workflow-type: tm+mt
-source-wordcount: '14779'
+source-wordcount: '14791'
 ht-degree: 2%
 ---
 # Workfront 指南 {#using}
@@ -650,6 +650,7 @@ ht-degree: 2%
         * [创建自定义表单](administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)
         * [从副本创建表单](administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-from-copy.md)
         * [将计算字段添加到表单](administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/add-a-calculated-field.md)
+        * [创建和使用公式常量](administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/formula-constants.md)
         * [向自定义表单和字段添加逻辑规则](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/display-skip-logic-form-designer.md)
         * [自定义表单中的高级逻辑示例](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/advanced-logic-examples.md)
         * [限制对自定义字段中财务数据的访问](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/restrict-access-to-financial-data.md)
@@ -2252,6 +2253,7 @@ ht-degree: 2%
     * [跨工作区记录类型概述](planning/architecture/cross-workspace-record-types-overview.md)
     * [为记录类型配置跨工作区功能](planning/architecture/configure-record-type-cross-workspace-capabilities.md)
     * [配置记录类型业务规则](planning/architecture/configure-business-rules.md)
+    * [为Adobe Workfront Planning配置自定义季度](planning/architecture/configure-dates-and-events-for-planning.md)
     * [配置记录类型的设置区域](planning/architecture/configure-record-type-settings.md)
     * [从另一个工作区添加现有记录类型](planning/architecture/add-existing-record-types-from-another-workspace.md)
     * [连接记录类型概述](planning/architecture/connect-record-types-overview.md)

@@ -32,9 +32,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '1061'
+source-wordcount: '1083'
 ht-degree: 1%
 ---
 # 编辑字段设置
@@ -51,7 +51,11 @@ ht-degree: 1%
 
 您可以在Adobe Workfront规划中编辑现有字段的设置。
 
-有关创建Adobe Workfront Planning字段的信息，请参阅[创建字段](/help/quicksilver/planning/fields/create-fields.md)。
+编辑字段与创建字段类似。 有关创建Adobe Workfront Planning字段的信息，请参阅[创建字段](/help/quicksilver/planning/fields/create-fields.md)。
+
+>[!NOTE]
+>
+>创建和保存字段后，有关字段的某些信息不可编辑。
 
 本文介绍了如何编辑Workfront Planning字段的设置。 有关编辑记录的字段值的信息，请参阅[编辑记录](/help/quicksilver/planning/records/edit-records.md)。
 

@@ -30,19 +30,19 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0bcb6ef2abbf3789339af27119422ef413cd6eef
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '1735'
-ht-degree: 2%
+source-wordcount: '2139'
+ht-degree: 1%
 ---
 <!--update metadata with real information at release-->
 
 # 共享记录
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+
+<span class="preview">此页面上高亮显示的信息引用了尚未公开的功能。 它仅在“预览”环境中对所有客户可用。 在发布到“预览”版之后，启用了“快速发布”的客户的生产环境中每月还会提供相同的功能。</span>\
+<span class="preview">有关快速发布的信息，请参阅[为您的组织启用或禁用快速发布](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)。</span>
+
 
 {{planning-important-intro}}
 
@@ -151,18 +151,17 @@ maybe use the Share record types as example here and touch on the same points: h
 * 您无法与没有工作区或记录类型权限的用户共享记录。
 
   如果您与不在工作区中的用户共享记录，则这些用户会自动添加到工作区中。
+* 当有人与用户共享记录的链接并且用户未授予查看记录的权限时，他们可以请求查看权限。 如果用户是记录所在的工作区的成员，则请求将发送给记录所有者。 如果用户不是记录所在的工作区的成员，则其权限请求会发送到工作区管理器。
+* 用户在其记录的权限发生更改时（而非仅在首次与其共享记录时），会收到电子邮件和应用程序内通知。
 * 用户对该记录的访问权限通过以下3个设置的组合来确定：
 
   * 从记录类型和工作区继承的权限
   * 在记录共享框中单独添加的权限
-  * 工作区中的&#x200B;**每个人都可以查看**&#x200B;设置。
+  * 工作区中的&#x200B;**每个人都可以查看**（默认选中）设置，该设置使工作区中的每个人都可以查看记录
 
-    这使工作区中的每个用户都可以查看记录
+    或
 
-    <!--
-      Cannot do this on a record: 
-      * **Only invited people can access**: This is selected by default and allows restricting access to the record to specific people. 
-      -->
+    <span class="preview">只有受邀人员才能访问&#x200B;**，这允许限制特定人员对记录的访问。**&#x200B;用户必须在工作区中才能受邀共享记录。 </span>
 
 * 与用户共享记录时，默认情况下会以与记录类型相同的权限添加用户。
 
@@ -180,6 +179,14 @@ maybe use the Share record types as example here and touch on the same points: h
   例如，如果记录与具有“查看”权限的用户共享，并且与具有“管理”访问权限的用户共享，则他们将获得该记录的“管理”权限。
 
 * 如果公式字段或来自已连接记录的查找字段基于您无权访问的记录上的字段，您将看到正确的计算，其中哪些是您无法访问记录的因素。
+
+* 当用户没有记录权限时，也会出现以下情况：
+
+  * <span class="preview">如果记录的权限继承已关闭，并且选择了设置&#x200B;**只有受邀人员才能访问**，并且未单独添加用户，则他们无权访问。</span>
+  * 在连接字段中，受限制的记录未出现在选取器中，并且仅列出用户可查看的记录。
+  * 如果其他人已连接受限记录，则用户不会看到该记录。 单击字段会显示一个图标，其中包含已连接受限项目的消息。
+  * 使用受限记录的筛选器显示“受限记录”而不是其名称。
+  * 按连接字段分组在组标头中显示“受限记录”。
 
   <!--
    Not possible: 
@@ -234,15 +241,10 @@ Lilit is checking on this, it is not working correctly
    >
    >您无法共享添加到不同工作区中的记录的权限。 批量共享记录时，必须在同一工作区中创建所有记录。
 
-1. （可选）默认情况下已选中&#x200B;**工作区中的每个人都可以查看**&#x200B;选项。  对工作区和记录类型具有&#x200B;**查看**&#x200B;或更高权限的所有用户对该记录具有相同的权限。 您无法限制所有有权访问工作区的用户的权限。
-
-   <!--
-   Replace the point above with this at record-level permissions re-release: 
-   1. (Optional and conditional) In the Production environment, the **Everyone in the workspace can view** option is selected by default.  All users that have **View** or higher permissions to the workspace and record type have the same permissions to the record. You cannot restrict permissions for all users with access to the workspace.
-   1. <span class="preview">(Optional and conditional) In the Preview environment, expand the **Everyone in the workspace can view** drop-down menu (which is selected by default), and select **Only invited people can access**, then add the names of people, teams, roles, groups, or companies in the **Grant access to this record** box  and specify the level of access. </span>
-      <span class="preview">No one in the workspace will have access the record by default, and only the people you specify here will have access to the record. </span>
-      <span class="preview">Users you share a record with must have permissions to the workspace and the record type. </span>
-   -->
+1. （可选且视情况而定）在生产环境中，默认情况下会选中&#x200B;**工作区中的每个人都可以查看**&#x200B;选项。  对工作区和记录类型具有&#x200B;**查看**&#x200B;或更高权限的所有用户对该记录具有相同的权限。 您无法限制所有有权访问工作区的用户的权限。
+1. <span class="preview">（可选且有条件）在“预览”环境中，展开&#x200B;**工作区中的每个人都可以查看**&#x200B;下拉菜单（默认选中），然后选择&#x200B;**只有受邀人员才能访问**，然后在&#x200B;**授予对此记录的访问权限**&#x200B;框中添加人员、团队、角色、组或公司的名称并指定访问级别。 </span>
+   <span class="preview">默认情况下，工作区中的任何人都无法访问记录，只有您在此处指定的人员才可以访问记录。 </span>
+   <span class="preview">与共享记录的用户必须具有对工作区和记录类型的权限。</span>
 
 1. （可选）单击&#x200B;**从**&#x200B;继承的权限选项下的用户头像，以查看从工作区继承权限的用户、团队、组、公司或工作角色。<!--logged bug to move "Permissions" to lowercase-->
 

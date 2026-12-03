@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
+source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
 workflow-type: tm+mt
-source-wordcount: '1974'
+source-wordcount: '2078'
 ht-degree: 0%
 ---
 # 跨工作区记录类型概述
@@ -153,13 +153,15 @@ ht-degree: 0%
 
 * 从原始工作区中为全局记录类型创建的字段在添加该记录类型的所有工作区中均可见。
 
+  您最多可以向主工作区中的记录类型添加500个字段。
+
   您只能从原始工作区中编辑字段设置。
 
   在原始工作区中创建的字段设置对于所有成员在辅助工作区中都是只读的，无论这些成员在辅助工作区中拥有什么权限。
 
   辅助工作区管理员无法修改在原始工作区中配置的字段的字段设置。 只有原始工作区的工作区管理员才能修改原始工作区中的字段设置。
 
-  <!--<span class="preview">Fields created for the global record types in their secondary workspaces are not visible in the primary workspace.</span>-->
+  <span class="preview">在主工作区中为全局记录类型创建的字段在主工作区中不可见。</span>
 
 ### 有关辅助工作区中全局记录类型的注意事项
 
@@ -193,18 +195,17 @@ ht-degree: 0%
 
     添加到辅助工作区中记录类型的业务规则仅适用于此工作区中的记录。
 
+  * 添加新字段
+
+    这些字段仅存在于辅助工作区中，在其他任何工作区中均不可见。
+
+    您最多可以向辅助工作区中的记录类型添加100个本地字段。
+
+    如果从辅助工作区共享的视图包含在这些工作区中创建的字段，则无法在任何其他工作区中访问。
+
+    只有在主工作区中创建的字段在其他工作区中可见。
+
   </div>
-
-  <!--
-    move the second div below this bullet at release: 
-    * Add new fields
-
-        The fields exist only in the secondary workspace and they are not visible in any other workspace. 
-
-        A view shared from the secondary workspace will not be accessible in any other workspace if it contains fields created in those workspaces. 
-        
-        Only fields created in the primary workspace are visible in other workspaces. 
-    -->
 
 
 

@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f826fcc29be7293fe13b40d8e55e2d412341b615
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '3174'
+source-wordcount: '3191'
 ht-degree: 0%
 ---
 # 编辑记录
@@ -84,6 +84,12 @@ ht-degree: 0%
 <tr> 
    <td role="rowheader"><p>Adobe计划许可证</p></td> 
    <td><p>规划标准</p>
+   </td> 
+  </tr>
+
+<tr> 
+   <td role="rowheader"><p>Adobe Workfront许可证配置</p></td> 
+   <td><p><span class="preview">您必须具有财务数据的编辑权限才能编辑货币类型字段</span></p>
    </td> 
   </tr> 
   <tr> 

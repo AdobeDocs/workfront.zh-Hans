@@ -30,20 +30,20 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '781'
+source-wordcount: '891'
 ht-degree: 1%
 ---
 # 从另一个工作区添加现有记录类型
 
 {{planning-important-intro}}
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">此页面上高亮显示的信息引用了尚未公开的功能。 它仅在“预览”环境中对所有客户可用。 在发布到“预览”版之后，启用了“快速发布”的客户的生产环境中每月还会提供相同的功能。</span>
+
+<span class="preview">有关快速发布的信息，请参阅[为您的组织启用或禁用快速发布](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)。</span>
+
 
 作为工作区管理员，您可以将存在于另一个工作区中的记录类型添加到您在Adobe Workfront Planning中管理的工作区。
 
@@ -167,36 +167,31 @@ And
 1. 单击&#x200B;**继续**。
 1. （视情况而定）在&#x200B;**选择记录类型**&#x200B;框中，单击要从现有工作区添加的记录类型的卡片，然后单击&#x200B;**添加**。
 
-如果您使用的是“预览”环境，则可以单击选择多个记录类型，然后单击“**添加**”。 所有可用工作区中的所有全局记录类型都会显示在列表中。
+   单击选择多个记录类型，然后单击&#x200B;**添加**。 所有可用工作区中的所有全局记录类型都会显示在列表中。
 
-记录类型已添加到您选择的辅助工作区，并且辅助工作区上的&#x200B;**全局记录类型**&#x200B;图标![全局记录图标](assets/global-icon-secondary-workspace.png)将显示在记录类型的卡片上。
-全局记录类型图标在辅助工作区中的记录类型上显示时包括一个箭头，以指示该记录类型是从现有记录类型添加的。
+   记录类型已添加到您选择的辅助工作区，并且辅助工作区上的&#x200B;**全局记录类型**&#x200B;图标![全局记录图标](assets/global-icon-secondary-workspace.png)将显示在记录类型的卡片上。
 
-出现以下情况：
+   >[!TIP]
+   >
+   >全局记录类型图标在辅助工作区中的记录类型上显示时包括一个箭头，以指示该记录类型是从现有记录类型添加的。
 
-* 还从现有全局记录类型中添加了以下信息：
 
-  * 所有原始字段
-  * 所有记录连接
-* 不能从辅助工作区查看从记录类型的原始工作区添加的记录。
-* 只有在您至少具有原始工作区的“查看”权限时，您才能查看从该工作区中的记录类型的原始工作区添加的记录。
-* 只读&#x200B;**Workspace**&#x200B;字段已添加到新记录类型表视图中。 字段显示创建每个记录的工作区。
+   出现以下情况：
 
-  >[!NOTE]
-  >
-  >您无法编辑新记录类型的外观、其他设置或原始字段。 只能从原始工作区编辑记录类型及其所有原始字段和设置。
-  >
+   * 还从现有全局记录类型中添加了以下信息：
 
-  <!--
-      At release, change the note above with this:
-      >[!NOTE]
-      >
-      >In the Production environment, you cannot edit the new record type's appearance, additional settings, or original fields. You can edit the record type and all its original fields and settings only from the original workspace.
-      >
-      ><span class="preview">In the Preview environment you cannot edit the new record type's appearance, additional settings, or original fields, but you can add more fields to it. </span>
-      >
-      >For information, see [Cross-workspace record type overview](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
-      -->
+     * 所有原始字段
+     * 所有记录连接
+   * 不能从辅助工作区查看从记录类型的原始工作区添加的记录。
+   * 只有在您至少具有原始工作区的“查看”权限时，您才能查看从该工作区中的记录类型的原始工作区添加的记录。
+   * 只读&#x200B;**Workspace**&#x200B;字段已添加到表视图的两个工作区中的全局记录类型。 字段显示创建每个记录的工作区。
+
+     >[!NOTE]
+     >
+     >在生产环境中，您无法编辑导入的记录类型的外观、其他设置或原始字段。 只能从原始工作区编辑记录类型及其所有原始字段和设置。
+     >
+     ><span class="preview">在“预览”环境中，您无法编辑新记录类型的外观、其他设置或原始字段，但可以向其添加更多字段。 新字段在辅助工作区的本地。</span>
+     >      
 
 1. （可选）将鼠标悬停在辅助工作区![&#128279;](assets/global-icon-secondary-workspace.png)上的全局记录类型图标全局记录图标上，以查看从中添加记录类型的原始工作区的名称。
 1. （可选）单击，然后将新添加的记录类型拖放到工作区中的任何部分。
@@ -209,13 +204,16 @@ And
 
    有关详细信息，请参阅文章[删除记录类型](/help/quicksilver/planning/architecture/delete-record-types.md)中的“删除全局记录类型”部分。
 
+1. <span class="preview">在表格视图中，单击右上角的&#x200B;**+**&#x200B;图标以添加新字段。</span>
+
+   <span class="preview">您最多可以向辅助工作区添加100个字段。 本地字段仅在其自己的工作区中可见。</span>
+
+   <span class="preview">有关信息，请参阅[创建字段](/help/quicksilver/planning/fields/create-fields.md)。</span>
+
 <!--
-This will be released later with another epic: 
-1. In the table view, click the **+** icon in the upper-right corner to add new fields. For information, see [Create fields](/help/quicksilver/planning/fields/create-fields.md).
-1. (Optional) Click the **More** menu ![More menu](assets/more-menu.png) in the new record type's card, or to the right of the record type's name on its page, then click **Share** to share it with other users in the same workspace, or adjust their permissions to the record type.
+1. <span class="preview">(Optional) Click the **More** menu ![More menu](assets/more-menu.png) in the imported record type's card, or to the right of the record type's name on its page, then click **Share** to share it with other users in the same workspace, or adjust their permissions to the record type.</span>
 -->
 
-&lt;！ — 与Lilit确认是否可以添加自动化或请求表单到辅助全局RT?? — 添加步骤以及指向这些文章的链接，如果/当是时 — >
 
 
 

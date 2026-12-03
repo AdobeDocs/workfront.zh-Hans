@@ -19,21 +19,21 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '1436'
-ht-degree: 2%
+source-wordcount: '1654'
+ht-degree: 1%
 ---
 
 # 共享Workfront规划字段
 
 {{planning-important-intro}}
 
-<!--
-<span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">此页面上的信息引用了尚未公开的功能。 它仅在“预览”环境中对所有客户可用。 在发布到“预览”版之后，启用了“快速发布”的客户的生产环境中每月还会提供相同的功能。</span>
+
+<span class="preview">有关快速发布的信息，请参阅[为您的组织启用或禁用快速发布](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)。</span>
+
 
 您可以与其他人共享Workfront Planning记录的字段，以确保在使用Adobe Workfront Planning时进行协作。
 
@@ -130,6 +130,25 @@ ht-degree: 2%
 * 字段的权限更改不会触发通知。
 * 对于全局记录类型，字段权限适用于所有辅助工作区，并且无法本地调整。
 * 当有人在主工作区中将字段添加到全局记录类型时，这将创建一个专用视图。  无法从辅助全局记录工作区访问此视图。 您必须使用新视图在辅助工作区中打开全局记录，其中添加的字段（如果未限制权限）显示为隐藏字段。
+
+<div class="preview">
+
+* 您可以要求用户在访问货币类型字段之前，具有对其访问级别的财务数据的访问权限。
+
+  以下列表列出了他们需要对Financial Data的访问权限以及他们将在字段中收到的权限：
+
+  * **无需权限**：他们不需要财务数据访问权限即可访问该字段。
+  * **常规**：如果他们具有&#x200B;**查看常规财务**&#x200B;的访问权限，则可以查看该字段；如果具有&#x200B;**编辑常规财务**，则可以编辑字段值。
+  * **计费**：如果他们具有&#x200B;**查看记帐费率**&#x200B;的访问权限，则可以查看该字段；如果他们具有&#x200B;**编辑记帐费率**，则可以编辑该字段值。
+  * **成本**：如果他们具有&#x200B;**查看成本费率**&#x200B;的访问权限，则可以查看该字段；如果他们具有&#x200B;**编辑成本费率**，则可以编辑该字段值。
+
+  >[!NOTE]
+  >
+  >只有货币类型字段需要拥有财务数据的权限。 有关信息，请参阅[授予对财务数据的访问权限](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md)。
+
+  有关详细信息，请参阅[创建字段](/help/quicksilver/planning/fields/create-fields.md)。
+
+  </div>
 
 
 <!--
