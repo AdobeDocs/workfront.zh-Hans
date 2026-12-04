@@ -21,12 +21,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f619f55cb5df1c0aabbf9bc9137b506e39882e1d
+source-git-commit: 67b9e51f20f9f585ff259c68977b45d4bb1e1305
 workflow-type: tm+mt
-source-wordcount: '455'
+source-wordcount: '493'
 ht-degree: 3%
 ---
 # 在画布功能板中对报表数据进行分组
+
+{{highlighted-preview}}
 
 >[!IMPORTANT]
 >
@@ -88,6 +90,8 @@ ht-degree: 3%
 
 1. 单击&#x200B;**添加分组**，然后选择要作为分组依据的字段。 该分组将显示在右侧的预览中。
 
+1. <span class="preview">（可选）要按特定时间段对日期字段进行分组，请单击&#x200B;**按**&#x200B;分组，然后选择所需的选项。</span>
+
 1. （可选）重复以上步骤以添加更多分组。
 
 ## 在图表和KPI报告中配置深入分析分组
@@ -97,6 +101,8 @@ ht-degree: 3%
 1. 在&#x200B;**配置**&#x200B;对话框中，单击左侧面板中的&#x200B;**深入分析组设置**&#x200B;图标。
 
 1. 单击&#x200B;**添加分组**，然后选择要作为明细表分组依据的字段。
+
+1. <span class="preview">（可选）要按特定时间段对日期字段进行分组，请单击&#x200B;**按**&#x200B;分组，然后选择所需的选项。</span>
 
 ## 在数据透视表中配置区段
 

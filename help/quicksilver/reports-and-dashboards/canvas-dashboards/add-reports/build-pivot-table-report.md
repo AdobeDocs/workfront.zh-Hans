@@ -5,12 +5,14 @@ title: 在画布功能板中构建数据透视表
 description: 您可以将数据透视表添加到画布仪表板，以表格式查看数据的聚合总计。
 author: Courtney
 feature: Reports and Dashboards
-source-git-commit: 63ee9b3bd23d0715909018835adbc60739ab45c2
+source-git-commit: 94d3b68729b0fec6c53a30a478a9177f5f813a3e
 workflow-type: tm+mt
-source-wordcount: '1481'
-ht-degree: 6%
+source-wordcount: '1588'
+ht-degree: 5%
 ---
 # 在画布功能板中构建数据透视表
+
+{{highlighted-preview}}
 
 >[!IMPORTANT]
 >
@@ -136,6 +138,12 @@ ht-degree: 6%
 
    1. 单击&#x200B;**添加列**，然后选择要显示为深入分析表中列的字段。 对要添加的每个列重复此过程。
 
+   1. <span class="preview">配置默认排序选项：</span>
+
+      1. <span class="preview">要启用列的排序，请在&#x200B;**列**&#x200B;选项卡上单击&#x200B;**排序** ![排序图标](assets/add-sort-icon.png)图标。</span>
+      1. <span class="preview">要将升序或降序设置为默认值，请单击页面顶部附近的&#x200B;**排序**&#x200B;选项卡，然后单击所需列旁边的&#x200B;**升序** ![升序图标](assets/ascending-icon.png)或&#x200B;**降序** ![降序图标](assets/descending-icon.png)排序图标。 表预览更新以反映新的排序顺序。</span>
+      1. <span class="preview">要删除按列排序的功能，请单击页面顶部附近的&#x200B;**排序**&#x200B;选项卡，然后单击所需列旁边的&#x200B;**删除** ![升序图标](assets/delete.png)。 表预览更新以反映新的排序顺序。</span>
+
 1. 单击&#x200B;**保存**&#x200B;以创建报告并将其添加到仪表板。
 
 ## 构建数据透视表示例
@@ -176,9 +184,9 @@ ht-degree: 6%
 1. 按照以下步骤配置&#x200B;**筛选器**&#x200B;部分：
 
    1. 在左侧面板中，单击&#x200B;**筛选器** ![筛选器图标](assets/filter-icon.png)图标。
-   1. 选择&#x200B;**编辑筛选器**，然后选择&#x200B;**添加条件**。
+   1. Select **编辑筛选器**，然后&#x200B;**添加条件**。
    1. 单击空条件筛选器，然后单击&#x200B;**选取字段**。
-   1. 选择&#x200B;**状态**。
+   1. Select **状态**。
    1. 将运算符更改为&#x200B;**等于**，然后选择&#x200B;*进行中*。
 
 1. 按照以下步骤配置&#x200B;**明细列设置**&#x200B;部分：
