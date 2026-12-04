@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 11925c0d9486b2714e0e33b99866fcdd45a536c3
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '3776'
+source-wordcount: '3755'
 ht-degree: 3%
 ---
 
@@ -252,24 +252,22 @@ https://mcp.workfront.adobe.com/mcp/v1/workfront?toolsets=core,comment-stream
 
 <div class="preview">
 
-### 计划日历
-
-这些工具请参阅设置日期和时间部分中的Planning的区域假日和自定义事件。
+### Planning区域假日和自定义事件的日期和时间日历
 
 | 标题 | 工具名称 | 作用 | 操作 |
 | ------- | ----------- | -------------- | -------- |
-| 日历列表 | planning_get_calendar_list | 返回日历列表。 | 读取 |
-| 查找具有假日日历的国家/地区 | planning_get_holiday_countries | 返回可用于假日日历的国家/地区。 | 读取 |
-| 预览假日 | planning_preview_holidays | 在假日添加到日历中之前预览假日。 | 读取 |
-| 查找假日 | planning_get_calendar_holidays | 返回日历中的假日。 | 读取 |
-| 查找日历时间线 | planning_get_calendar_timeline | 返回日历的时间线。 | 读取 |
-| 搜索日历事件 | planning_search_calendar_events | 搜索日历中的事件。 | 读取 |
-| 创建日历 | planning_create_calendar | 创建日历。 | 写入 |
-| 更新日历 | planning_update_calendar | 更新日历。 | 写入 |
-| 删除日程表 | planning_delete_calendar | 删除日历。 | 写入 |
-| 创建日历事件 | planning_create_calendar_events | 创建一个或多个日历事件。 | 写入 |
-| 更新日历事件 | planning_update_calendar_event | 更新日历事件。 | 写入 |
-| 删除日历事件 | planning_delete_calendar_events | 删除一个或多个日历事件。 | 写入 |
+| 日历列表 | `planning_get_calendar_list` | 返回日历列表。 | 读取 |
+| 查找具有假日日历的国家/地区 | `planning_get_holiday_countries` | 返回可用于假日日历的国家/地区。 | 读取 |
+| 预览假日 | `planning_preview_holidays` | 在假日添加到日历中之前预览假日。 | 读取 |
+| 查找假日 | `planning_get_calendar_holidays` | 返回日历中的假日。 | 读取 |
+| 查找日历时间线 | `planning_get_calendar_timeline` | 返回日历的时间线。 | 读取 |
+| 搜索日历事件 | `planning_search_calendar_events` | 搜索日历中的事件。 | 读取 |
+| 创建日历 | `planning_create_calendar` | 创建日历。 | 写入 |
+| 更新日历 | `planning_update_calendar` | 更新日历。 | 写入 |
+| 删除日程表 | `planning_delete_calendar` | 删除日历。 | 写入 |
+| 创建日历事件 | `planning_create_calendar_events` | 创建一个或多个日历事件。 | 写入 |
+| 更新日历事件 | `planning_update_calendar_event` | 更新日历事件。 | 写入 |
+| 删除日历事件 | `planning_delete_calendar_events` | 删除一个或多个日历事件。 | 写入 |
 
 </div>
 

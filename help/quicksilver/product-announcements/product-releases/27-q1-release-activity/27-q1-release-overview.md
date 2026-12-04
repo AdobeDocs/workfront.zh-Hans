@@ -5,10 +5,10 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 9a7d78f5d4d248a7335e9ae53e72c42b5eb2a9f0
+source-git-commit: 08273a42d24aa68533cc5c2034a09e85e61e5627
 workflow-type: tm+mt
-source-wordcount: '2682'
-ht-degree: 2%
+source-wordcount: '2723'
+ht-degree: 1%
 ---
 
 # 2027年第一季度发行版概述
@@ -211,8 +211,8 @@ ht-degree: 2%
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">规划日历和时间线事件现在可通过Workfront MCP服务器使用</a></p>
-                <p>您现在可以使用Workfront MCP服务器中的Planning日历工具创建和管理Workfront Planning日历、假日和自定义事件。</p>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">新增面向AI协作者的添加协作者页面</a></p>
+                <p>添加AI Collaborator时，新的“添加Collaborator”页面可组织自定义、Adobe Native和现成的协作者，并添加“触发器”区域。</p>
             </td>
             <td><p>2026年12月3日</p></td>
             <td><p>2026年12月17日</p></td>
@@ -220,8 +220,17 @@ ht-degree: 2%
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">配置生产专家预构建AI协作器</a></p>
-                <p>管理员现在可以将Production Specialist（预建AI协作器）配置为工作代理，以生成所需各种大小的图像。</p>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">新的现成预建AI协作者</a></p>
+                <p>现在，您可以从添加Collaborator页面中打开元数据管理器、生产专家、版本比较器和上下文摘要生成器预建AI协作者。</p>
+            </td>
+            <td><p>2026年12月3日</p></td>
+            <td><p>2026年12月17日</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">规划日历和时间线事件现在可通过Workfront MCP服务器使用</a></p>
+                <p>您现在可以使用Workfront MCP服务器中的Planning日历工具创建和管理Workfront Planning日历、假日和自定义事件。</p>
             </td>
             <td><p>2026年12月3日</p></td>
             <td><p>2026年12月17日</p></td>

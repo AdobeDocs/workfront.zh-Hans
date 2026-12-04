@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '543'
+source-wordcount: '550'
 ht-degree: 2%
 ---
 # 为Workfront项目启用自定义季度
@@ -140,7 +140,7 @@ When we release fiscal weeks, replace the table above with this:
 
 1. 在生产环境中，单击&#x200B;**[!UICONTROL 自定义季度]**。
 
-1. <span class="preview">（视情况而定）在预览环境中，单击&#x200B;**[!UICONTROL 日期和事件]**</span>
+1. <span class="preview">（视情况而定）在预览环境中，单击&#x200B;**[!UICONTROL 日期和事件]**。</span>
 
    <span class="preview">在&#x200B;**日期和事件**&#x200B;分区中打开&#x200B;**自定义季度**&#x200B;页面。</span>
 
@@ -157,7 +157,7 @@ When we release fiscal weeks, replace the table above with this:
    >
    > 如果贵公司购买了[!DNL Workfront Planning]，并且各季度之间存在间隔或重叠，则无法保存自定义季度。
    >![带有重叠警告的自定义季度](assets/custom-quarters-with-overlap-warning.png)
-   >季度之间的间隔和重叠仅允许[!DNL Workfront]个客户使用。
+   >只有没有Planning包的客户才允许[!DNL Workfront]季度之间的间隔和重叠。
 
 1. （可选且有条件）如果贵公司只购买了[!DNL Workfront]，而没有购买[!DNL Workfront Planning]，请创建引用会计季度的报表元素。
 
