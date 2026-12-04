@@ -26,10 +26,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9405aecd5043a8e626e5999461c28f08f81ae249
 workflow-type: tm+mt
-source-wordcount: '617'
-ht-degree: 4%
+source-wordcount: '651'
+ht-degree: 3%
 ---
 # 为文档创建验证
 
@@ -88,7 +88,8 @@ If a proof fails to generate after following the steps described in the followin
 
    >[!TIP]
    >
-   >您可以启用上载用户配置文件中的文档时&#x200B;**自动生成验证**&#x200B;设置以自动执行此过程。 有关详细信息，请参阅[配置我的设置](../../../workfront-basics/manage-your-account-and-profile/configuring-your-user-profile/configure-my-settings.md) 。
+   >您可以启用上载用户配置文件中的文档时&#x200B;**自动生成验证**&#x200B;设置以自动执行此过程。 有关详细信息，请参阅[配置我的设置](../../../workfront-basics/manage-your-account-and-profile/configuring-your-user-profile/configure-my-settings.md)。 <br>
+   >如果将文档上传到与Adobe Experience Manager Assets链接的文件夹，则此设置不起作用。 有关详细信息，请参阅[校对Experience Manager Assets或Assets Essentials的链接资源](/help/quicksilver/documents/adobe-workfront-for-experience-manager-assets-essentials/proof-linked-asset-aem.md)。
 
 1. 在出现的&#x200B;**新校对**&#x200B;页面中，您可以
 
@@ -99,7 +100,7 @@ If a proof fails to generate after following the steps described in the followin
 
 1. 转到要创建新版本现有校对的项目、任务或问题。
 1. 单击&#x200B;**文档**&#x200B;选项卡。
-1. 选择要添加新版本的文档。
+1. 在要添加新版本的文档中Select。
 1. 单击&#x200B;**新增** > **版本** > **校对**。
 1. 在出现的&#x200B;**新验证版本**&#x200B;页面中，您可以
 

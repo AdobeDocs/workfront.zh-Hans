@@ -26,12 +26,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f619f55cb5df1c0aabbf9bc9137b506e39882e1d
+source-git-commit: 94d3b68729b0fec6c53a30a478a9177f5f813a3e
 workflow-type: tm+mt
-source-wordcount: '1179'
-ht-degree: 8%
+source-wordcount: '1290'
+ht-degree: 7%
 ---
 # 在画布功能板中构建表报告
+
+{{highlighted-preview}}
 
 >[!IMPORTANT]
 >
@@ -113,13 +115,18 @@ ht-degree: 8%
 
 1. 按照以下步骤配置&#x200B;**生成表**&#x200B;部分：
 
-   1. 在左侧面板中，单击&#x200B;**表列** ![生成表图标](assets/drilldown-column.png)图标。
+1. 在左侧面板中，单击&#x200B;**表列** ![生成表图标](assets/drilldown-column.png)图标。
 
-   1. 单击&#x200B;**添加列**，然后选择要显示为表中列的字段。 该列显示在右侧的预览部分中。
+   1. 添加或删除列：
 
+      1. 单击&#x200B;**添加列**，然后选择要显示为表中列的字段。 该列显示在右侧的预览部分中。
+      1. 对要添加的每个列重复上述步骤。
 
+   1. <span class="preview">配置默认排序选项：</span>
 
-   1. 对要添加的每个列重复上述步骤。
+      1. <span class="preview">要启用列的排序，请在&#x200B;**列**&#x200B;选项卡上单击&#x200B;**排序** ![排序图标](assets/add-sort-icon.png)图标。</span>
+      1. <span class="preview">要将升序或降序设置为默认值，请单击页面顶部附近的&#x200B;**排序**&#x200B;选项卡，然后单击所需列旁边的&#x200B;**升序** ![升序图标](assets/ascending-icon.png)或&#x200B;**降序** ![降序图标](assets/descending-icon.png)排序图标。 表预览更新以反映新的排序顺序。</span>
+      1. <span class="preview">要删除按列排序的功能，请单击页面顶部附近的&#x200B;**排序**&#x200B;选项卡，然后单击所需列旁边的&#x200B;**删除** ![升序图标](assets/delete.png)。 表预览更新以反映新的排序顺序。</span>
 
 1. 在左侧面板中，单击&#x200B;**筛选器** ![筛选器图标](assets/filter-icon.png)图标，然后配置用于确定显示哪些数据的条件。
 
@@ -200,7 +207,7 @@ ht-degree: 8%
    1. 在左侧面板中，单击&#x200B;**筛选器** ![筛选器选项卡图标](assets/filter-tab.png)图标。
    1. 单击&#x200B;**编辑筛选器**，然后单击&#x200B;**添加条件**。
    1. 单击空条件筛选器，然后单击&#x200B;**选取字段**。
-   1. 选择&#x200B;**状态**。
+   1. Select **状态**。
    1. 将运算符更改为&#x200B;**等于**，然后在文本框中键入&#x200B;_未决批准_。
       ![未决批准表筛选器示例](assets/pending-approval-table-filter.png)
    1. （可选）按照以下&#x200B;**可选筛选器**&#x200B;部分中的说明添加其他筛选器。

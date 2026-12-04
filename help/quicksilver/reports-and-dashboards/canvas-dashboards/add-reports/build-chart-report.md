@@ -23,12 +23,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f619f55cb5df1c0aabbf9bc9137b506e39882e1d
+source-git-commit: 67b9e51f20f9f585ff259c68977b45d4bb1e1305
 workflow-type: tm+mt
-source-wordcount: '1831'
+source-wordcount: '1957'
 ht-degree: 4%
 ---
 # 在画布功能板中构建图表报告
+
+{{highlighted-preview}}
 
 >[!IMPORTANT]
 >
@@ -139,7 +141,7 @@ ht-degree: 4%
 1. （可选）打开&#x200B;**隐藏轴**。
 1. （可选）输入&#x200B;**参考线值**&#x200B;以在图表上设置目标或阈值。
 1. 从下拉菜单中选择&#x200B;**行类型**。
-1. 选择第二部分下的&#x200B;**更新字段**&#x200B;按钮，然后查找并选择要在图表中显示的第二个字段。
+1. Select第二部分下的&#x200B;**更新字段**&#x200B;按钮，然后找到并选择要在图表中显示的第二个字段。
 
 
 ### 饼图
@@ -188,13 +190,21 @@ ht-degree: 4%
 
 1. 单击&#x200B;**添加列**，然后选择要显示为表中列的字段。 对要添加的每个列重复此过程。
 
+1. <span class="preview">配置默认排序选项：</span>
+
+   1. <span class="preview">要启用列的排序，请在&#x200B;**列**&#x200B;选项卡上单击&#x200B;**排序** ![排序图标](assets/add-sort-icon.png)图标。</span>
+   1. <span class="preview">要将升序或降序设置为默认值，请单击页面顶部附近的&#x200B;**排序**&#x200B;选项卡，然后单击所需列旁边的&#x200B;**升序** ![升序图标](assets/ascending-icon.png)或&#x200B;**降序** ![降序图标](assets/descending-icon.png)排序图标。 表预览更新以反映新的排序顺序。</span>
+   1. <span class="preview">要删除按列排序的功能，请单击页面顶部附近的&#x200B;**排序**&#x200B;选项卡，然后单击所需列旁边的&#x200B;**删除** ![升序图标](assets/delete.png)。 表预览更新以反映新的排序顺序。</span>
+
 ### 深入分析组设置
 
-在左侧面板中，单击&#x200B;**深入分析组设置** ![组设置](assets/drilldown-group-icon.png)图标，然后为深入分析表添加分组。
+1. 在左侧面板中，单击&#x200B;**深入分析组设置** ![组设置](assets/drilldown-group-icon.png)图标，然后为深入分析表添加分组。
 
-有关详细信息，请参阅[&#128279;](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md#configure-drilldown-groupings-in-chart-and-kpi-reports)在画布仪表板的[组报告数据中](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md)在图表和KPI报告中配置深入分组。
+1. <span class="preview">（可选）要按特定时间段对日期字段进行分组，请单击&#x200B;**按**&#x200B;分组，然后选择所需的选项。</span>
 
-单击&#x200B;**保存**&#x200B;以创建报告并将其添加到仪表板。
+   有关详细信息，请参阅[&#128279;](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md#configure-drilldown-groupings-in-chart-and-kpi-reports)在画布仪表板的[组报告数据中](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md)在图表和KPI报告中配置深入分组。
+
+1. 单击&#x200B;**保存**&#x200B;以创建报告并将其添加到仪表板。
 
 ## 构建图表报告示例
 
@@ -226,11 +236,11 @@ ht-degree: 4%
 
    1. 在&#x200B;**列类型**&#x200B;下拉列表中，选择&#x200B;**简单**。
 
-   1. 选择&#x200B;**底部(X)轴**&#x200B;部分下的&#x200B;**更新字段**&#x200B;按钮，然后找到并选择&#x200B;**任务** > **项目** > **所有者** > **名称**&#x200B;字段。
+   1. Select **底部(X)轴**&#x200B;部分下的&#x200B;**更新字段**&#x200B;按钮，然后找到并选择&#x200B;**任务** > **项目** > **所有者** > **名称**&#x200B;字段。
 
       ![更新字段](assets/bottom-x-axis.png)
 
-   1. 单击&#x200B;**左(Y)轴**&#x200B;部分下的&#x200B;**选择字段**&#x200B;按钮，然后找到并选择&#x200B;**任务** > **名称**&#x200B;字段。
+   1. 单击&#x200B;**左(Y)轴**&#x200B;部分下的&#x200B;**Select字段**&#x200B;按钮，然后找到并选择&#x200B;**任务** > **名称**&#x200B;字段。
 
    1. 在&#x200B;**聚合类型**&#x200B;下拉列表中，选择&#x200B;**计数**。
 
@@ -240,19 +250,19 @@ ht-degree: 4%
 
    1. 在左侧面板中，单击&#x200B;**筛选器**&#x200B;图标。
 
-   1. 选择&#x200B;**编辑筛选器**。
+   1. Select **编辑筛选器**。
 
    1. 单击&#x200B;**添加条件**。
 
    1. 单击空条件区域，然后选择&#x200B;**选择字段**。
 
-   1. 选择&#x200B;**完成百分比**&#x200B;字段。
+   1. Select **完成百分比**&#x200B;字段。
 
    1. 在&#x200B;**运算符**&#x200B;下拉列表中，选择&#x200B;**小于**，然后在计算器字段中输入&#x200B;*100*。
 
    1. 单击&#x200B;**添加条件**，然后单击&#x200B;**选取字段**。
 
-   1. 选择&#x200B;**计划完成日期**&#x200B;字段。
+   1. 在&#x200B;**计划完成日期**&#x200B;字段Select。
 
    1. 在&#x200B;**运算符**&#x200B;下拉列表中，选择&#x200B;**小于**。
 

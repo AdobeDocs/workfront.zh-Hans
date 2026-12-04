@@ -26,12 +26,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f619f55cb5df1c0aabbf9bc9137b506e39882e1d
+source-git-commit: 94d3b68729b0fec6c53a30a478a9177f5f813a3e
 workflow-type: tm+mt
-source-wordcount: '1318'
+source-wordcount: '1425'
 ht-degree: 6%
 ---
 # 在画布功能板中构建KPI报告
+
+{{highlighted-preview}}
 
 >[!IMPORTANT]
 >
@@ -117,7 +119,7 @@ ht-degree: 6%
 
    1. 在左侧面板中，单击&#x200B;**生成KPI** ![生成KPI图标](assets/build-kpi-icon.png)图标。
 
-   1. 单击&#x200B;**选择字段**，然后指定要添加到报告的字段。
+   1. 单击&#x200B;**Select字段**，然后指定要添加到报表中的字段。
 
    1. 在&#x200B;**聚合类型**&#x200B;下拉列表中，选择数据如何汇总以生成KPI输出。 此字段中的选项将因上一步中选择的字段类型而异。
 
@@ -132,6 +134,12 @@ ht-degree: 6%
    1. （可选）要更新任何现有的列配置，请在&#x200B;**当前列**&#x200B;部分中选择要更新的列，然后更新所需的信息（例如，标签、链接状态和格式规则）。
 
    1. 单击&#x200B;**添加列**，然后选择要显示为表中列的字段。 对要添加的每个列重复此过程。
+
+   1. <span class="preview">配置默认排序选项：</span>
+
+      1. <span class="preview">要启用列的排序，请在&#x200B;**列**&#x200B;选项卡上单击&#x200B;**排序** ![排序图标](assets/add-sort-icon.png)图标。</span>
+      1. <span class="preview">要将升序或降序设置为默认值，请单击页面顶部附近的&#x200B;**排序**&#x200B;选项卡，然后单击所需列旁边的&#x200B;**升序** ![升序图标](assets/ascending-icon.png)或&#x200B;**降序** ![降序图标](assets/descending-icon.png)排序图标。 表预览更新以反映新的排序顺序。</span>
+      1. <span class="preview">要删除按列排序的功能，请单击页面顶部附近的&#x200B;**排序**&#x200B;选项卡，然后单击所需列旁边的&#x200B;**删除** ![升序图标](assets/delete.png)。 表预览更新以反映新的排序顺序。</span>
 
 1. 在左侧面板中，单击&#x200B;**深入分析组设置** ![深入分析组图标](assets/drilldown-group-icon.png)图标，然后为深入分析表添加分组。
 
@@ -166,11 +174,11 @@ ht-degree: 6%
 
    1. 在左侧面板中，单击&#x200B;**生成KPI** ![生成KPI图标](assets/build-kpi-icon.png)。
 
-   1. 单击&#x200B;**选择字段**。
+   1. 单击&#x200B;**Select字段**。
 
    1. 找到并选择&#x200B;**文档审批**&#x200B;文件夹。
 
-   1. 选择&#x200B;**状态**。
+   1. Select **状态**。
 
    1. 在&#x200B;**聚合类型**&#x200B;下拉列表中，选择&#x200B;**计数**。
 
@@ -178,7 +186,7 @@ ht-degree: 6%
 
    1. 在左侧面板中，单击&#x200B;**筛选器** ![筛选器图标](assets/filter-icon.png)图标。
 
-   1. 选择&#x200B;**编辑筛选器**。
+   1. Select **编辑筛选器**。
 
    1. 单击&#x200B;**添加条件**。
 
