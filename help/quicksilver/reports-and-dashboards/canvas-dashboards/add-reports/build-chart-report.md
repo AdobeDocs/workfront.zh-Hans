@@ -202,7 +202,7 @@ ht-degree: 4%
 
 1. <span class="preview">（可选）要按特定时间段对日期字段进行分组，请单击&#x200B;**按**&#x200B;分组，然后选择所需的选项。</span>
 
-   有关详细信息，请参阅[在画布仪表板的[组报告数据中](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md)在图表和KPI报告中配置深入分组](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md#configure-drilldown-groupings-in-chart-and-kpi-reports)。
+   有关详细信息，请参阅[&#128279;](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md#configure-drilldown-groupings-in-chart-and-kpi-reports)在画布仪表板的[组报告数据中](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md)在图表和KPI报告中配置深入分组。
 
 1. 单击&#x200B;**保存**&#x200B;以创建报告并将其添加到仪表板。
 
