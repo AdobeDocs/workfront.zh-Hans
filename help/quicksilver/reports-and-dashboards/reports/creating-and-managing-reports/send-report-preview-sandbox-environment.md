@@ -25,9 +25,9 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 53a9b4426d38c1fb512933f2f027d3258735d88c
 workflow-type: tm+mt
-source-wordcount: '617'
+source-wordcount: '520'
 ht-degree: 3%
 ---
 # 在“预览Sandbox”环境中发送报告
@@ -88,22 +88,13 @@ ht-degree: 3%
 
 ## 在预览环境中计划报表
 
-* [在预览环境中计划报表](#schedule-reports-in-the-preview-environment)
-
-### 在预览环境中计划报表
-
-是否在“预览”环境中生成传递的报告取决于&#x200B;**是否启用从此测试环境接收电子邮件**。
-
-有关从沙盒环境启用电子邮件的信息，请参阅[从预览沙盒环境启用电子邮件投放](../../../workfront-basics/using-notifications/enable-delivery-emails-from-preview-sandbox-environment.md)。
-
-![从沙盒接收电子邮件选项](assets/receive-emails-from-sandbox-setting-edit-350x223.png)
 
 在“预览”环境中计划报表交付的过程与在“生产”环境中计划报表的过程相同。 有关计划报表提交的信息，请参阅[报表提交概述](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-report-deliveries.md)。
 
-在预览环境中计划报表交付时，存在以下情况：
+>[!IMPORTANT]
+>
+>当您在预览环境中计划交付报告时，系统不会向接收报告的用户发送电子邮件，并且不会生成文件，即使启用了从此测试环境接收电子邮件设置也是如此。
 
-* 当对接收报告的用户禁用&#x200B;**从此测试环境接收电子邮件**&#x200B;时，在计划提交报告时不会生成任何文件。
-* 为接收报告的用户启用&#x200B;**从此测试环境接收电子邮件**&#x200B;后，在计划报告提交时生成的文件将添加到用户的“文档”选项卡中。
 
 ## 在自定义刷新沙盒环境中计划报表
 
