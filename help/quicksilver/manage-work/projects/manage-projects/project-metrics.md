@@ -32,13 +32,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 55a9d9feae8cc1128e3427a8874414ba734dd467
+source-git-commit: fc4a98977aa187128daed5091bce6982d5978c32
 workflow-type: tm+mt
-source-wordcount: 1221
+source-wordcount: '1248'
 ht-degree: 2%
-
 ---
-
 # 了解项目量度
 
 项目量度以图表格式为您提供有关项目执行情况的常规视图。
@@ -123,7 +121,9 @@ Old:
 * 有分配给他们的未结工作项
 * 逾期或接近计划完成日期的任务或问题的详细信息
 
-您还可以深入到每个图表，更详细地查看特定类别中的任务或问题。
+已完成、未完成和超期任务、任务条形图、圆环图、被分配人条形图，以及单击这些任务时打开的列表。
+
+<!--old: You can also drill in to each chart to look more closely at tasks or issues in a specific category.-->
 
 若要了解有关查看这些任务或问题的详细信息，请参阅[查看量度详细信息](#view-metrics-details)。
 
@@ -143,11 +143,12 @@ this was deprecated:
 
 这些KPI可划分为以下类别：
 
-| 已完成的任务 | **已完成任务**&#x200B;显示处于完成状态的任务数。 此数字还包括具有相当于完成的自定义状态的任务。 |
+| KPI类别 | 定义 |
 |---|---|
+| 已完成的任务 | **已完成任务**&#x200B;显示处于完成状态的任务数。 此数字还包括具有相当于完成的自定义状态的任务。 |
 | 未完成的任务 | **未完成任务**&#x200B;显示未处于“完成”或“已关闭”状态或等同于“完成”状态的任务数。 |
 | 逾期任务 | **超期任务**&#x200B;显示已超过计划完成日期且未处于“完成”或“已关闭”状态，或等同于“完成”或“已关闭”状态的任务数。 |
-| 任务总数 | **任务总数**&#x200B;显示项目中的任务总数。 |
+| 任务总数 | **任务总数**&#x200B;显示项目中没有子任务的任务数。 不计入父级任务。<!--old: shows the total number of tasks in the project--> |
 
 >[!TIP]
 >
@@ -179,10 +180,11 @@ this was deprecated:
 
 ![按完成状态列出的任务或问题](assets/tasks-issues-by-complete-status-350x250.png)
 
-在图表上方的下拉菜单中，可以选择：
+在图表上方的下拉菜单中，可以选择以下对象：
 
-| 所有任务 | 选择&#x200B;**任务**&#x200B;会显示项目中的任务总数，以及已完成和未完成任务之间的比率。 |
+| 对象 | 描述 |
 |---|---|
+| 所有任务 | 选择&#x200B;**任务**&#x200B;显示项目中无子任务<!--old: shows you the total number of tasks in the project-->的任务数，以及已完成和未完成任务之间的比率。 不计入父级任务。 |
 | 所有问题 | 选择&#x200B;**问题**&#x200B;会显示项目中的问题总数以及已完成问题与未完成问题之间的比率。 |
 
 >[!TIP]
@@ -235,11 +237,11 @@ this was deprecated:
 
       或
 
-      选择特定编号以在特定页面上显示任务或问题。
+      Select指定数字，用于在特定页面上显示任务或问题。
 
       ![分页](assets/pagination-300x152.png)
 
-   1. 选择任务或问题以查看更多详细信息。
+   1. Select任务或问题以查看更多详细信息。
 
       任务或问题将在新选项卡中打开。
 
