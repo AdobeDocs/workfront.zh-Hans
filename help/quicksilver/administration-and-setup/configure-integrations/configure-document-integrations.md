@@ -36,7 +36,7 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
 source-wordcount: '1184'
 ht-degree: 4%
@@ -137,7 +137,7 @@ ht-degree: 4%
 
 1. （可选）要将文档存储在文档服务应用程序中，而不是存储在[!DNL Workfront]中，请选择&#x200B;**[!UICONTROL 阻止用户在[!DNL Workfront]]中存储文档。**
 
-1. 选择要启用的集成。
+1. Select您希望启用的集成。
 1. 单击&#x200B;**[!UICONTROL 保存]**。
 
 如果您正在设置与[!DNL Workfront DAM]的集成，则可以启用[!DNL Workfront]以将元数据与文档包含在内。 有关映射元数据的信息，请参阅[设置元数据映射](../../administration-and-setup/configure-integrations/set-up-metadata-mapping.md)。
@@ -170,15 +170,15 @@ ht-degree: 4%
       <td>自定义集成的名称。 这是用户在Workfront中使用集成时看到的名称。</td> 
      </tr> 
      <tr> 
-      <td role="rowheader">[!UICONTROL 基本API URL] </td> 
+      <td role="rowheader">[！UICONTROL基本API URL] </td> 
       <td>API调用的基本HTTP或安全HTTP URL。 例如， <code>https://&lt;documentprovider&gt;.com/api/v2</code></td> 
      </tr> 
      <tr> 
-      <td role="rowheader">[!UICONTROL 身份验证类型]</td> 
+      <td role="rowheader">[！UICONTROL身份验证类型]</td> 
       <td> <p>对自定义集成进行授权的API调用时要使用的身份验证方法。</p> 
        <ul> 
-        <li>如果选择<strong>[!UICONTROL OAuth]</strong>，请继续执行步骤5。</li> 
-        <li>如果选择<strong>[!UICONTROL ApiKey]</strong>，请继续执行步骤6。</li> 
+        <li>如果选择<strong>[！UICONTROL OAuth]</strong>，请继续执行步骤5。</li> 
+        <li>如果选择<strong>[！UICONTROL ApiKey]</strong>，请继续执行步骤6。</li> 
        </ul> </td> 
      </tr> 
     </tbody> 
@@ -195,7 +195,7 @@ ht-degree: 4%
       <td>用于用户身份验证的完整URL。 在OAuth配置过程中，[!DNL Workfront]将用户导航到此地址。</td> 
      </tr> 
      <tr> 
-      <td role="rowheader">[!UICONTROL 令牌端点URL]</td> 
+      <td role="rowheader">[！UICONTROL令牌端点URL]</td> 
       <td>用于检索 OAuth 令牌的完整 API URL。</td> 
      </tr> 
      <tr> 
@@ -207,7 +207,7 @@ ht-degree: 4%
       <td>此集成的OAut客户端密钥</td> 
      </tr> 
      <tr> 
-      <td role="rowheader">[!UICONTROL 请求参数]</td> 
+      <td role="rowheader">[！UICONTROL请求参数]</td> 
       <td> <p>输入要附加到每个API调用的查询字符串的可选值。 例如，access_type=offline。</p> <p>要添加多个请求参数，请单击<strong>+添加请求参数</strong>。</p> </td> 
      </tr> 
     </tbody> 
@@ -255,8 +255,8 @@ ht-degree: 4%
 
 1. 单击&#x200B;**[!UICONTROL 文档]** > **[!UICONTROL 元数据映射]**。
 
-1. 在&#x200B;**[!UICONTROL 选择要映射的Source字段]**&#x200B;字段中，开始输入要映射到[!DNL Workfront DAM]的Workfront字段的名称，然后在列表中看到该字段时将其选定。
-1. 在&#x200B;**[!UICONTROL 选择要映射的目标字段]**&#x200B;中，选择要使用选定[!DNL Workfront]字段中的信息填充的[!DNL Workfront DAM]字段。
+1. 在用于映射的&#x200B;**[!UICONTROL Select Source字段]**&#x200B;字段中，开始键入要映射到[!DNL Workfront DAM]的Workfront字段的名称，然后在列表中看到该字段时将其选定。
+1. 在映射的&#x200B;**[!UICONTROL Select目标字段]**&#x200B;中，选择要使用选定[!DNL Workfront]字段中的信息填充的[!DNL Workfront DAM]字段。
 
    >[!NOTE]
    >

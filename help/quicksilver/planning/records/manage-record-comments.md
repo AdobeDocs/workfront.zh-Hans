@@ -28,7 +28,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
 source-wordcount: '884'
 ht-degree: 0%
@@ -218,7 +218,7 @@ Old:
 1. （可选）要撤消或重做更改，请使用以下快捷键：
    * 按CTRL + Z（对于Mac，按⌘ + z）可撤消更改
    * 按CTRL + Y组合键（Mac为⌘+y）以重做更改
-1. 添加&#x200B;**@**，后跟用户名或团队名称，以便在更新中标记这些用户。 有关详细信息，请参阅本文中关于评论记录[&#128279;](#considerations-about-commenting-on-a-record)的注意事项部分。
+1. 添加&#x200B;**@**，后跟用户名或团队名称，以便在更新中标记这些用户。 有关详细信息，请参阅本文中关于评论记录](#considerations-about-commenting-on-a-record)的[注意事项部分。
 
 1. （可选）使用富文本工具栏中的选项设置文本格式、添加表情符号或链接到更新，以增强内容。
 
@@ -237,6 +237,16 @@ Old:
    对记录类型具有查看权限的每个人都可以在表格视图中看到您添加注释的记录的&#x200B;**新注释**&#x200B;指示符。
 
    ![表格视图中的新评论图标](assets/new-comment-icon-in-table-view-highlighted.png)
+
+   <!--
+   1. <span class="preview">(Optional) To organize comments, click the **More** icon ![More menu icon](assets/more-menu.png) to the right of the comment, then click one of the following:</span>
+      * <span class="preview">**Pin**: Pinned threads display at the top of the Comments area. Only the original comment in a thread can be pinned.</span>
+      * <span class="preview">**Resolve**: Resolved comments are hidden from the Comments area. You cannot edit, delete, like, or pin comments that are marked as Resolved.</span>
+      * <span class="preview">**Unresolve**: This is available only when you previously resolved a comment.</span>
+      * <span class="preview">**Unpin thread**: This is available only when you previously pinned a thread.</span>
+   1. <span class="preview">(Optional and conditional) If you marked comments as resolved but you consider that there needs to be more interaction on them, click the **Filter** icon in the upper-right corner of the **Comments** area and deselect the **Hide resolved comments** setting.</span>
+      <span class="preview">For more information, see [Update work](/help/quicksilver/workfront-basics/updating-work-items-and-viewing-updates/update-work.md).</span>
+   -->
 
 1. （可选）单击评论右上角的&#x200B;**更多**&#x200B;图标![更多菜单](assets/more-menu.png)，然后单击&#x200B;**删除**&#x200B;以删除评论。
 1. （可选）单击&#x200B;**隐藏评论**&#x200B;图标![隐藏评论图标](assets/hide-comments-icon.png)以关闭右侧面板。

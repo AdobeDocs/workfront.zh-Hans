@@ -26,7 +26,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 00c44bda4c719c94bd974cca133a0d8faf47612a
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
 source-wordcount: '428'
 ht-degree: 4%
@@ -104,17 +104,17 @@ ht-degree: 4%
 
 1. 在&#x200B;**任务**&#x200B;字段中，键入要指定为前置任务的一个或多个任务的名称，然后在它们出现在下拉列表时将其选定。
 
-1. 选择&#x200B;**依赖关系类型**。
+1. Select a **依赖关系类型**。
 
    有关信息，请参阅[任务依赖关系类型概述](../../../manage-work/tasks/use-prdcssrs/task-dependency-types.md)。
 
 1. 输入&#x200B;**延迟**&#x200B;金额。
 
-   有关信息，请参阅{&#x200B;0}滞后类型概述[&#128279;](../../../manage-work/tasks/use-prdcssrs/lag-types.md)。
+   有关信息，请参阅{&#x200B;0}滞后类型概述](../../../manage-work/tasks/use-prdcssrs/lag-types.md)。[
 
    ![添加前置任务对话框](assets/add-predecessor-dialog-box.png)
 
-1. 如果要强制两个任务之间的前置任务关系，请选中&#x200B;**强制**&#x200B;复选框。
+1. 如果要强制两个任务之间的前置任务关系，请Select **强制**&#x200B;复选框。
 
    有关信息，请参阅[强制执行前置任务](../../../manage-work/tasks/use-prdcssrs/enforced-predecessors.md)。
 

@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '847'
+source-wordcount: '868'
 ht-degree: 2%
 ---
 # 创建新的记分卡
@@ -104,21 +104,21 @@ ht-degree: 2%
     <col> 
     <tbody> 
      <tr> 
-      <td role="rowheader">[!UICONTROL Question]</td> 
+      <td role="rowheader">[！UICONTROL Question]</td> 
       <td>键入要包含在记分卡中的问题。</td> 
      </tr> 
      <tr> 
-      <td role="rowheader">[!UICONTROL 点]</td> 
+      <td role="rowheader">[！UICONTROL点]</td> 
       <td>键入此问题的最大分数。</td> 
      </tr> 
      <tr> 
-      <td role="rowheader">[!UICONTROL 负点]</td> 
-      <td>选择此选项以指示[!DNL Workfront]应减去总可能分数。 无法将负分添加到记分卡的最大可能点数。</td> 
+      <td role="rowheader">[！UICONTROL负点]</td> 
+      <td>Select此选项指示[!DNL Workfront]应减去总可能点数。 无法将负分添加到记分卡的最大可能点数。</td> 
      </tr> 
      <tr> 
-      <td role="rowheader">[!UICONTROL 显示类型]</td> 
-      <td>如果要显示记分卡中的数字字段，且用户可以指定介于0-100之间的任何值，请选择<strong>[!UICONTROL Value(0-100)]</strong>。<p>或者，选择<strong>[!UICONTROL 下拉列表]</strong>或<strong>[!UICONTROL 单选按钮]</strong>，以创建用户可以使用该控件指定的答案。 单击<strong>[!UICONTROL 添加答案]</strong>，然后为该答案键入以百分比表示的<strong>[!UICONTROL 值]</strong>（如果已完成）。 如果选择100%，则完全达到为该问题分配的点数。 如果要指明此答案仅包含分配给此问题的总点数的一部分，请选择一个较低的百分比值。 例如，如果问题的值是10点，而您希望此答案携带其中5点，则选择50%作为值。</p>
-      <p>如果要指定此答案为默认答案，请选择<strong>[!UICONTROL 默认值]</strong>。</strong></p>
+      <td role="rowheader">[！UICONTROL显示类型]</td> 
+      <td>如果您要在记分卡中显示数值字段，且用户可以在该字段中指定0-100之间的任何值，则Select <strong>[！UICONTROL Value(0-100)]</strong>。<p>或者，选择<strong>[！UICONTROL下拉列表]</strong>或<strong>[！UICONTROL单选按钮]</strong>，以创建用户可以使用该控件指定的答案。 单击<strong>[！UICONTROL添加答案]</strong>，然后为该答案键入以百分比表示的<strong>[！UICONTROL值]</strong>（如果已完成）。 如果选择100%，则完全达到为该问题分配的点数。 如果要指明此答案仅包含分配给此问题的总点数的一部分，请选择一个较低的百分比值。 例如，如果问题的值是10点，而您希望此答案携带其中5点，则选择50%作为值。</p>
+      <p>如果您指明此答案为默认答案，则Select <strong>[！UICONTROL默认值]</strong>。</strong></p>
      </tr> 
     </tbody> 
    </table>
@@ -145,7 +145,7 @@ ht-degree: 2%
 {{step-1-to-setup}}
 
 1. 单击左侧面板中的&#x200B;**[!UICONTROL 记分卡]**。
-1. 在列表中选择记分卡，然后单击记分卡列表<span class="preview">顶部的&#x200B;**复制**&#x200B;或单击列表底部的&#x200B;**复制**![复制记分卡图标](assets/copy-scorecard-icon.png)</span>。
+1. Select列表中的记分卡，然后单击记分卡列表<span class="preview">顶部的&#x200B;**复制**&#x200B;或单击列表底部的&#x200B;**复制**![复制记分卡图标](assets/copy-scorecard-icon.png)</span>。
 
    将打开&#x200B;**复制**&#x200B;记分卡框。
 
@@ -164,6 +164,7 @@ ht-degree: 2%
 1. 单击&#x200B;**保存**。
 
    这会创建一个与原始记分卡具有相同信息的新记分卡。 项目经理现在可以将其附加到其项目业务案例中。
+1. （可选）单击“**导出**”，然后选择“**CSV**”或“**XLSX**”以将记分卡列表导出到逗号分隔或Excel文件。
 
 ## 将记分卡应用到项目
 

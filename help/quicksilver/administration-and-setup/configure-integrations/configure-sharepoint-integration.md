@@ -40,9 +40,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: fff5e72b80bf72d3da5648dcce2109c518beb741
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '1811'
+source-wordcount: '1936'
 ht-degree: 1%
 ---
 # 配置[!DNL SharePoint]集成
@@ -132,7 +132,7 @@ ht-degree: 1%
 
 1. 单击&#x200B;**发送至**&#x200B;图标![发送至](assets/send-to-icon.png)，然后选择SharePoint (Graph API)。
 1. （可选）在搜索栏中搜索要发送文档的站点或文件夹。
-1. 从列表中选择站点或文件夹。
+1. 从列表中Select站点或文件夹。
 
    * 站点标有![站点图标](assets/site-icon.png)。
 
@@ -142,17 +142,36 @@ ht-degree: 1%
 
 1. 单击&#x200B;**保存**。
 
+## 添加新的SharePoint集成
+
+1. 单击Workfront左上角的&#x200B;**[!UICONTROL 主菜单]**&#x200B;图标![主菜单](/help/_includes/assets/main-menu-icon-left-nav.png)，然后单击&#x200B;**[!UICONTROL 设置]**![设置图标](/help/_includes/assets/gear-icon-setup.png)。
+1. 在左侧导航中，Select **[!UICONTROL 文档]**，然后选择&#x200B;**[!UICONTROL [!DNL SharePoint]集成]**。
+1. 单击&#x200B;**添加SharePoint集成**。
+
+将打开SharePoint集成框。
+
+1. 更新以下字段：
+
+* **名称**：为您的SharePoint集成提供一个名称。
+* **SharePoint主机实例**：添加不带协议的SharePoint主机实例。 例如：`mycompany.sharepoint.com`。
+* **Azure访问域**：注册Office 365站点时创建的`*.onmicrosoft.com`域。
+* 网站集身份验证：用于所有用户都具有管理权限的身份验证的网站集。 例如：`/sites/attaskAuthenticate`。
+* **SharePoint客户端ID**：在SharePoint中注册SharePoint时收到的Workfront客户端ID。
+* **SharePoint客户端密钥**：在SharePoint中注册SharePoint时收到了Workfront客户端密钥。
+
+1. 单击&#x200B;**确认**。
+
 ## 查看和管理SharePoint集成
 
 要查看和管理您组织的[!DNL SharePoint]集成，请执行以下操作：
 
 1. 单击Workfront左上角的&#x200B;**[!UICONTROL 主菜单]**&#x200B;图标![主菜单](/help/_includes/assets/main-menu-icon-left-nav.png)，然后单击&#x200B;**[!UICONTROL 设置]**![设置图标](/help/_includes/assets/gear-icon-setup.png)。
-1. 在左侧导航中选择&#x200B;**[!UICONTROL 文档]**，然后选择&#x200B;**[!UICONTROL [!DNL SharePoint]集成]**。
+1. 在左侧导航中，Select **[!UICONTROL 文档]**，然后选择&#x200B;**[!UICONTROL [!DNL SharePoint]集成]**。
 
    此时将显示您组织的[!DNL SharePoint]集成列表。
 
 1. （可选）要编辑[!DNL SharePoint]集成，请选中集成旁边的复选框，然后单击屏幕底部蓝色栏中的&#x200B;**[!UICONTROL 编辑]**。
-1. （可选）要禁用[!DNL SharePoint]集成，请选中集成旁边的复选框，然后单击屏幕底部蓝色栏中的&#x200B;**[!UICONTROL 禁用]**。
+1. （可选）要禁用[!DNL SharePoint]集成，请选中集成旁边的复选框，然后单击屏幕底部蓝色栏中的&#x200B;**[!UICONTROL 停用]**。
 
 ## [!DNL SharePoint]集成的安全性、访问和授权信息
 
@@ -210,11 +229,11 @@ ht-degree: 1%
 > * 新的[!DNL SharePoint]集成标记为“[!UICONTROL [!DNL SharePoint] (Graph API)]”。
 
 1. 单击Workfront左上角的&#x200B;**[!UICONTROL 主菜单]**&#x200B;图标![主菜单](/help/_includes/assets/main-menu-icon-left-nav.png)，然后单击&#x200B;**[!UICONTROL 设置]**![设置图标](/help/_includes/assets/gear-icon-setup.png)。
-1. 在左侧导航中选择&#x200B;**[!UICONTROL 文档]**，然后选择&#x200B;**[!UICONTROL 云提供商]**。
-1. 确保同时启用了&#x200B;**[!DNL SharePoint]**&#x200B;选项和&#x200B;**[!UICONTROL [!DNL SharePoint] (Graph API)]**&#x200B;选项。
+1. 在左侧导航中，选择Select **[!UICONTROL 文档]**，然后选择&#x200B;**[!UICONTROL 云提供商]**。
+1. 确保同时启用了&#x200B;**[!DNL SharePoint]**&#x200B;选项和&#x200B;**[!UICONTROL [!DNL SharePoint](Graph API)]**&#x200B;选项。
 1. 单击&#x200B;**[!UICONTROL 保存]**。
-1. 在左侧导航中选择&#x200B;**[!UICONTROL 文档]**，然后选择&#x200B;**[!UICONTROL [!DNL SharePoint]集成]**。
-1. 选择列表左侧的复选标记以查看所有现有集成，然后选择&#x200B;**[!UICONTROL 禁用]**。
+1. 在左侧导航中，Select **[!UICONTROL 文档]**，然后选择&#x200B;**[!UICONTROL [!DNL SharePoint]集成]**。
+1. Select所有现有集成的列表左侧的复选标记，然后选择&#x200B;**[!UICONTROL 禁用]**。
 
 
 
@@ -471,19 +490,19 @@ For instructions, see [Link an external document to [!DNL Workfront]](../../docu
  <col> 
  <tbody> 
   <tr> 
-   <td role="rowheader"> <p>[!UICONTROL 设计]</p> </td> 
+   <td role="rowheader"> <p>[！UICONTROL设计]</p> </td> 
    <td> <p>可以查看、添加、更新、删除、批准和自定义</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader"> <p>[!UICONTROL 编辑]</p> </td> 
+   <td role="rowheader"> <p>[！UICONTROL编辑]</p> </td> 
    <td> <p>可以添加、编辑和删除列表；可以查看、添加、更新和删除列表项和文档</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader"> <p>[!UICONTROL Contribute]</p> </td> 
+   <td role="rowheader"> <p>[！UICONTROL Contribute]</p> </td> 
    <td> <p>可以查看、添加、更新和删除列表项和文档</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader"> <p>[!UICONTROL 仅视图]</p> </td> 
+   <td role="rowheader"> <p>[！UICONTROL仅视图]</p> </td> 
    <td> <p>可以查看页面、列表项和文档（具有服务器端文件处理程序的文档类型可以在浏览器中查看，但不能下载）</p> </td> 
   </tr> 
  </tbody> 
