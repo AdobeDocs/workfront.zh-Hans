@@ -152,7 +152,7 @@ Old:
 
    * 单击任务列表顶部的&#x200B;**更多菜单**，然后单击&#x200B;**复制到**。
    * 右键单击选定的任务，然后单击&#x200B;**复制到**。
-   * 选择一个任务时，单击该列表中任务名称旁边的任务列表](assets/more-icon-task-list.png)上的&#x200B;**更多**&#x200B;菜单![更多图标，然后单击&#x200B;**复制到**。
+   * 选择一个任务时，单击该列表中任务名称旁边的任务列表![&#128279;](assets/more-icon-task-list.png)上的&#x200B;**更多**&#x200B;菜单更多图标，然后单击&#x200B;**复制到**。
 
    ![复制列表中的任务](assets/copy-task-in-list-nwe-350x131.png)
 
@@ -273,7 +273,7 @@ Old:
 
    任务将显示在列表中。
 
-   使用搜索功能](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)移动任务时，![Select父任务
+   使用搜索功能![&#128279;](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)移动任务时，Select父任务
 
 1. 找到父级按钮后，对其执行Select操作。
 
