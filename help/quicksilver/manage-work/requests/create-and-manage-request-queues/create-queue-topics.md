@@ -35,10 +35,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 00c44bda4c719c94bd974cca133a0d8faf47612a
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '991'
-ht-degree: 3%
+source-wordcount: '1012'
+ht-degree: 4%
 ---
 # 创建队列主题
 
@@ -156,7 +156,7 @@ drafted - replace table with P&P:
      </tr> 
      <tr> 
       <td role="rowheader"><strong>自定义表单</strong> </td> 
-      <td>选择要与队列主题关联的任何自定义表单。 必须先创建问题的自定义表单，然后才能将问题与队列主题关联。 有关创建自定义表单的信息，请参阅<a href="/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md">创建自定义表单</a>。</td> 
+      <td>Select任何要与队列主题关联的自定义表单。 必须先创建问题的自定义表单，然后才能将问题与队列主题关联。 有关创建自定义表单的信息，请参阅<a href="/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md">创建自定义表单</a>。</td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>默认审批</strong></td> 
@@ -182,7 +182,7 @@ drafted - replace table with P&P:
       <td role="rowheader"><strong>请求类型</strong> </td> 
       <td> <p>选择此队列主题存储的请求类型。 可见选项在项目的<strong>队列详细信息</strong>选项卡上设置。 这是必填字段。 </p> 
        <p><b>注释</b>：</p>
-      <p>仅当在“队列详细资料”页和“队列主题”页中都选择了“请求类型”时，“类型”才会在“请求”区域显示为选择。 有关设置项目的队列详细信息区域的信息，请参阅<a href="../../../manage-work/requests/create-and-manage-request-queues/create-request-queue.md" class="MCXref xref">创建请求队列</a>。 </p> <p>从以下类型中选择：</p> 
+      <p>仅当在“队列详细资料”页和“队列主题”页中都选择了“请求类型”时，“类型”才会在“请求”区域显示为选择。 有关设置项目的队列详细信息区域的信息，请参阅<a href="../../../manage-work/requests/create-and-manage-request-queues/create-request-queue.md" class="MCXref xref">创建请求队列</a>。 </p> <p>Select的以下类型：</p> 
        <ul> 
         <li>错误报告</li> 
         <li>更改顺序</li> 
@@ -197,6 +197,10 @@ drafted - replace table with P&P:
 
 1. 单击&#x200B;**保存**。\
    现在，队列主题可供使用，并且在选择请求队列和主题组后，该主题会显示在Workfront的请求区域中。
+1. （可选）单击队列主题列表上的&#x200B;**导出**&#x200B;以将该列表导出到以下文件之一：
+
+   * CSV
+   * XLSX
 
 ## 编辑队列主题
 
@@ -204,7 +208,7 @@ drafted - replace table with P&P:
 
 1. 转到包含要编辑的队列主题的项目或模板。
 1. 单击左侧面板中的&#x200B;**队列主题**。
-1. 选中要编辑的队列主题旁边的复选框，然后在屏幕底部的蓝色操作栏中单击&#x200B;**编辑**。
+1. Select要编辑的队列主题旁边的复选框，然后单击屏幕底部蓝色操作栏中的&#x200B;**编辑**。
 
 有关可用编辑选项的信息，请参阅本文中的[创建队列主题](#create-a-queue-topic)。
 

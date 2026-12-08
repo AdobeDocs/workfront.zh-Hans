@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 00c44bda4c719c94bd974cca133a0d8faf47612a
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '483'
+source-wordcount: '514'
 ht-degree: 4%
 ---
 # 创建主题组
@@ -100,6 +100,8 @@ ht-degree: 4%
 1. 单击左侧面板中的&#x200B;**主题组**。
 1. 单击&#x200B;**新建主题组**。
 
+   将打开&#x200B;**新主题组**&#x200B;框。
+
    <!--   ![New topic group box](assets/new-topic-group-box-nwe-350x306.png) -->
 
 1. 指定以下信息：
@@ -113,3 +115,8 @@ ht-degree: 4%
    有关提交请求的更多信息，请参阅[创建并提交Adobe Workfront请求](../../../manage-work/requests/create-requests/create-submit-requests.md)。
 
 1. 要编辑现有的主题组，请选中“主题组”列表中主题组旁边的复选框，在屏幕底部的操作栏中单击&#x200B;**编辑**，然后在打开的窗口中编辑详细信息。 单击&#x200B;**保存**&#x200B;以保存更改。
+
+1. （可选）单击主题组列表右上角的&#x200B;**导出**&#x200B;以将该列表导出到以下类型的文件：
+
+   * CSV
+   * XLSX

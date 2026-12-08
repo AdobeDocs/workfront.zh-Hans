@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '683'
+source-wordcount: '689'
 ht-degree: 3%
 ---
 # 配置 Experience Manager Assets Essentials 集成
@@ -97,8 +97,11 @@ ht-degree: 3%
 
 {{step-1-to-setup}}
 
-1. 在左侧面板中选择&#x200B;**文档** ![文档图标](assets/document-icon.png)，然后选择&#x200B;**Experience Manager Assets**。
-1. 选择&#x200B;**添加Experience Manager集成**。
+1. 左侧面板中的Select **文档** ![文档图标](assets/document-icon.png)，然后选择&#x200B;**Experience Manager Assets**。
+1. 单击&#x200B;**添加Experience Manager集成**。
+
+将打开&#x200B;**Experience Manager Assets**&#x200B;框。
+
 1. 指定以下内容：
 
    <table>

@@ -5,9 +5,9 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 08273a42d24aa68533cc5c2034a09e85e61e5627
+source-git-commit: 09f33910db3807bcee5701199224fcd96be6ed71
 workflow-type: tm+mt
-source-wordcount: '2723'
+source-wordcount: '2796'
 ht-degree: 1%
 ---
 
@@ -705,6 +705,18 @@ ht-degree: 1%
 有关下载和更新桌面验证查看器的信息，请参阅[更新桌面验证查看器](https://experienceleague.adobe.com/zh-hans/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer)。
 
 ## 公告
+
+<!--
+becky check me: Draft announcement for the AI Assistant end of availability, based on the banner text in the AI Assistant articles. Confirm the wording and the date (April 15, 2027). Check whether Workfront Planning is affected and update the note as necessary.
+-->
+
+### AI助手将于2027年4月15日后不可用
+
+从2026年9月开始，AI Assistant将过渡到CX Enterprise Coworker，这是一个用于完成工作的对话界面。 AI助手将于2027年4月15日之后不可用。
+
+如果您当前使用AI助手来总结工作、查找信息或获取帮助，则需在该日期之前计划使用同事。
+
+有关同事的信息，请参阅[Workfront中的CX Enterprise Coworker概述](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)。
 
 ### Workfront规划的构思空间现在可在Open Beta中使用
 

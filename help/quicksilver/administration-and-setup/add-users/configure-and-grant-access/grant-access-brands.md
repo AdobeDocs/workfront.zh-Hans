@@ -17,9 +17,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: bc354886dc8c2f1dae24513f1d74e800e19fb3ab
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '722'
+source-wordcount: '718'
 ht-degree: 4%
 ---
 # 授予对品牌权限的访问权限
@@ -64,7 +64,7 @@ ht-degree: 4%
 * 您的组织必须具有GenStudio Foundation。
   * Workfront中的AI审阅者提供了GenStudio Foundation中用于资源审阅和批准工作流的功能。 您无需直接访问GenStudio Foundation即可完成工作。 您通过AI查看器访问GenStudio Foundation功能是受Workfront合同条款约束的。
 * Adobe必须有一个已签署的Adobe Gen AI协议文件。
-有关签署协议的更多信息，请参阅[签署Adobe Gen AI协议](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement)。
+有关签署协议的更多信息，请参阅[签署Adobe Gen AI协议](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)。
 
 ## &#x200B;1. 在Admin Console中配置品牌权限
 
@@ -82,7 +82,7 @@ ht-degree: 4%
 1. 单击&#x200B;**已分配的产品配置文件**&#x200B;选项卡。
 1. 单击&#x200B;**分配配置文件**。
 1. 在弹出窗口中，从产品列表中选择&#x200B;**Adobe GenStudio**，然后单击&#x200B;**应用**。
-1. 选择&#x200B;**Adobe GenStudio Foundation编辑器**&#x200B;配置文件。
+1. Select **Adobe GenStudio Foundation编辑器**&#x200B;配置文件。
 1. 单击&#x200B;**应用**。
 1. 单击&#x200B;**保存**。
 
@@ -97,9 +97,9 @@ ht-degree: 4%
 要添加用户，请执行以下操作：
 
 1. 转到&#x200B;**Admin Console** > **用户** > **用户组**。
-1. 选择您的用户组。
+1. Select您的用户组。
 1. 按用户名或电子邮件地址添加用户。
-1. 从现有用户的建议匹配项中选择。
+1. 现有用户的建议匹配项中的Select 。
 
 ### 步骤4：创建品牌项目
 
@@ -123,7 +123,7 @@ ht-degree: 4%
 将用户组添加到Brands项目，以便他们能够访问和管理资产。
 
 1. 在&#x200B;**邀请加入项目**&#x200B;弹出窗口中，添加您创建的用户组。
-1. 选择&#x200B;**可以编辑**&#x200B;权限。
+1. Select **可以编辑**&#x200B;权限。
 1. 单击&#x200B;**邀请**。
 
 ### 结果

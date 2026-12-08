@@ -10,16 +10,16 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 58aec1c9c7dc45c5ecb6ad5d070a4e34b29c458c
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '311'
+source-wordcount: '287'
 ht-degree: 0%
 ---
 # Workfront中的CX Enterprise Coworker概述
 
 >[!IMPORTANT]
 >
->CX Enterprise Coworker当前不适用于医疗、金融或某些其他行业中具有敏感数据的组织。 AI助手可供这些组织使用。 有关详细信息，请参阅[AI助手概述](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)。
+>AI助手将于2027年4月15日之后不可用。
 
 CX Enterprise Coworker Chat是一个用于完成工作的对话界面，现已与Workfront集成。 您可以用简单的语言描述目标，同事可以规划工作，在Workfront中或在Adobe和连接的系统中执行工作，验证结果，并将完成的工作交还给您进行审批&#x200B;。
 

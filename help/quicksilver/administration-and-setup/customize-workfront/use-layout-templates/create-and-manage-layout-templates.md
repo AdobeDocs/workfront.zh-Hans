@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c001918f8b5d59acee1211a5a655ac8b1a478744
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '559'
+source-wordcount: '577'
 ht-degree: 5%
 ---
 # 创建和管理布局模板
@@ -105,11 +105,11 @@ ht-degree: 5%
    要编辑布局模板，请执行以下操作：
 
    * 单击要修改的布局模板的名称，或者
-   * <span class="preview">选中列表中布局模板旁边的复选框，然后在屏幕底部的操作栏中单击&#x200B;**编辑**。</span>
+   * <span class="preview">Select列表中布局模板旁边的复选框，然后单击屏幕底部操作栏中的&#x200B;**编辑**。</span>
 
      有关操作栏和增强列表其他功能的信息，请参阅[使用增强列表](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md)。
 
-1. 如果要创建新的布局模板，请键入该模板的&#x200B;**布局模板名称**&#x200B;和&#x200B;**描述**（可选）。
+1. 如果要创建布局模板，请键入该模板的&#x200B;**布局模板名称**&#x200B;和（可选）描述&#x200B;**描述**。
 
 1. 自定义用户界面的区域，如以下文章所述：
 
@@ -123,6 +123,10 @@ ht-degree: 5%
    * [使用布局模板自定义登陆页面](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-landing-page.md)
    * [使用布局模板自定义筛选器、视图和分组](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-fvg-list-controls-layout-template.md)
    * [使用布局模板自定义用户界面术语](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-terminology.md)
+1. （可选）单击“导出”，将布局模板列表导出到具有以下格式的文件：
+
+   * CSV
+   * XLSX
 
 1. 按照以下文章所述，继续测试您的布局模板并使其可供用户使用：
 

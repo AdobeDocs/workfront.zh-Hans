@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '2139'
+source-wordcount: '2144'
 ht-degree: 1%
 ---
 <!--update metadata with real information at release-->
@@ -330,13 +330,15 @@ Lilit is checking on this, it is not working correctly
 
 您无法从继承的权限中删除用户。
 
+### 从一个记录中删除用户的权限
+
 {{step1-to-planning}}
 
 1. 打开要停止共享其记录的工作区，然后单击记录类型卡。 这将打开记录类型页面。
 1. 执行下列操作之一：
 
    * 在表视图中，将鼠标悬停在记录名称上，单击&#x200B;**更多**&#x200B;菜单![更多](assets/more-menu.png)，然后单击&#x200B;**共享**。
-   * 从表格视图中，选择一个或多个记录，然后单击列表底部蓝色工具栏上的&#x200B;**共享**。
+   * 从表格视图中，选择一个记录，然后单击列表底部蓝色工具栏上的&#x200B;**共享**。
 
      您必须选择在同一工作区中创建的记录。
    * 从任何视图中，单击记录的名称，然后单击记录详细信息页面右上角的&#x200B;**共享**。
@@ -351,3 +353,31 @@ Lilit is checking on this, it is not working correctly
    用户不再具有指定的记录权限。 但是，除非您还从这些权限中移除记录类型和工作区，否则他们仍有权访问这些记录类型和工作区。
 
    对于已从访问记录中删除的用户，不会通知他们不再具有这些权限。
+
+<!--   
+
+<div class="preview">
+
+### Remove users' record permissions in bulk
+
+{{step1-to-planning}}
+
+1. Open the workspace whose records you want to stop sharing, then click a record type card. This opens the record type page.
+1. From the table view, click to select the records you want to remove permissions for, then click **Share** in the blue bar at the bottom of the view. 
+
+   The **Share** box opens.
+1. Add the name of a user, group, team, company, or job role whose permissions you want to remove, then expand the permissions drop-down menu to the right of their name, and click **Cancel past sharing**. 
+
+   ![Remove record permissions in bulk](assets/remove-record-permissions-in-bulk.png)
+
+   (********************check the ui text above - sent changes to team******************)
+
+1. Click **Save**.
+
+   People no longer have the indicated permissions to the records. However, they they still have permissions to the record type and the workspace, unless you also remove them from those permissions. 
+   
+   There is no notification for the users that have been removed from accessing the records that they no longer have these permissions.
+
+</div>
+
+-->

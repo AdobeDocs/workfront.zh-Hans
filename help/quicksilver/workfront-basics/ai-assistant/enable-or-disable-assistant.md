@@ -22,16 +22,16 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a05d8d51a3a2595d0c2a75aa9f992e4f14b091fe
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '357'
+source-wordcount: '356'
 ht-degree: 5%
 ---
 # 启用或禁用AI助手
 
 >[!IMPORTANT]
 >
->从2026年9月开始，AI Assistant将过渡到CX Enterprise Coworker，这是一个用于完成工作的对话界面。 有关同事的信息，请参阅[Workfront中的CX Enterprise Coworker概述](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)。
+>从2026年9月开始，AI Assistant将过渡到CX Enterprise Coworker，这是一个用于完成工作的对话界面。 AI助手将于2027年4月15日之后不可用。 有关同事的信息，请参阅[Workfront中的CX Enterprise Coworker概述](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)。
 
 作为Workfront管理员，您可以控制组织中哪些用户启用了AI助手。 这是通过访问级别管理的。
 
@@ -71,14 +71,14 @@ ht-degree: 5%
 
 {{step-1-to-setup}}
 
-1. 在左侧导航中选择&#x200B;**系统**，然后选择&#x200B;**首选项**。
+1. 在左侧导航中，Select **系统**，然后选择&#x200B;**首选项**。
 1. 向下滚动到&#x200B;**AI首选项**&#x200B;部分。
 1. 打开&#x200B;**启用AI**&#x200B;切换开关。
 
 >[!IMPORTANT]
 >
 >在使用AI Assistant之前，您必须与Adobe签订文件上的Gen AI协议。
->有关Gen AI协议的更多信息，请参阅Workfront中的AI助手一文中的[签署Adobe Gen AI协议](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement)。
+>有关Gen AI协议的更多信息，请参阅[签署Adobe Gen AI协议](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)。
 
 ## 启用或禁用访问级别的AI助手
 
@@ -86,8 +86,8 @@ ht-degree: 5%
 
 {{step-1-to-setup}}
 
-1. 在左侧导航中选择&#x200B;**访问级别**。
-1. 选择所需的访问级别，然后单击列表上方的&#x200B;**编辑** ![编辑图标](assets/edit-icon.png)图标。
+1. 在左侧导航中，Select **访问级别**。
+1. Select所需的访问级别，然后单击列表上方的&#x200B;**编辑** ![编辑图标](assets/edit-icon.png)图标。
 1. 在&#x200B;**编辑访问级别**&#x200B;框的&#x200B;**设置其他限制……**&#x200B;区域中，取消选中&#x200B;**禁用Workfront AI助手**&#x200B;复选框。
 1. 单击&#x200B;**保存**。
 1. 对要为其启用AI助手的每个访问级别重复步骤3-5。

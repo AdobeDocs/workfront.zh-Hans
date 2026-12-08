@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '4290'
+source-wordcount: '4276'
 ht-degree: 1%
 ---
 # 使用增强列表
@@ -99,8 +99,9 @@ Adobe Workfront的某些区域提供了增强列表。 这些列表使用表格�
 | 讨论区管理员视图 | 讨论区>管理员视图 |
 | Adobe云存储上的文档 | 项目，任务，问题，项目组合，项目，模板，模板任务>文档 |
 | 方案计划<!--and initiatives-->的列表 | 主菜单>方案 |
-| 目标和进度指标清单 | <ul><li>主菜单>目标</li><li>主菜单>目标>进度指示器</li></ul> |
+
 <!--
+| Lists of goals and progress indicators | <ul><li>Main Menu > Goals</li><li>Main Menu > Goals > Progress Indicators</li></ul> |
 | <span class="preview">List of iterations</span> | <span class="preview">Team > Iterations</span> |
 | <span class="preview">List of risks on a project</span> | <span class="preview">Project > Risks</span> |
 | <span class="preview">List of schedules</span> | <span class="preview">Setup > Schedules</span> |

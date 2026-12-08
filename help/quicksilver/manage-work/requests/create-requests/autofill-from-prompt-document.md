@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3da69fe6ab5bdb843e17bd5ae2ffa985bf2b5cc4
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '1764'
+source-wordcount: '1758'
 ht-degree: 2%
 ---
 # 使用由AI提供支持的表单填写功能，使用提示或文档填写请求
@@ -84,10 +84,10 @@ AI表单填写可以帮助您根据输入的提示自动填写请求字段。 �
 
 要使用由AI提供支持的表单填写功能来使用提示或文档填写请求，必须应用以下的&#x200B;**所有**：
 
-* 您的组织必须具有Select、Prime、Ultimate Workfront或Workflow包
+* 您的组织必须具有Select、Prime、Ultimate Workfront或工作流包
 * Adobe必须具有已签署的Adobe Gen AI协议
 
-  有关签署协议的更多信息，请参阅AI助手概述一文中的[签署Adobe Gen AI协议](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement)。
+  有关签署协议的更多信息，请参阅[签署Adobe Gen AI协议](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)。
 * 必须在组织的系统设置中启用AI助手。 此项由Workfront管理员管理。
 
   有关在系统设置中启用AI助手的详细信息，请参阅[启用或禁用AI助手](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md)。
@@ -157,7 +157,7 @@ AI表单填写可根据文本（如电子邮件）建议字段值。 将粘贴�
 
    或
 
-   选择页面顶部的&#x200B;**全部接受**&#x200B;或&#x200B;**全部拒绝**&#x200B;以接受或拒绝所有建议。
+   Select **全部接受**&#x200B;或页面顶部的&#x200B;**全部拒绝**&#x200B;以接受或拒绝所有建议。
 
    >[!NOTE]
    >
@@ -295,7 +295,7 @@ Workfront字段类型会影响给定字段是否可以自动填写。
 <li>日期字段</li>
 <li>复选框</li>
 <li>单选按钮</li>
-<li>单选和多选下拉菜单</li>
+<li>单个和多Select下拉菜单</li>
 <li>外部查找</li>
 <li>内部查找</li>
 <li>参考</li>
@@ -345,7 +345,7 @@ Workfront字段类型会影响给定字段是否可以自动填写。
 
    或
 
-   选择页面顶部的&#x200B;**全部接受**&#x200B;或&#x200B;**全部拒绝**&#x200B;以接受或拒绝所有建议。
+   Select **全部接受**&#x200B;或页面顶部的&#x200B;**全部拒绝**&#x200B;以接受或拒绝所有建议。
 
    >[!NOTE]
    >
@@ -381,7 +381,7 @@ Workfront字段类型会影响给定字段是否可以自动填写。
 
    或
 
-   选择页面顶部的&#x200B;**全部接受**&#x200B;或&#x200B;**全部拒绝**&#x200B;以接受或拒绝所有建议。
+   Select **全部接受**&#x200B;或页面顶部的&#x200B;**全部拒绝**&#x200B;以接受或拒绝所有建议。
 
    >[!NOTE]
    >

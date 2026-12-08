@@ -3,9 +3,9 @@ user-guide-title: Workfront 指南
 user-guide-description: 使用文档、教程和其他资源，了解如何在组织中实施和有效使用 Adobe Workfront。
 role: User
 feature-set: Workfront
-source-git-commit: cdcd1ea61a6af7982ffd5ce990fcda488fba242d
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '14801'
+source-wordcount: '14807'
 ht-degree: 2%
 ---
 # Workfront 指南 {#using}
@@ -976,6 +976,7 @@ ht-degree: 2%
     * [使用AI助手修订计算字段公式](/help/quicksilver/workfront-basics/ai-assistant/use-ai-assistant-to-check-formulas.md)
     * [使用AI助手处理项目、任务和问题](/help/quicksilver/workfront-basics/ai-assistant/work-with-pti-through-ai-assisant.md)
     * [启用或禁用AI助手](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md)
+    * [签署Adobe Gen AI协议](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)
     * [使用AI自动填写请求](/help/quicksilver/workfront-basics/ai-assistant/autofill-request-with-ai.md)
     * [项目运行状况概述](/help/quicksilver/workfront-basics/ai-assistant/project-health-overview.md)
   * Workfront MCP服务器 {#workfront-mcp-server}

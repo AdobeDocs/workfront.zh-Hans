@@ -27,10 +27,10 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '645'
-ht-degree: 4%
+source-wordcount: '558'
+ht-degree: 5%
 ---
 # 编辑和创建风险类型
 
@@ -40,9 +40,11 @@ ht-degree: 4%
 
 <!--remove preview and production references-->
 
-<span class="preview">此页面上的信息引用了尚未公开的功能。 它仅在“预览”环境中对所有客户可用。 在发布到“预览”版之后，启用了“快速发布”的客户的生产环境中每月还会提供相同的功能。</span>
+<!--
+<span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">有关快速发布的信息，请参阅[为您的组织启用或禁用快速发布](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)。</span>
+<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+-->
 
 Adobe Workfront具有许多默认风险类型，您可以在计划阶段与项目关联，以在批准任何工作之前确定潜在障碍。
 
@@ -105,8 +107,8 @@ Adobe Workfront具有许多默认风险类型，您可以在计划阶段与项�
 {{step-1-to-setup}}
 
 1. 单击&#x200B;**[!UICONTROL 风险类型]**。
-1. 选择要编辑的风险类型。
-1. 单击&#x200B;**[!UICONTROL 编辑]**&#x200B;图标。
+1. Select要编辑的风险类型。
+1. 单击列表底部蓝色栏上的&#x200B;**[!UICONTROL 编辑]**&#x200B;图标。
 
    将打开&#x200B;[!UICONTROL **编辑风险类型**]&#x200B;框。
 
@@ -124,32 +126,37 @@ Adobe Workfront具有许多默认风险类型，您可以在计划阶段与项�
 
 1. （可选）要删除风险类型，请在列表中选择该风险类型，单击&#x200B;[!UICONTROL **删除**]&#x200B;图标，然后单击&#x200B;[!UICONTROL **是，删除它**]。 风险类型已删除，无法恢复。
 
-1. （可选）要导出风险类型列表，请单击&#x200B;[!UICONTROL **导出**]&#x200B;图标。 您可以导出到以下文件类型：
+1. （可选）要导出风险类型列表，请单击&#x200B;[!UICONTROL **导出**]。 您可以导出到以下文件类型：
 
-   <!--* In the Production environment:-->
+* Excel (xlsx)
+* CSV
 
-   * PDF
-   * Excel
-   * Excel (xlsx)
-   * 制表符分隔
-   * CSV
-
-   <!--
-    PM confirmed that these lists should be the same: https://workfront.slack.com/archives/C05DPT67BD3/p1788465805975249?thread_ts=1788436678.273019&cid=C05DPT67BD3 
-    <div class="preview">
-
-    * In the Preview environment: 
-
-      * CSV
-      * XLSX 
-    </div>
+  <!--
+      * PDF
+      * Excel
+      * Tab Delimited
     -->
 
-   >[!TIP]
-   >
-   >   在“生产”环境中，您可以首先选择有限数量的风险类型，然后将它们导出为较小的列表。
-   >
-   > <span class="preview">此功能已从预览环境中删除。</span> <!--not sure if this should be logged as a bug because it's not working with the new Gtable list in Preview??-->
+
+  <!--
+    PM confirmed that these lists should be the same: https://workfront.slack.com/archives/C05DPT67BD3/p1788465805975249?thread_ts=1788436678.273019&cid=C05DPT67BD3 
+      <div class="preview">
+      * In the Preview environment: 
+        * CSV
+        * XLSX 
+      </div>
+    -->
+
+<!--
+  >[!TIP]
+  >
+  >In the Production environment, you can first select a limited number of risk types, and then export them for a smaller list.
+  ><span class="preview">This capability has been removed from the Preview environment.</span> 
+-->
+
+<!--
+not sure if this should be logged as a bug because it's not working with the new Gtable list in Preview??
+-->
 
 ### 创建风险类型 {#create-risk-types}
 
@@ -163,13 +170,11 @@ Adobe Workfront具有许多默认风险类型，您可以在计划阶段与项�
 
    或
 
-   单击风险类型列表左下角的&#x200B;[!UICONTROL **添加更多风险类型**]&#x200B;以内联添加风险类型。
-
-   将打开&#x200B;**新风险类型**&#x200B;框。
+   单击风险类型列表底部的&#x200B;[!UICONTROL **新行**]&#x200B;以添加内联风险类型。
 
    ![新风险类型框](assets/new-risk-type-box.png)
 
-1. 为风险类型添加&#x200B;**[!UICONTROL Name]**（必需）和&#x200B;**[!UICONTROL Description]**（可选）。
+1. （视情况而定）如果您打开&#x200B;**新风险类型**&#x200B;框，请为风险类型添加&#x200B;**[!UICONTROL 名称]**（必需）和&#x200B;**[!UICONTROL 描述]**（可选）。
 
    **[!UICONTROL Name]**&#x200B;和&#x200B;**[!UICONTROL Description]**&#x200B;字段的字符限制为50个字符。
 

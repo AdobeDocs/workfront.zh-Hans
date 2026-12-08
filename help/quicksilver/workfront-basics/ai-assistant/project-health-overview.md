@@ -22,16 +22,16 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3da69fe6ab5bdb843e17bd5ae2ffa985bf2b5cc4
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '2092'
+source-wordcount: '2102'
 ht-degree: 2%
 ---
 # 项目运行状况概述
 
 >[!IMPORTANT]
 >
->* 从2026年9月开始，AI Assistant将过渡到CX Enterprise Coworker，这是一个用于完成工作的对话界面。 有关同事的信息，请参阅[Workfront中的CX Enterprise Coworker概述](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)。
+>* 从2026年9月开始，AI Assistant将过渡到CX Enterprise Coworker，这是一个用于完成工作的对话界面。 AI助手将于2027年4月15日之后不可用。 有关同事的信息，请参阅[Workfront中的CX Enterprise Coworker概述](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)。
 >* 项目运行状况功能目前仅适用于参与Beta阶段的用户。
 
 Adobe Workfront的项目运行状况功能利用AI Assistant的强大功能即时为您提供对项目执行情况、哪些领域需要您关注以及如何避免可能会耗费您时间和资金的问题评估。
@@ -55,8 +55,8 @@ AI助手可以为以下对象生成项目运行状况评估：
 <tr> 
    <td role="rowheader"><p>Adobe Workfront 包</p></td> 
    <td> 
-<p>选择或更高版本 </p> 
-<p>Workflow Select或更高版本</p>
+<p>Select或更高版本 </p> 
+<p>工作流Select或更高版本</p>
    </td> 
 <tr> 
  <tr> 
@@ -93,7 +93,7 @@ AI助手可以为以下对象生成项目运行状况评估：
 
 要为贵组织启用AI助手和项目运行状况，必须应用以下所有项：
 
-* 您的组织必须具有Workfront或Workflow Select、Prime或Ultimate包。
+* 您的组织必须具有Workfront或工作流Select、Prime或Ultimate包。
 * 必须启用Adobe Unified Experience。
 * Adobe必须有一个已签署的Adobe Gen AI协议文件。
 * Workfront管理员必须为贵组织中的用户启用AI助手。 通过访问级别启用AI助手。
