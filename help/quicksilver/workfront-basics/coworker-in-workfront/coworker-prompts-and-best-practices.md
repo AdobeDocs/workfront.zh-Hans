@@ -10,18 +10,14 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 58aec1c9c7dc45c5ecb6ad5d070a4e34b29c458c
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '2366'
+source-wordcount: '2332'
 ht-degree: 1%
 ---
 # CX Enterprise Coworker提示和最佳实践
 
 &lt;！ — 不要使用此 — 链接到MCP示例提示文章，确保它随最新版本的MCP一起更新 — >
-
->[!IMPORTANT]
->
->CX Enterprise Coworker当前不适用于医疗、金融或某些其他行业中具有敏感数据的组织。 AI助手可供这些组织使用。 有关详细信息，请参阅[AI助手概述](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)。
 
 借助CX Enterprise Coworker，您可以使用自然语言与Workfront Workflow和Workfront Planning进行交互。
 
@@ -41,7 +37,7 @@ ht-degree: 1%
  <tbody> 
   <tr> 
    <td role="rowheader">Adobe Workfront 包</td> 
-   <td> <p>选择、Prime或Ultimate </p> </td> 
+   <td> <p>Select、Prime或Ultimate </p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">Adobe Workfront许可证</td> 

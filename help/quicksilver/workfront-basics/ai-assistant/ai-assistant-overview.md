@@ -25,16 +25,16 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3da69fe6ab5bdb843e17bd5ae2ffa985bf2b5cc4
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '872'
-ht-degree: 4%
+source-wordcount: '694'
+ht-degree: 5%
 ---
 # Workfront的人工智能助手
 
 >[!IMPORTANT]
 >
->从2026年9月开始，AI Assistant将过渡到CX Enterprise Coworker，这是一个用于完成工作的对话界面。 有关同事的信息，请参阅[Workfront中的CX Enterprise Coworker概述](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)。
+>从2026年9月开始，AI Assistant将过渡到CX Enterprise Coworker，这是一个用于完成工作的对话界面。 AI助手将于2027年4月15日之后不可用。 有关同事的信息，请参阅[Workfront中的CX Enterprise Coworker概述](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)。
 
 Workfront的AI助手通过提供应用程序内信息和自然语言对话建议，帮助您完成工作。 AI助手可以通过以下方式为您提供更流畅的工作体验
 
@@ -52,7 +52,7 @@ Workfront的AI助手通过提供应用程序内信息和自然语言对话建议
  <tbody> 
   <tr> 
    <td role="rowheader">Adobe Workfront 包</td> 
-   <td> <p>选择或更高版本 </p> </td> 
+   <td> <p>Select或更高版本 </p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">Adobe Workfront许可证</td> 
@@ -72,7 +72,7 @@ Workfront的AI助手通过提供应用程序内信息和自然语言对话建议
 * 您的组织必须具有Select、Prime或Ultimate Workfront计划
 * Adobe必须具有已签署的Adobe Gen AI协议
 
-  有关签署协议的更多信息，请参阅本文中的[签署Adobe Gen AI协议](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement)。
+  有关签署协议的更多信息，请参阅[签署Adobe Gen AI协议](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)。
 
 ## 关于AI Assistant的注意事项
 
@@ -144,24 +144,7 @@ AI助手当前提供以下功能：
 
 如果贵组织在文件中没有已签署的Adobe Gen AI协议，则无法为贵组织启用AI助手。
 
-如果用户在Adobe Gen AI协议未签署时尝试使用AI助手，他们会看到一条消息：
-
-* 用户：将通知用户尚未为其组织启用AI助手，用户可以联系Workfront管理员为其组织请求启用。
-* 管理员：管理员将收到通知，告知他们没有已签署的Adobe Gen AI协议，可以请求发送协议副本以供签署。
-
-要请求Adobe Gen AI协议，请执行以下操作：
-
-1. 作为Workfront管理员，单击AI助手图标![AI助手图标](/help/quicksilver/workfront-basics/ai-assistant/assets/ai-assistant-icon.png)。
-1. 开始在AI助手面板中键入。
-1. 出现Adobe Gen AI协议消息时，单击&#x200B;**审阅协议**。
-1. 输入贵组织内将签署Adobe Gen AI协议的人员的姓名和电子邮件地址。
-
-   协议将发送给此人签署。 签署并返回协议后，Adobe会审核协议，然后为您的组织启用AI助手。
-
-   >[!NOTE]
-   >
-   >* 请在签署并返回协议后留出1-3个工作日以便Adobe审查和启用AI助手。
-   >* 如果在启用人工智能助手后，您组织的实例中没有看到可用人工智能助手选项，请联系Workfront客户支持。
+有关用户和管理员看到的消息以及如何请求协议的信息，请参阅[签署Adobe Gen AI协议](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)。
 
 ## 在AI助手中创建提示的提示
 
