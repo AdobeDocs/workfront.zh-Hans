@@ -36,11 +36,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
 workflow-type: tm+mt
-source-wordcount: 1756
+source-wordcount: '1781'
 ht-degree: 2%
-
 ---
-
 # 复制和复制任务
 
 您可以将任务从项目复制到另一个项目，也可以复制同一项目中的任务。
@@ -119,13 +117,13 @@ Old:
 * 将任务从一个项目复制到另一个项目时，可能会重新计算任务日期。 重新计算将考虑新项目使用的时间表和项目的时间表来源信息。
 * 自定义表单将随任务一起复制。 仅当您在复制任务时选择复制自定义数据时，自定义字段中的信息才会传输到复制的任务。
 * 在复制过程中，您可以选择将某些与任务关联的项复制到复制的任务。 但是，默认情况下，以下对象不会传输到复制的任务：
-   * 问题
-   * 记录的小时数
-   * 用户评论<!--not sure about this, enable only if requested by users and verified by Product: System activity comments transfer to the new task if they relate to information that you specifically select to be copied. For example, if you select to copy Expenses to the new task, system comments that identify adding expenses to the task will transfer to the copied task. -->
+  * 问题
+  * 记录的小时数
+  * 用户评论<!--not sure about this, enable only if requested by users and verified by Product: System activity comments transfer to the new task if they relate to information that you specifically select to be copied. For example, if you select to copy Expenses to the new task, system comments that identify adding expenses to the task will transfer to the copied task. -->
 * 默认情况下，以下项目将移至复制的任务：
 
-   * 里程碑将转移到复制的任务并从原始任务中删除。
-   * 子任务转移到新任务。
+  * 里程碑将转移到复制的任务并从原始任务中删除。
+  * 子任务转移到新任务。
 
 * 您可以一次复制一个任务，也可以在编辑列表中的任务时一次复制多个任务。
 
@@ -150,7 +148,7 @@ Old:
    >
    >仅当自动保存更改时，才能复制列表中的任务。 有关编辑任务时保存选项的信息，请参阅[在列表中编辑任务](../../../manage-work/tasks/manage-tasks/edit-tasks-in-a-list.md)。
 
-1. 选择要复制的一个或多个任务，然后执行以下操作之一：
+1. Select要复制的一个或多个任务，并执行以下操作之一：
 
    * 单击任务列表顶部的&#x200B;**更多菜单**，然后单击&#x200B;**复制到**。
    * 右键单击选定的任务，然后单击&#x200B;**复制到**。
@@ -184,7 +182,7 @@ Old:
    >
    >![在多个任务框中复制任务](assets/copy-task-multiple-tasks-box-with-list-of-task-names-nwe-350x130.png)
 
-1. 在&#x200B;**选择目标项目**&#x200B;字段中键入要复制任务的&#x200B;**目标项目**&#x200B;的名称。
+1. 在&#x200B;**Select目标项目**&#x200B;字段中键入要从中复制任务的&#x200B;**目标项目**&#x200B;的名称。
 
    >[!TIP]
    >
@@ -207,7 +205,7 @@ Old:
 
    >[!TIP]
    >
-   >选择，然后取消选择&#x200B;**全选**&#x200B;将取消选择所有选项。
+   >选择，然后取消选择&#x200B;**Select全部**&#x200B;将取消选择所有选项。
 
    取消选择下列选项，不将它们转移到复制的任务。 下表描述了取消选择这些选项时会发生的情况：
 
@@ -262,22 +260,22 @@ Old:
     </tbody> 
    </table>
 
-1. （可选）单击左侧面板中的&#x200B;**选择父项**，然后在目标项目中选择要成为所复制任务的父项的任务。
+1. （可选）单击左侧面板中的&#x200B;**Select Parent**，然后在目标项目中选择要成为所复制任务的父级的任务。
 
    >[!TIP]
    >
    >当选择在一个列表中复制多个任务时，所有选定任务都会成为选定父级的子级。
 
-   通过执行以下操作之一选择父级：
+   通过执行以下操作之一，为父级Select：
 
    * 在任务列表中，选择项目计划中的父项之一。
    * 单击搜索图标![搜索图标](assets/search-icon.png)并按名称搜索父任务。
 
    任务将显示在列表中。
 
-   ![移动具有搜索功能的任务时选择父任务](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)
+   使用搜索功能![&#128279;](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)移动任务时，Select父任务
 
-1. 找到父项后，选择该父项的单选按钮。
+1. 找到父级按钮后，对其执行Select操作。
 
    如果不选择父任务，则任务将作为主任务而不是子任务复制，并放置在目标项目的任务列表的末尾。
 
@@ -286,7 +284,7 @@ Old:
    或
 
    在列表中选择多个任务时，单击&#x200B;**复制任务**。
-复制的任务现在位于指定的项目中，并且是选定父任务的子任务，或者是项目中的最后一个任务。
+   复制的任务现在位于指定的项目中，并且是选定父任务的子任务，或者是项目中的最后一个任务。
 
 ## 复制任务
 
@@ -302,14 +300,14 @@ Old:
 * 您无法选择将哪些信息复制到新任务。 默认情况下，原始任务中的几乎所有信息都将转移到复制任务，包括父关系。
 * 以下项目未转移到新任务：
 
-   * 记录的小时数
-   * 注释
-   * 问题
-   * 只有位于同一组复制任务中的前置任务才会与其后续任务一起复制。
+  * 记录的小时数
+  * 注释
+  * 问题
+  * 只有位于同一组复制任务中的前置任务才会与其后续任务一起复制。
 
-     **示例**
+    **示例**
 
-     例如，如果同时复制任务2及其前置任务任务1，则您有任务2的副本和任务1的副本。 任务1的副本将是任务2的副本的前身。 但是，如果您只复制任务2而没有复制其前置任务，则其副本将没有前置任务。
+    例如，如果同时复制任务2及其前置任务任务1，则您有任务2的副本和任务1的副本。 任务1的副本将是任务2的副本的前身。 但是，如果您只复制任务2而没有复制其前置任务，则其副本将没有前置任务。
 
 * 复制父任务时，即使未选择子任务，也会复制所有子任务。
 * 您可以同时复制一个或多个任务。
@@ -330,10 +328,10 @@ Old:
 
    * （视情况而定）单击&#x200B;**计划模式**&#x200B;图标![列表模式或保存模式小图标](assets/qs-list-mode-or-save-mode-icon-small.png) > **手动保存** > **标准**&#x200B;或&#x200B;**时间线计划**，然后执行以下操作：
 
-      1. 选择要复制的一个或多个任务，然后单击&#x200B;**复制**。
-      1. （可选）单击&#x200B;**撤消**&#x200B;以撤消您的更改并且不复制任务。
-      1. （可选且有条件）如果您之前已单击&#x200B;**撤消**，请单击&#x200B;**重做**&#x200B;以保留更改并复制任务。
+     1. Select要复制的一个或多个任务，然后单击&#x200B;**复制**。
+     1. （可选）单击&#x200B;**撤消**&#x200B;以撤消您的更改并且不复制任务。
+     1. （可选且有条件）如果您之前已单击&#x200B;**撤消**，请单击&#x200B;**重做**&#x200B;以保留更改并复制任务。
 
-      1. 单击&#x200B;**保存**&#x200B;以保存更改。
+     1. 单击&#x200B;**保存**&#x200B;以保存更改。
 
-         这些任务将复制并添加到与原始任务相同的项目中。
+        这些任务将复制并添加到与原始任务相同的项目中。

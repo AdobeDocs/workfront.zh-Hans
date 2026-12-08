@@ -134,7 +134,7 @@ ht-degree: 3%
 
    `/wf help`
 
-1. 从以下命令中选择：
+1. 从以下命令访问Select：
 
    * `/wf home`
 
