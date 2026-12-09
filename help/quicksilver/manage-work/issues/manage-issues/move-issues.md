@@ -30,13 +30,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 37be1f25fa54f3efd4113478496e95db3c8bce1c
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: 929
-ht-degree: 3%
-
+source-wordcount: '1054'
+ht-degree: 2%
 ---
-
 # 移动问题
 
 <!--Audited: 12/2024-->
@@ -134,9 +132,20 @@ Old:
 * **当问题与请求队列关联时：**&#x200B;当您将问题移动到另一个对象并且该问题与请求队列关联时，移动的问题不再与第一个问题源自的原始队列关联。
 * **当文档附加到问题时：**&#x200B;当您将问题移动到另一个对象并且该问题具有附加的文档时，该文档、其版本和验证也移动到新问题。 与文档关联的任何审批都不会移动。
 * **当问题链接到文档或文件夹时：**&#x200B;当您移动具有链接到Google Drive等第三方服务的文档或文件夹的问题时，指向文档的链接将随问题一起移动。
-* **当在具有不同存储类型的项目之间移动问题时**：无法将问题从旧版Workfront存储项目复制到Adobe云存储项目。 反之亦然。 您的Workfront实例可能没有这两种类型的文档存储。
+* **当在具有不同存储类型的项目之间移动问题时**：您可以将问题从旧版Workfront存储项目移动到Adobe云存储项目。 您无法将问题从Adobe云存储项目移至旧版Workfront存储项目。 您的Workfront实例可能没有这两种类型的文档存储。
 
-  有关信息，请参阅[项目和相关对象的文档管理概述](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md)。
+  有关详细信息，请参阅[Adobe云存储的不同之处](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)中的[对象可移植性](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)。
+
+* **将问题从旧版Workfront存储项目移动到Adobe云存储项目时**：
+
+  * 评论、自定义字段和分配会随问题移动。
+  * 文档、文件夹、验证和批准工作流保留在原始项目中。
+  * 已删除工作审批和解析对象链接。
+  * 注释上的文档附件将被删除。
+
+  如果Workfront的名称不遵循Adobe cloud storage命名规则，则会自动重命名问题。
+
+  有关详细信息，请参阅[Adobe云存储的不同之处](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)中的[对象命名规则](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules)。
 
 ## 在列表中移动问题
 
@@ -149,7 +158,7 @@ Old:
    转到问题报告。
 
 1. 如果您选择转到项目，请单击左侧面板中的&#x200B;**问题**。
-1. 选择要移动的一个或多个问题，然后单击问题列表顶部的&#x200B;**更多菜单**，然后单击&#x200B;**移至**。
+1. Select要移动的一个或多个问题，然后单击问题列表顶部的&#x200B;**更多菜单**，然后单击&#x200B;**移至**。
 
    ![复制并移动到链接](assets/copy-and-move-to-links-for-issue-in-a-list-nwe-350x119.png)
 
@@ -169,7 +178,7 @@ Old:
 
    ![移动问题框](assets/move-issue-box-nwe-350x280.png)
 
-1. 在&#x200B;**选择目标项目**&#x200B;部分中，指定要将问题移动到的项目的名称。 默认显示当前项目的名称。
+1. 在&#x200B;**Select目标项目**&#x200B;部分中，指定要将问题移动到的项目的名称。 默认显示当前项目的名称。
 
    >[!TIP]
    >
@@ -215,8 +224,9 @@ Old:
    如果您选择不移动存在此问题的文档，这些文档将被删除并放入回收站30天。 管理员可以恢复它们，它们将在移动的问题上恢复。
 
    如果问题在移动之后被删除，则恢复的文档将放置在恢复这些文档的管理员用户页面的“文档”区域中。
-   <br> </p> </td>
-   </tr> 
+   <br> </p>
+   <p>将问题从旧版Workfront存储项目移动到Adobe云存储项目时，此选项被取消选择并且不可用。 文档将保留在原始项目中。</p> </td> 
+     </tr> 
      <tr> 
       <td role="rowheader">权限</td> 
       <td>删除与问题共享的实体。 </td> 
@@ -229,7 +239,7 @@ Old:
    </table>
 
 
-1. （可选）在&#x200B;**选择任务**&#x200B;部分中，选择要将问题移动到的任务。
+1. （可选）在&#x200B;**Select任务**&#x200B;部分中，选择要将问题移动到的任务。
 1. 单击&#x200B;**移动问题**&#x200B;或&#x200B;**移动问题**（如果您在列表中选择了多个问题）。
 
    移动的问题将添加到指定项目。

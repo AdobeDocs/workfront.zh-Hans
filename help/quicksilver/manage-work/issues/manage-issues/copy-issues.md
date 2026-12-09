@@ -30,13 +30,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: 1061
-ht-degree: 3%
-
+source-wordcount: '1175'
+ht-degree: 2%
 ---
-
 # 复制问题
 
 <!--Audited: 08/2025-->
@@ -141,9 +139,17 @@ Old:
 * **当问题与请求队列关联时：**&#x200B;当您将问题复制到另一个对象并且该问题与请求队列关联时，复制的问题不再与第一个问题源自的原始队列关联。
 * **当文档附加到问题时：**&#x200B;当您将问题复制到另一个对象并且该问题具有附加的文档时，该文档及其版本也将移动到新问题。 与文档关联的任何验证或审批都不会移动。
 * **当问题链接到文档或文件夹时：**&#x200B;当您复制问题时，如果问题具有链接到Google Drive等第三方服务的文档或文件夹，则指向文档的链接将传输到复制的问题。
-* **当您在具有不同存储类型的项目之间复制问题时**：您无法将问题从旧版Workfront存储项目复制到Adobe云存储项目。 反之亦然。 您的Workfront实例可能没有这两种类型的文档存储。
+* **当您在不同存储类型的项目之间复制问题时**：您可以将问题从旧版Workfront存储项目复制到Adobe云存储项目。 您无法将问题从Adobe云存储项目复制到旧版Workfront存储项目。 您的Workfront实例可能没有这两种类型的文档存储。
 
-  有关信息，请参阅[项目和相关对象的文档管理概述](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md)。
+  有关详细信息，请参阅[Adobe云存储的不同之处](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)中的[对象可移植性](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)。
+
+* **将问题从旧版Workfront存储项目复制到Adobe云存储项目时**：
+
+  * 自定义字段和工作分配将会复制。
+  * 选择“更新”选项时会复制注释。 不会复制注释上的文档附件。
+  * 不会复制文档、文件夹、验证和工作批准。
+
+  如果复制的问题名称不遵循Adobe云存储命名规则，Workfront会自动重命名该问题。 有关详细信息，请参阅[Adobe云存储的不同之处](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)中的[对象命名规则](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules)。
 
 ## 复制列表中的问题
 
@@ -156,7 +162,7 @@ Old:
    转到问题报告。
 
 1. 如果您选择转到项目，请单击左侧面板中的&#x200B;**问题**。
-1. 选择要复制的一个或多个问题，然后单击问题列表顶部的&#x200B;**更多菜单**，然后单击&#x200B;**复制到**。
+1. Select要复制的一个或多个问题，然后单击问题列表顶部的&#x200B;**更多菜单**，然后单击&#x200B;**复制到**。
 
    ![复制列表中的问题](assets/copy-issue-in-list-nwe-350x169.png)
 
@@ -180,7 +186,7 @@ Old:
 
    ![复制问题框](assets/copy-issue-box-nwe-350x285.png)
 
-1. 在&#x200B;**选择目标项目**&#x200B;部分中，指定要复制问题的项目的名称。 默认显示当前项目的名称。
+1. 在&#x200B;**Select目标项目**&#x200B;部分中，指定要复制问题的项目的名称。 默认显示当前项目的名称。
 
    >[!TIP]
    >
@@ -215,7 +221,8 @@ Old:
      </tr> 
      <tr> 
       <td role="rowheader">文档</td> 
-      <td><span style="line-height: 1.5;">删除文档选项卡中的所有内容，包括文档版本、链接文档和文件夹。</span> <br>默认情况下，无法将文档验证和审批复制到另一个问题。</td> 
+      <td><span style="line-height: 1.5;">删除文档选项卡中的所有内容，包括文档版本、链接文档和文件夹。</span> <br>默认情况下，无法将文档验证和审批复制到另一个问题。
+      <p>将问题从旧版Workfront存储项目复制到Adobe云存储项目时，此选项被取消选择并且不可用。</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">权限</td> 
@@ -232,7 +239,7 @@ Old:
     </tbody> 
    </table>
 
-1. （可选）在&#x200B;**选择任务**&#x200B;部分中，选择要将问题移动到的任务。
+1. （可选）在&#x200B;**Select任务**&#x200B;部分中，选择要将问题移动到的任务。
 1. 单击&#x200B;**复制问题**&#x200B;或&#x200B;**复制问题**（如果您在列表中选择了多个问题）。
 
    复制的问题将添加到指定项目。

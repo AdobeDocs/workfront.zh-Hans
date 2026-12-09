@@ -29,10 +29,10 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: f23589e5184ea27347a18084984c6c31939e4090
+source-git-commit: 0b888ca2331d2564924477e02226e08d3ec6ceb0
 workflow-type: tm+mt
-source-wordcount: '1147'
-ht-degree: 0%
+source-wordcount: '1236'
+ht-degree: 3%
 ---
 # Adobe cloud storage概述
 
@@ -111,7 +111,24 @@ Workfront对象包括项目组合、项目群、项目、模板、任务和问�
 
 ### 移动、复制和转换对象
 
-在大多数情况下，您可以在类似存储模型之间移动、复制和转换Workfront对象。 例如，您可以将任务从一个Adobe云存储项目移动到另一个Adobe云存储项目。
+您可以在Adobe云存储与旧版Workfront存储之间移动、复制和转换对象，但存在一些限制。
+
+### 移动和复制对象
+
+下表显示了您可以根据存储模型移动或复制Workfront对象的位置：
+
+| From | 到 | 任务、子任务、问题和模板任务 | 项目和项目群 |
+|---|---|---|---|
+| 旧版 Workfront 存储 | 旧版 Workfront 存储 | 是 | 是 |
+| Adobe 云存储 | Adobe 云存储 | 是 | 是 |
+| 旧版 Workfront 存储 | Adobe 云存储 | 是 | 否 |
+| Adobe 云存储 | 旧版 Workfront 存储 | 否 | 否 |
+
+>[!NOTE]
+>
+>将旧版Workfront存储对象移动或复制到Adobe云存储时，其文档、文件夹、验证和审批工作流将停留在原始项目或模板上。 有关详细信息，请参阅[Adobe云存储的不同之处](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)中的[对象可移植性](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)。
+
+### 转换对象
 
 在以下三个特定用例中，您可以将旧版Workfront存储对象转换为Adobe云存储：
 
@@ -121,7 +138,8 @@ Workfront对象包括项目组合、项目群、项目、模板、任务和问�
 
 在任何这些转换期间，文档和文档文件夹都不会从旧版Workfront存储移动到Adobe云存储。
 
-有关详细信息，请参阅[在Adobe云存储上移动到Workfront](/help/quicksilver/review-and-approve-work/workfront-storage.md)中的[对象可移植性](/help/quicksilver/review-and-approve-work/workfront-storage.md#object-portability)。
+有关详细信息，请参阅[将旧对象转换为Adobe云存储](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md)。
+
 
 ## 启用Adobe云存储
 

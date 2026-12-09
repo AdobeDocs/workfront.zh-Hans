@@ -6,10 +6,10 @@ description: 了解有关Adobe云存储对象的主要差异，包括新的“�
 author: Courtney
 feature: System Setup and Administration, Work Management, Digital Content and Documents
 role: Admin
-source-git-commit: cfb774ed82c0d5c0dc8fccd6e64dfd280cf82be3
+source-git-commit: 0b888ca2331d2564924477e02226e08d3ec6ceb0
 workflow-type: tm+mt
-source-wordcount: '1744'
-ht-degree: 0%
+source-wordcount: '1997'
+ht-degree: 2%
 ---
 # Adobe云存储有什么不同之处
 
@@ -40,7 +40,7 @@ Adobe云存储最大的日常更改是新的“文档”区域和Frame.io查看�
 | [对象权限映射](#object-permissions-mapping) | “管理”和“贡献”权限映射到Frame.io中的“编辑”和“共享”。 查看映射到“仅注释”。 | 您可以在Workfront中管理权限。 Manage和Contribute用户都可以在Frame.io中获得外部共享功能。 |
 | [审阅和批准查看者](#review-and-approval-viewer) | Frame.io查看器将取代Workfront校对查看器。 | 它包含所有Workfront用户，包括分配给审阅或审批的外部用户。 它支持标记、带有时间戳的注释、版本历史记录、移动设备、40多种格式以及最大500 GB的文件。 |
 | [对象命名规则](#object-naming-rules) | 适用严格的命名规则：项目组合或项目中的唯一名称、无特殊字符、无尾随句点或空格，以及255个字符的限制。 | Workfront会自动重命名项目组合和项目名称中的无效字符。 它显示程序、任务、问题和请求的错误。 审核生成新项目名称和结构的模板。 |
-| [对象可移植性](#object-portability) | 在大多数情况下，您只能在类似存储模型之间移动、复制和转换对象。 | 您可以在三个特定情况下将旧版对象转换为Adobe云存储。 在转换过程中，文档和文档文件夹不会从旧存储中移动。 |
+| [对象可移植性](#object-portability) | 可以在使用相同存储模型的项目之间移动或复制对象。 您还可以将某些对象从旧版Workfront存储移动或复制到Adobe云存储。 | 将对象从旧版Workfront存储移动或复制到Adobe云存储时，文档、文件夹、验证和审批工作流将停留在原始项目或模板上。 您可以在三个特定情况下将旧版对象转换为Adobe云存储。 |
 | [功能不可用](#capabilities-not-available-on-adobe-cloud-storage-objects) | Workfront Proof、Workfront文档查看器、收藏夹文档和请求文档不在体验中。 | 旧版对象保留这些功能。 Workfront Proof将不会获得新投资，并将在未来版本中停用。 |
 | [存储配额](#storage-quota) | 存储池将存放旧版Workfront项目和Adobe云存储项目，每个许可用户为60 GB，且无硬限制。 | 系统管理员可以在“设置”的“客户信息”页面上查看存储使用情况。 |
 | [年度视频审核上限](#annual-video-review-cap) | 视频验证请求的组织级别上限为付费Workfront用户许可证（标准和轻量级）的10%。 | 一旦达到上限，您就无法在下一年度之前创建新的视频审核。 您会分别按80%和100%收到应用程序内通知。 上限不适用于Frame.io Enterprise客户。 |
@@ -113,13 +113,45 @@ Adobe云存储强制实施严格的命名和结构规则，以使存储层在Ado
 
 如果您在项目组合或项目名称中输入无效字符，Workfront会自动重命名名称。 如果您在项目、任务、问题或请求名称中输入无效字符，Workfront将显示错误。
 
+将任务、问题或模板任务从旧版Workfront存储移动或复制到Adobe云存储时，如果对象及其子任务的名称不遵循这些规则，Workfront会自动重命名这些任务。 例如，Workfront会将每个禁止使用的字符替换为连字符(-)。
+
 >[!TIP]
 >
 >如果从模板创建Adobe云存储项目，请查看现有模板，以便它们生成的项目名称和结构符合上述规则。
 
 ## 对象可移植性
 
-在大多数情况下，您只能在类似存储模型之间移动、复制和转换Workfront对象。 例如，您可以将任务从一个Adobe云存储项目移动到另一个Adobe云存储项目。 在三种特定情况下，您可以将旧版Workfront存储对象转换为Adobe云存储。
+下表显示了可以根据对象的存储模型移动或复制Workfront对象的位置：
+
+| From | 到 | 任务、子任务、问题和模板任务 | 项目和项目群 |
+|---|---|---|---|
+| 旧版 Workfront 存储 | 旧版 Workfront 存储 | 是 | 是 |
+| Adobe 云存储 | Adobe 云存储 | 是 | 是 |
+| 旧版 Workfront 存储 | Adobe 云存储 | 是 | 否 |
+| Adobe 云存储 | 旧版 Workfront 存储 | 否 | 否 |
+
+### 将旧版Workfront存储对象移动并复制到Adobe云存储
+
+将任务、问题或模板任务从旧版Workfront存储移动到Adobe云存储时：
+
+* 子任务和其他子对象（如注释、自定义字段和工作分配）随对象一起移动。
+* 文档、文件夹、验证和批准工作流保留在原始项目或模板上。
+* 工作审批、解析对象链接和注释中的文档附件将被删除。
+
+将任务、问题或模板任务从旧版Workfront存储复制到Adobe云存储时：
+
+* 子任务包含在副本中。
+* 文档、文件夹、校样、工作批准和注释上的文档附件不会被复制。
+
+### 将旧版Workfront存储对象转换为Adobe云存储
+
+在以下三个特定用例中，您可以将旧版Workfront存储对象转换为Adobe云存储：
+
+* 将旧版Workfront存储任务转换为Adobe云存储项目。
+* 将旧版Workfront存储产品组合转换为Adobe云存储产品组合。
+* 从旧版Adobe存储模板创建一个Workfront云存储项目。
+
+有关详细信息，请参阅[将旧对象转换为Adobe云存储](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md)。
 
 <!--
 During a group-scoped rollout, only members of the group that has Adobe cloud storage can convert an Adobe cloud storage object, such as a request, into a project. Users outside the group, including Workfront administrators, see the error "User is not eligible for this operation."
@@ -127,7 +159,6 @@ During a group-scoped rollout, only members of the group that has Adobe cloud st
 For more information, see [Plan your Adobe cloud storage rollout](/help/quicksilver/review-and-approve-work/plan-adobe-cloud-storage-rollout.md).
 -->
 
-有关详细信息，请参阅[将旧对象转换为Adobe云存储](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md)。
 
 ## Adobe云存储对象上不可用的功能
 

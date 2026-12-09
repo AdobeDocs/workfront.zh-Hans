@@ -35,9 +35,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4b5e1563a302c9b7f75e5df085d5c6c4c947db8e
+source-git-commit: 473ca817dc86415a268b95428abe20f34539c8c9
 workflow-type: tm+mt
-source-wordcount: '8244'
+source-wordcount: '8298'
 ht-degree: 1%
 ---
 # 编辑项目
@@ -188,9 +188,9 @@ Old:
       * [管理项目财务方面的信息](../../../manage-work/projects/project-finances/manage-project-finance-area.md)
 
    1. （可选）要附加自定义表单，请在&#x200B;**添加自定义表单**&#x200B;字段中开始键入表单的名称，然后在表单显示在列表中时将其选中，然后单击&#x200B;**保存更改**。
-   1. （可选）单击&#x200B;**导出**&#x200B;图标![导出图标](assets/export.png)以将概述和自定义表单信息导出到PDF文件，然后单击&#x200B;**导出**。 从以下项中选择：
+   1. （可选）单击&#x200B;**导出**&#x200B;图标![导出图标](assets/export.png)以将概述和自定义表单信息导出到PDF文件，然后单击&#x200B;**导出**。 Select，可从以下位置访问：
 
-      * 选择全部（仅在至少附加一个自定义表单时显示）
+      * 全部Select（仅在至少附加一个自定义表单时显示）
       * 概述
       * 一个或多个自定义表单的名称
 
@@ -268,7 +268,7 @@ Old:
       </tr> 
       <tr> 
          <td role="rowheader"><strong>状态</strong> </td> 
-         <td> <p>选择项目的状态。 在所有任务和问题完成之前，您无法将项目标记为完成。 有关项目状态的信息，请参阅<a href="../../../administration-and-setup/customize-workfront/creating-custom-status-and-priority-labels/project-statuses.md" class="MCXref xref">访问系统项目状态列表</a></p> </td> 
+         <td> <p>Select项目的状态。 在所有任务和问题完成之前，您无法将项目标记为完成。 有关项目状态的信息，请参阅<a href="../../../administration-and-setup/customize-workfront/creating-custom-status-and-priority-labels/project-statuses.md" class="MCXref xref">访问系统项目状态列表</a></p> </td> 
       </tr> 
       <tr> 
          <td role="rowheader"><strong>优先级</strong> </td> 
@@ -280,7 +280,7 @@ Old:
       </tr> 
       <tr> 
          <td role="rowheader"><strong>条件类型</strong> </td> 
-         <td> <p>在以下条件类型之间进行选择： 
+         <td> <p>Select介于以下条件类型之间： 
          <ul> 
          <li><strong>手动：</strong>项目所有者手动设置项目的条件。</li> 
          <li><strong>进度状态：</strong> Workfront会根据关键路径上任务的进度状态自动设置条件。 有关了解进度状态的详细信息，请参阅<a href="../../../manage-work/tasks/task-information/task-progress-status.md" class="MCXref xref">任务进度状态概述</a>。</li> 
@@ -288,7 +288,7 @@ Old:
       </tr> 
       <tr> 
          <td role="rowheader"><strong>条件</strong> </td> 
-         <td> <p> <p>（仅在您为<strong>条件类型</strong>选择<strong>手动</strong>后显示）：选择条件以指示项目的进展情况。 </p> <p>有关如何自动或手动设置项目完成情况的信息，请参阅<a href="../../../manage-work/projects/manage-projects/project-condition-and-condition-type.md" class="MCXref xref">项目完成情况和完成情况类型概述</a></p> </p> </td> 
+         <td> <p> <p>（仅在您为<strong>条件类型</strong>选择<strong>手动</strong>后显示）： Select为指示项目进展情况的条件。 </p> <p>有关如何自动或手动设置项目完成情况的信息，请参阅<a href="../../../manage-work/projects/manage-projects/project-condition-and-condition-type.md" class="MCXref xref">项目完成情况和完成情况类型概述</a></p> </p> </td> 
       </tr> 
       <tr> 
          <td role="rowheader"><strong>计划模式</strong> </td> 
@@ -312,7 +312,7 @@ Old:
       <p><b>注释</b></p>
       <ul>
       <li>您必须具有项目组合的管理权限才能将其添加到项目中或从中删除。</li>
-      <li>如果贵组织同时使用旧版Workfront和Adobe云存储，则无法在使用不同存储类型的项目之间复制任务。 </li>
+      <li>如果贵组织同时使用旧版Workfront存储和Adobe云存储，则可以在使用同一存储模型的项目之间移动或复制任务。 您还可以将任务从旧版Workfront存储项目移动或复制到Adobe云存储项目。 您无法将任务从Adobe云存储项目移动或复制到旧版Workfront存储项目。 有关详细信息，请参阅<a href="/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md">Adobe云存储的不同之处</a>中的<a href="/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability">对象可移植性</a>。</li>
       <li>您无法将旧版存储项目移动到Adobe云存储项目组合或程序，也无法将Adobe云存储项目移动到旧版项目组合或程序。</li>
       </ul> <p>您的Workfront实例可能没有这两种类型的文档存储。</p>
       有关详细信息，请参阅<a href="/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md">项目和相关对象的文档管理概述</a>。 
@@ -454,7 +454,7 @@ Old:
     <tbody> 
      <tr>
       <td><strong>使用系统中的生效日期汇率</strong></td>
-      <td><p>选择此选项可始终使用系统级别的日期有效汇率并防止项目上的汇率覆盖。</p><p>有关汇率的详细信息，请参阅<a href="../../../administration-and-setup/manage-workfront/exchange-rates/set-up-exchange-rates.md" class="MCXref xref">设置汇率</a>。 </p></td> 
+      <td><p>Select此选项可始终使用系统级别的有效日期汇率，并阻止对项目的汇率覆盖。</p><p>有关汇率的详细信息，请参阅<a href="../../../administration-and-setup/manage-workfront/exchange-rates/set-up-exchange-rates.md" class="MCXref xref">设置汇率</a>。 </p></td> 
      </tr>
      <tr><td><strong>汇率日期</strong></td>
      <td><p>如果选择从系统中使用日期有效汇率的选项，则还必须选择日期。 此日期用于定义计划成本和收入的汇率。</p><p>例如，如果汇率日期是2月12日，Workfront会使用2月12日的系统级别汇率进行计划成本和收入币种转换，即使计划工作在其他日期发生。</p><p>对于实际成本和收入，使用记录小时数的日期的汇率。</p></td>
@@ -473,12 +473,12 @@ Old:
      </tr> 
      <tr> 
       <td role="rowheader"><strong>绩效指数方法</strong> </td> 
-      <td> <p>选择<b>基于小时</b>或<b>基于成本</b>以指示项目的实现值指标（如成本绩效指数或估计的实际成本）是否使用小时或成本计算。 </p> <p>有关绩效指数方法的详细信息，请参阅<a href="../../../manage-work/projects/project-finances/set-pim.md" class="MCXref xref">设置绩效指数方法(PIM)</a>。 </p> <p>您的Workfront管理员<span>或组管理员</span>为您的系统或您的组选择默认的“性能索引方法”设置。 有关设置项目默认设置的信息，请参阅<a href="../../../administration-and-setup/set-up-workfront/configure-system-defaults/set-project-preferences.md" class="MCXref xref">配置系统范围的项目首选项</a>。</p> </td> 
+      <td> <p>Select <b>基于小时</b>，或<b>基于成本</b>，用于指示项目的实现值指标（如成本绩效指数或预计实际成本）是否使用小时或成本计算。 </p> <p>有关绩效指数方法的详细信息，请参阅<a href="../../../manage-work/projects/project-finances/set-pim.md" class="MCXref xref">设置绩效指数方法(PIM)</a>。 </p> <p>您的Workfront管理员<span>或组管理员</span>为您的系统或您的组选择默认的“性能索引方法”设置。 有关设置项目默认设置的信息，请参阅<a href="../../../administration-and-setup/set-up-workfront/configure-system-defaults/set-project-preferences.md" class="MCXref xref">配置系统范围的项目首选项</a>。</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>完工估算</strong> </td> 
       <td> <p> <p>指定Workfront应如何计算完工估算(EAC)。 </p>
-      从以下选项中选择： 
+      Select中的以下选项： 
       <ul><li><b>在项目级别计算</b></li>
       <li><b>从任务/子任务汇总</b></li> </ul>
       <p>有关如何计算完工估算值的详细信息，请参阅<a href="../../../manage-work/projects/project-finances/calculate-eac.md" class="MCXref xref">计算完工估算(EAC)</a>。</p> <p>您的Workfront或组管理员为您的系统或组选择默认的完成时估计值。 有关设置项目默认设置的信息，请参阅<a href="../../../administration-and-setup/set-up-workfront/configure-system-defaults/set-project-preferences.md" class="MCXref xref">配置系统范围的项目首选项</a>。</p> </p> </td> 
@@ -523,11 +523,11 @@ Old:
       <tbody> 
       <tr> 
       <td role="rowheader"><strong>里程碑路径</strong> </td> 
-       <td> <p>选择项目的里程碑路径。 列表中只显示活动里程碑路径。</p> <p>有关里程碑路径的详细信息，请参阅<a href="../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-milestone-path.md" class="MCXref xref">创建里程碑路径</a>。</p> </td> 
+       <td> <p>Select是项目的里程碑路径。 列表中只显示活动里程碑路径。</p> <p>有关里程碑路径的详细信息，请参阅<a href="../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-milestone-path.md" class="MCXref xref">创建里程碑路径</a>。</p> </td> 
       </tr> 
       <tr> 
       <td role="rowheader"><strong>完成模式</strong> </td> 
-      <td> <p>控制如何将项目标记为完成。 从以下选项中选择： 
+      <td> <p>控制如何将项目标记为完成。 Select中的以下选项： 
        <ul> 
        <li><p><strong>自动</strong>：在所有任务和问题都完成时，项目被标记为“完成”。</p><p>只有在任务完成时项目状态为当前时，项目状态才会自动更改为完成。 </p></li> 
        <li><strong>手动</strong>：当所有任务和问题都完成时，您必须手动选择项目的“完成”状态。</li> 
@@ -535,7 +535,7 @@ Old:
        </tr> 
        <tr> 
        <td role="rowheader"><strong>摘要完成模式</strong></td> 
-       <td> <p>控制如何将父级任务标记为“完成”。 从以下选项中选择： 
+       <td> <p>控制如何将父级任务标记为“完成”。 Select中的以下选项： 
        <ul> 
        <li><strong>自动</strong>：父任务标记为“完成”，当子任务完成且子任务的完成百分比更新时，父任务会自动更新其完成百分比。 </li> 
        <li><strong>手动</strong>：您必须手动更新父任务的完成百分比和状态，而不考虑对子任务所做的更改。 这样，即使子任务不完整，您也可以将父任务标记为已完成。 </li> 
@@ -547,16 +547,16 @@ Old:
        <ul> 
        <li>更新任务日期</li> 
        <li>更改任务的前置任务关系</li> 
-       <li><p>除了更改任务限制或持续时间类型外，还可以更改父子关系，添加或删除分配。</p><p>任务更新时，其父对象（父任务或项目）会在“更新类型”指示的时间更新。 </p><p>如果在选择“更改时自动更新”或“仅更改”更新类型时，父对象未在更改后立即更新，请刷新页面</p><p>从以下选项中选择： </p><p>- <strong>更改时自动更新</strong>（默认设置）：每次在项目或项目所依赖的其他项目中发生更改时，项目的时间表都会更新（更改时）。 项目时间表也会每晚更新（自动）。</p><p>这是此字段的推荐设置，因为它可确保项目始终保持最新。</p><p>在触发时间表重新计算的任务或项目上执行操作时，所有可用日期都会立即显示，使您可以继续工作。 在具有100个以上任务的项目中，需要更长时间重新计算的日期会短暂显示为问号（介于1和5秒之间，对于大型项目，最多会显示一分钟）。 这表示重新计算尚未完成，并且日期可能会发生更改。</p><p>- <strong>仅更改</strong>：每次在项目或项目所依赖的其他项目中发生更改时，项目的时间表都会更新。 如果项目或时间线所依赖的其他项目中很少发生更改，您可能需要选择此选项。</p><p>- <strong>仅限自动</strong>：项目时间线每晚都会更新；进行更改后时间线不会立即更新。</p><p>如果项目或时间线所依赖的其他项目每天发生许多更改，您可能需要选择此选项。 但是，请注意，您选择了此设置，因为项目不会在进行更改的同时更新。</p><p>- <strong>仅手动</strong>：仅当您选择“重新计算时间表”选项时，项目时间表才会更新。 有关手动重新计算项目时间线的详细信息，请参阅<a href="../../../manage-work/projects/manage-projects/recalculate-project-timeline.md" class="MCXref xref">重新计算项目时间线</a>。 </p><p>如果要一次对项目进行多项更改，并且希望在所有更改完成后（而不是在每次更改后）重新计算时间线，则可能需要选择此选项。</p></li> 
+       <li><p>除了更改任务限制或持续时间类型外，还可以更改父子关系，添加或删除分配。</p><p>任务更新时，其父对象（父任务或项目）会在“更新类型”指示的时间更新。 </p><p>如果在选择“更改时自动更新”或“仅更改”更新类型时，父对象未在更改后立即更新，请刷新页面</p><p>Select中的以下选项： </p><p>- <strong>更改时自动更新</strong>（默认设置）：每次在项目或项目所依赖的其他项目中发生更改时，项目的时间表都会更新（更改时）。 项目时间表也会每晚更新（自动）。</p><p>这是此字段的推荐设置，因为它可确保项目始终保持最新。</p><p>在触发时间表重新计算的任务或项目上执行操作时，所有可用日期都会立即显示，使您可以继续工作。 在具有100个以上任务的项目中，需要更长时间重新计算的日期会短暂显示为问号（介于1和5秒之间，对于大型项目，最多会显示一分钟）。 这表示重新计算尚未完成，并且日期可能会发生更改。</p><p>- <strong>仅更改</strong>：每次在项目或项目所依赖的其他项目中发生更改时，项目的时间表都会更新。 如果项目或时间线所依赖的其他项目中很少发生更改，您可能需要选择此选项。</p><p>- <strong>仅限自动</strong>：项目时间线每晚都会更新；进行更改后时间线不会立即更新。</p><p>如果项目或时间线所依赖的其他项目每天发生许多更改，您可能需要选择此选项。 但是，请注意，您选择了此设置，因为项目不会在进行更改的同时更新。</p><p>- <strong>仅手动</strong>：仅当您选择“重新计算时间表”选项时，项目时间表才会更新。 有关手动重新计算项目时间线的详细信息，请参阅<a href="../../../manage-work/projects/manage-projects/recalculate-project-timeline.md" class="MCXref xref">重新计算项目时间线</a>。 </p><p>如果要一次对项目进行多项更改，并且希望在所有更改完成后（而不是在每次更改后）重新计算时间线，则可能需要选择此选项。</p></li> 
        </ul></p> </td> 
        </tr> 
        <tr> 
        <td role="rowheader"><strong>计划</strong> </td> 
-       <td> <p>为您的项目选择计划。 该时间表应与分配给大多数参与项目工作的人员的时间表相同。 您必须先创建计划，然后才能将其分配给项目或用户。 如果尚未在系统中创建自定义计划，则选择“默认计划”。</p> <p>有关创建计划的详细信息，请参阅<a href="../../../administration-and-setup/set-up-workfront/configure-timesheets-schedules/create-schedules.md" class="MCXref xref">创建计划</a>。 </p> </td> 
+       <td> <p>Select为您的项目设置计划。 该时间表应与分配给大多数参与项目工作的人员的时间表相同。 您必须先创建计划，然后才能将其分配给项目或用户。 如果尚未在系统中创建自定义计划，则选择“默认计划”。</p> <p>有关创建计划的详细信息，请参阅<a href="../../../administration-and-setup/set-up-workfront/configure-timesheets-schedules/create-schedules.md" class="MCXref xref">创建计划</a>。 </p> </td> 
        </tr> 
        <tr> 
        <td role="rowheader"><strong>用户空闲时间</strong> </td> 
-       <td> <p>确定任务的主要被分配人的休息时间是否调整项目上的任务计划日期。 </p><p>您的Workfront管理员<span>或组管理员</span>为您的系统<span>或您的组</span>选择此设置的默认值。 有关设置项目默认设置的信息，请参阅<a href="../../../administration-and-setup/set-up-workfront/configure-system-defaults/set-project-preferences.md" class="MCXref xref">配置系统范围的项目首选项</a>。 </p><p>从以下选项中选择：<br>- <strong>考虑任务持续时间中的用户休息时间</strong>：选择此选项时，如果休息时间发生在任务持续时间中，则任务的计划日期会根据任务的主要被分配人的休息时间进行调整。 </p><p>例如，如果一项约束为尽快的任务计划于6月1日开始并在6月3日完成，而主要被分配人将6月2日标记为休假，当启用此选择时，任务计划日期为6月1日至6月4日。 根据任务限制，存在以下方案： </p> 
+       <td> <p>确定任务的主要被分配人的休息时间是否调整项目上的任务计划日期。 </p><p>您的Workfront管理员<span>或组管理员</span>为您的系统<span>或您的组</span>选择此设置的默认值。 有关设置项目默认设置的信息，请参阅<a href="../../../administration-and-setup/set-up-workfront/configure-system-defaults/set-project-preferences.md" class="MCXref xref">配置系统范围的项目首选项</a>。 </p><p>来自以下选项的Select：<br>- <strong>考虑任务持续时间中的用户休息时间</strong>：选择此选项时，如果休息时间发生在任务持续期间，则任务的计划日期会根据任务的主要被分配人的休息时间进行调整。 </p><p>例如，如果一项约束为尽快的任务计划于6月1日开始并在6月3日完成，而主要被分配人将6月2日标记为休假，当启用此选择时，任务计划日期为6月1日至6月4日。 根据任务限制，存在以下方案： </p> 
        <ul> 
        <li>对于与起始日期（尽快、最早可用时间、开始时间不早于、开始时间不晚于、必须开始时间）的计划相关的任务约束，计划起始日期不会更改，但计划完成日期会更改。</li> 
        <li>对于与从完成日期开始的计划相关的任务限制（尽可能迟，最晚可用时间，完成时间不早于，完成时间不晚于，必须完成时间），计划完成日期不会更改，但计划起始日期会更改。</li> 
@@ -570,7 +570,7 @@ Old:
       </tr> 
       <tr> 
        <td role="rowheader"><strong>资源均衡模式</strong> </td> 
-       <td> <p> <p>从以下选项中选择：</p> <p>- <strong>手动</strong>：您必须手动调配资源（这是默认设置）</p> <p>- <strong>自动</strong>： Workfront可分级您的资源。</p> <p>有关资源均衡的更多信息，请参阅甘特图</a>中的<a href="../../../manage-work/gantt-chart/use-the-gantt-chart/level-resources-in-gantt.md" class="MCXref xref">均衡资源。</p> </p> </td> 
+       <td> <p> <p>Select中的以下选项：</p> <p>- <strong>手动</strong>：您必须手动调配资源（这是默认设置）</p> <p>- <strong>自动</strong>： Workfront可分级您的资源。</p> <p>有关资源均衡的更多信息，请参阅甘特图</a>中的<a href="../../../manage-work/gantt-chart/use-the-gantt-chart/level-resources-in-gantt.md" class="MCXref xref">均衡资源。</p> </p> </td> 
       </tr> 
       <tr> 
        <td role="rowheader"><strong>风险</strong> </td> 
@@ -582,18 +582,18 @@ Old:
       </tr> 
       <tr> 
        <td role="rowheader"> <strong>允许公司级别的记帐费率覆盖项目级别的记帐费率</strong></td> 
-       <td>选择此选项可允许公司级别的记帐费率覆盖历史工作角色费率，除非这些费率标记为已记帐。 启用此选项将覆盖历史工作角色费率，除非将它们标记为已记帐。 <br>有关详细信息，请参阅<a href="../../../manage-work/projects/project-finances/override-project-level-with-company-level-billing-rates.md" class="MCXref xref">使用公司级别的记帐费率覆盖项目级别的记帐费率</a>。</td> 
+       <td>Select此选项允许公司级别的记帐费率覆盖历史工作角色费率，除非这些费率标记为已记帐。 启用此选项将覆盖历史工作角色费率，除非将它们标记为已记帐。 <br>有关详细信息，请参阅<a href="../../../manage-work/projects/project-finances/override-project-level-with-company-level-billing-rates.md" class="MCXref xref">使用公司级别的记帐费率覆盖项目级别的记帐费率</a>。</td> 
       </tr> 
       <tr> 
        <td role="rowheader"><strong>该项目需要批准时间</strong></td> 
-       <td> <p> 选择此选项可要求项目所有者批准项目登录时间。 如果您使用开单记录并选择此选项，则只有项目中的已批准小时数显示为开单记录的可用开单小时数。 项目中的批准时间与批准时间表无关。 </p> <p>有关项目需要批准时间的详细信息，请参阅<a href="../../../manage-work/projects/manage-projects/require-time-approval-for-projects.md" class="MCXref xref">项目需要批准时间</a>。</p> </td> 
+       <td> <p> Select此选项要求项目所有者批准项目登录时间。 如果您使用开单记录并选择此选项，则只有项目中的已批准小时数显示为开单记录的可用开单小时数。 项目中的批准时间与批准时间表无关。 </p> <p>有关项目需要批准时间的详细信息，请参阅<a href="../../../manage-work/projects/manage-projects/require-time-approval-for-projects.md" class="MCXref xref">项目需要批准时间</a>。</p> </td> 
       </tr> 
       <tr> 
        <td role="rowheader"><strong>筛选小时类型</strong>和</span> <strong>小时类型</strong></td> 
-       <td> <p> <p>从以下选项中选择：</p> 
+       <td> <p> <p>Select中的以下选项：</p> 
        <ul> 
-       <li> <p>选择<strong>否</strong>以使所有特定于项目的小时类型在项目上可用。 （这是默认选项）</p> <p>或</p> </li> 
-       <li>选择<strong>是</strong>以仅使项目特定小时类型的子集在项目上可用，然后从<b>小时类型</b>字段中选择要使其可用的小时类型。</li> 
+       <li> <p>Select <strong>否</strong>，以使所有特定于项目的小时类型在项目上可用。 （这是默认选项）</p> <p>或</p> </li> 
+       <li>Select <strong>是</strong>，以便仅使项目特定小时类型的子集在项目上可用，然后从<b>小时类型</b>字段中选择要使其可用的小时类型。</li> 
        <p><b>提示</b></p>
        <p>选择<b>否</b>时，<b>小时类型</b>字段不可编辑。</p> 
        <p>如果选择此选项，则在记录项目（或项目中的任务和问题）的小时数时，只有您选择的小时类型才可供选择。 您必须至少选择一个小时类型；如果选择此选项，但未选择任何小时类型，则所有小时类型都将在项目上可用。</p> </ul>
@@ -602,11 +602,11 @@ Old:
       </tr> 
       <tr data-mc-conditions=""> 
        <td role="rowheader"><strong>提醒通知</strong> </td> 
-       <td> <p> <p>选择应与项目关联的提醒通知。 您必须为项目配置提醒通知，此字段才能在编辑项目期间显示。 有关配置提醒通知的详细信息，请参阅<a href="../../../administration-and-setup/manage-workfront/emails/set-up-reminder-notifications.md"><a href="../../../administration-and-setup/manage-workfront/emails/set-up-reminder-notifications.md" class="MCXref xref">设置提醒通知</a> .</a></p> </p> </td> 
+       <td> <p> <p>Select应与项目关联的提醒通知。 您必须为项目配置提醒通知，此字段才能在编辑项目期间显示。 有关配置提醒通知的详细信息，请参阅<a href="../../../administration-and-setup/manage-workfront/emails/set-up-reminder-notifications.md"><a href="../../../administration-and-setup/manage-workfront/emails/set-up-reminder-notifications.md" class="MCXref xref">设置提醒通知</a> .</a></p> </p> </td> 
       </tr> 
       <tr data-mc-conditions=""> 
        <td role="rowheader"><strong>审批流程</strong></td> 
-       <td> <p>选择要与项目关联的审批流程。 您的Workfront管理员必须定义系统级别的审批流程，然后才能将其与项目关联。 <span>对审批流程具有管理权限的用户也可以创建特定于组的审批流程。</span> 有关创建审批流程的详细信息，请参阅<a href="../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-approval-processes.md" class="MCXref xref">为工作项创建审批流程</a>。</p> <p>添加审批流程时，请考虑以下事项： </p> 
+       <td> <p>Select要与项目关联的批准流程。 您的Workfront管理员必须定义系统级别的审批流程，然后才能将其与项目关联。 <span>对审批流程具有管理权限的用户也可以创建特定于组的审批流程。</span> 有关创建审批流程的详细信息，请参阅<a href="../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-approval-processes.md" class="MCXref xref">为工作项创建审批流程</a>。</p> <p>添加审批流程时，请考虑以下事项： </p> 
        <ul> 
        <li>列表中仅显示有效的审批流程。 </li> 
        <li> <p>系统范围及组特定的批准流程会显示在列表中。 与项目组以外的组关联的审批流程不会显示在列表中。</p> <p>如果与项目关联的组发生更改，则组特定的审批流程会变成单次使用的审批流程。 有关对项目组的更改或审批流程中的更改如何影响审批设置的详细信息，请参阅<a href="../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/how-changes-affect-group-approvals.md" class="MCXref xref">组和审批流程更改如何影响分配的审批流程</a>。 </p> </li> <!--(NOTE: this bullet stays here although the sections it might appear in are QS only, so we can use the snippet for both Qs and classic)-->
@@ -649,7 +649,7 @@ Old:
    * 从不同组中选择多个项目时，此字段仅显示系统级任务审批流程。
 
 1. 在&#x200B;**任务默认自定义Forms**&#x200B;框中，选择将任务添加到项目时要与所有新任务关联的一个或多个自定义表单。 您必须先构建自定义表单，然后才可在此字段中选择它们。 列表中仅显示活动的自定义表单。 有关生成自定义表单的详细信息，请参阅[创建自定义表单](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)。 您最多可以将十个自定义表单与一个任务关联。
-1. （可选）如果要通过使用工作投入而不是计划小时数来启用管理任务投入，请选择&#x200B;**使用工作投入以自动计算任务计划小时数**。
+1. （可选）如果要通过使用工作投入而不是计划小时数来启用管理任务投入，Select **使用工作投入以自动计算任务计划小时数**。
 
    ![在编辑项目框中的工作投入](assets/nwe-work-effort-on-projects-350x182.png)
 
@@ -727,31 +727,31 @@ Old:
     <tbody> 
      <tr data-mc-conditions=""> 
       <td role="rowheader"><strong>将某人分派到一个任务时</strong></td> 
-      <td><p>从<strong>视图</strong>、<strong>Contribute、</strong>或<strong>管理</strong>任务访问权限中选择。 分配给任务的用户会被自动授予该任务的此访问权限。</p></td> 
+      <td><p>Select从<strong>查看</strong>、<strong>参与，</strong>或<strong>管理</strong>任务访问权限。 分配给任务的用户会被自动授予该任务的此访问权限。</p></td> 
      </tr> 
      <tr data-mc-conditions=""> 
       <td role="rowheader"><strong>还授予对项目的访问权限</strong></td> 
-      <td><p>从<strong>查看</strong>、<strong>贡献</strong>或<strong>管理</strong>项目访问权限中选择。 此外，分配给任务的用户也被自动授予此项目访问权限。<br></p></td> 
+      <td><p>从<strong>查看</strong>、<strong>参与</strong>或<strong>管理</strong>对项目的访问权限进行Select。 此外，分配给任务的用户也被自动授予此项目访问权限。<br></p></td> 
      </tr> 
      <tr data-mc-conditions=""> 
       <td role="rowheader"><strong>将某人分派到一个问题时</strong></td> 
-      <td><p>从<strong>查看</strong>、<strong>参与，</strong>或<strong>管理</strong>问题访问权限中进行选择。 分配给问题的用户会被自动授予该问题的此访问权限。 有关详细信息，请参阅<a href="../../../workfront-basics/grant-and-request-access-to-objects/share-an-issue.md" class="MCXref xref">共享问题</a>。<br></p></td> 
+      <td><p>Select从<strong>查看</strong>、<strong>参与，</strong>或<strong>管理</strong>访问问题。 分配给问题的用户会被自动授予该问题的此访问权限。 有关详细信息，请参阅<a href="../../../workfront-basics/grant-and-request-access-to-objects/share-an-issue.md" class="MCXref xref">共享问题</a>。<br></p></td> 
      </tr> 
      <tr data-mc-conditions=""> 
       <td role="rowheader"><strong>还授予对项目的访问权限</strong></td> 
-      <td><p>从<strong>查看</strong>、<strong>贡献</strong>或<strong>管理</strong>项目访问权限中选择。 分配给问题的用户也被自动授予此项目访问权限。<br></p></td> 
+      <td><p>从<strong>查看</strong>、<strong>参与</strong>或<strong>管理</strong>对项目的访问权限进行Select。 分配给问题的用户也被自动授予此项目访问权限。<br></p></td> 
      </tr> 
      <tr data-mc-conditions=""> 
       <td role="rowheader"><strong>当某人提交请求时：授予他们访问权限</strong></td> 
-      <td><p>从<strong>视图</strong>、<strong>Contribute</strong>或<strong>管理</strong>访问请求中选择。 当项目还是一个请求队列并且用户向项目提交请求时，他们被授予对所提交请求的此访问权限。 有关将项目设置为请求队列的信息，请参阅<a href="../../../manage-work/requests/create-and-manage-request-queues/create-request-queue.md" class="MCXref xref">创建请求队列</a>。<br></p></td> 
+      <td><p>来自<strong>查看</strong>、<strong>贡献</strong>或<strong>管理</strong>访问请求的Select。 当项目还是一个请求队列并且用户向项目提交请求时，他们被授予对所提交请求的此访问权限。 有关将项目设置为请求队列的信息，请参阅<a href="../../../manage-work/requests/create-and-manage-request-queues/create-request-queue.md" class="MCXref xref">创建请求队列</a>。<br></p></td> 
      </tr> 
      <tr data-mc-conditions=""> 
       <td role="rowheader"><strong>同一公司的人将为所有请求继承相同的访问权限。</strong></td> 
-      <td><p>如果您希望来自同一公司的人员对项目中的所有请求（无论他们是否提交请求）具有相同的访问权限，请选择此字段。<br></p></td> 
+      <td><p>如果您希望来自同一公司的人员拥有对项目上所有请求的相同访问权限（无论他们是否提交请求），请选中Select此字段。<br></p></td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>当授予某人此项目的访问权限时：指示的默认访问权限……</strong></td> 
-      <td><p>选择您希望用户在项目上拥有的访问选项（如果项目与其共享）。 如果在与他们共享项目时，他们被指定为<strong>查看者</strong>、<strong>参与者</strong>或<strong>经理</strong>，请选择他们访问的特定选项。 </p><p><strong>管理</strong>权限级别中的<strong>删除</strong>权限决定了用户是否可以删除项目本身。 如果对任务和问题具有<strong>管理</strong>权限，则对项目具有<strong>管理</strong>访问权限的用户可以删除项目中的任务和问题，而不管是否选择了此选项。 </p></td> 
+      <td><p>Select您希望用户在项目上拥有的访问选项（如果项目与其共享）。 如果在与他们共享项目时，他们被指定为<strong>查看者</strong>、<strong>参与者</strong>或<strong>经理</strong>，则Select为其访问提供特定选项。 </p><p><strong>管理</strong>权限级别中的<strong>删除</strong>权限决定了用户是否可以删除项目本身。 如果对任务和问题具有<strong>管理</strong>权限，则对项目具有<strong>管理</strong>访问权限的用户可以删除项目中的任务和问题，而不管是否选择了此选项。 </p></td> 
      </tr> 
     </tbody> 
    </table>
@@ -842,7 +842,7 @@ Old:
 
 {{step1-to-projects}}
 
-1. 在列表中选择多个项目。
+1. Select包含多个项目。
 1. 单击列表顶部的&#x200B;**编辑**&#x200B;图标![编辑图标](assets/edit-icon.png)。
 将打开&#x200B;**编辑项目**&#x200B;对话框。
 

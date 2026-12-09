@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 37be1f25fa54f3efd4113478496e95db3c8bce1c
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: '1417'
+source-wordcount: '1589'
 ht-degree: 3%
 ---
 # 移动任务
@@ -143,9 +143,20 @@ Old:
 
   * 里程碑
 
-* 如果贵组织同时使用旧版Workfront和Adobe云存储，则无法在使用不同存储类型的项目之间移动任务。
+* 如果贵组织同时使用旧版Workfront存储和Adobe云存储，则可以在使用同一存储模型的项目之间移动任务。 您还可以将任务从旧版Workfront存储项目移动到Adobe云存储项目。 您无法将任务从Adobe云存储项目移动到旧版Workfront存储项目。
 
-  有关信息，请参阅[项目和相关对象的文档管理概述](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md)。
+  有关详细信息，请参阅[Adobe云存储的不同之处](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)中的[对象可移植性](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)。
+
+* 将任务从旧版Workfront存储项目移动到Adobe云存储项目时：
+
+  * 子任务和问题随任务一起移动。
+  * 文档、文件夹、验证和批准工作流保留在原始项目中。
+  * 已删除工作审批和解析对象链接。
+  * 注释上的文档附件将被删除。
+
+  如果名称不遵循Workfront云存储命名规则，Adobe会自动重命名任务及其子任务。
+
+  有关详细信息，请参阅[Adobe云存储的不同之处](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)中的[对象命名规则](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules)。
 
 ## 在列表中移动任务
 
@@ -246,7 +257,8 @@ Old:
      </tr> 
      <tr> 
       <td role="rowheader">审批流程</td> 
-      <td>所有审批流程都将从任务中删除。</td> 
+      <td><p>所有审批流程都将从任务中删除。</p>
+      <p>将任务从旧版Workfront存储项目移动到Adobe云存储项目时，此选项被取消选择并且不可用。</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">进度</td> 
@@ -266,6 +278,8 @@ Old:
       <p>注意：如果您选择不随任务移动文档，则文档将被删除并放入回收站30天。 管理员可以恢复它们，它们将在移动的任务上恢复。 </p>
 
    <p>如果任务在移动后被删除，则恢复文档将放置在恢复它们的管理员用户页面的“文档”区域中。</p>
+
+   <p>将任务从旧版Workfront存储项目移动到Adobe云存储项目时，此选项被取消选择并且不可用。 文档将保留在原始项目中。</p>
 
    </td> 
      </tr> 
