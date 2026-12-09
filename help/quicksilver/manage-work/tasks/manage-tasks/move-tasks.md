@@ -313,7 +313,7 @@ Old:
 
    任务将显示在列表中。
 
-   使用搜索功能](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)移动任务时，![Select父任务
+   使用搜索功能![&#128279;](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)移动任务时，Select父任务
 
    >[!NOTE]
    >
