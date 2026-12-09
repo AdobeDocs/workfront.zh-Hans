@@ -4,7 +4,7 @@ content-type: reference
 description: 了解如何使用项目协调器，这是一个开箱即用的AI协作器，可监控项目状态并跟进逾期任务。
 author: Becky
 feature: Work Management, Projects
-source-git-commit: ee344fe88ba7e4fb78a6d80ccbfe5cfa1ecbec47
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '513'
 ht-degree: 4%
@@ -16,9 +16,9 @@ ht-degree: 4%
 
 使用项目协调器不需要在Workfront之外配置代理。
 
-有关配置项目协调器的说明，请参阅配置AI协作者一文中的[配置项目协调器](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-project-coordinator)。
+有关配置项目协调器的说明，请参阅配置AI协作者一文中的[配置项目协调器](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-project-coordinator)。
 
-有关AI协作者的常规信息，请参阅[配置AI协作者](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md)。
+有关AI协作者的常规信息，请参阅[配置AI协作者](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md)。
 
 ## 访问权限要求
 
@@ -30,11 +30,11 @@ ht-degree: 4%
  <tbody> 
   <tr> 
    <td>[!DNL Adobe Workfront] 包</td> 
-   <td><p>选择、Prime或Ultimate</p></td> 
+   <td><p>Select、Prime或Ultimate</p></td> 
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] 许可证</td> 
-   <td><p>[!UICONTROL 标准版]</p></td>
+   <td><p>[！UICONTROL标准版]</p></td>
   </tr> 
   <tr> 
    <td>对象权限</td> 
@@ -100,4 +100,4 @@ ht-degree: 4%
 
 ## 配置项目协调器
 
-有关配置项目协调器的说明，请参阅配置AI协作者一文中的[配置项目协调器](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-project-coordinator)。
+有关配置项目协调器的说明，请参阅配置AI协作者一文中的[配置项目协调器](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-project-coordinator)。

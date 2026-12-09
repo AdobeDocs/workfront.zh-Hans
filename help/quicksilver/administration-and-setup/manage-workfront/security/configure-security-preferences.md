@@ -38,7 +38,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 79d16240fafd23700fc6dcfb297aad66747ad7cc
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1642'
 ht-degree: 7%
@@ -186,7 +186,7 @@ DON'T DELETE, DRAFT OR HIDE THIS ARTICLE. IT IS LINKED TO THE PRODUCT, THROUGH T
      </tr>
      <tr> 
       <td role="rowheader">启用 AI </td> 
-      <td>通过打开AI首选项区域中的设置，您可以启用AI，包括AI助手。 <p><b>注意</b>：您的组织必须满足特定要求才能启用AI。 有关AI的详细信息（包括要求），请参阅<a href="/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md">AI助手概述</a>。</p></td> 
+      <td>通过打开AI首选项区域中的设置，您可以启用AI，包括AI助手。 <p><b>注意</b>：您的组织必须满足特定要求才能启用AI。 有关AI的详细信息（包括要求），请参阅<a href="/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md">AI助手概述</a>。</p></td> 
      </tr>
     <tr> 
       <td role="rowheader">AI 表格填写 </td> 
@@ -205,11 +205,11 @@ DON'T DELETE, DRAFT OR HIDE THIS ARTICLE. IT IS LINKED TO THE PRODUCT, THROUGH T
      </tr>
      <tr> 
       <td role="rowheader">只读 MCP 工具</td> 
-      <td>允许Workfront MCP服务器对Workfront数据执行读取操作，例如查找或列出项目、任务或其他项目。 此选项默认处于启用状态。<p>有关Workfront MCP服务器的详细信息，请参阅<a href="/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md">配置Adobe Workfront MCP服务器</a>。</p></td> 
+      <td>允许Workfront MCP服务器对Workfront数据执行读取操作，例如查找或列出项目、任务或其他项目。 此选项默认处于启用状态。<p>有关Workfront MCP服务器的详细信息，请参阅<a href="/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md">配置Adobe Workfront MCP服务器</a>。</p></td> 
      </tr>
      <tr> 
       <td role="rowheader">写入 MCP 工具</td> 
-      <td>允许Workfront MCP服务器对Workfront数据执行创建、更新和删除操作。 默认禁用此选项。<p>有关Workfront MCP服务器的详细信息，请参阅<a href="/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md">配置Adobe Workfront MCP服务器</a>。</p></td> 
+      <td>允许Workfront MCP服务器对Workfront数据执行创建、更新和删除操作。 默认禁用此选项。<p>有关Workfront MCP服务器的详细信息，请参阅<a href="/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md">配置Adobe Workfront MCP服务器</a>。</p></td> 
      </tr>
      <tr> 
       <td role="rowheader">授权的重定向 URL</td> 
@@ -229,7 +229,7 @@ DON'T DELETE, DRAFT OR HIDE THIS ARTICLE. IT IS LINKED TO THE PRODUCT, THROUGH T
 
 授权的重定向URL允许您连接一个自定义AI代理平台，该平台的OAuth回调URL对于您的组织是唯一的，例如包含连接或租户ID的URL。
 
-有关何时可能需要授权重定向URL的详细信息，请参阅[配置Adobe Workfront MCP服务器](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md)中的[使用OAuth连接](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md#connect-with-oauth)。
+有关何时可能需要授权重定向URL的详细信息，请参阅[配置Adobe Workfront MCP服务器](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md)中的[使用OAuth连接](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md#connect-with-oauth)。
 
 +++ 展开以查看用于管理MCP的授权重定向URL的分步说明。
 

@@ -21,7 +21,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '177'
 ht-degree: 13%
@@ -32,7 +32,7 @@ ht-degree: 13%
 
 >[!NOTE]
 >
->此功能仅适用于使用AI Assistant的Unified Adobe Experience客户。 有关AI助手的详细信息，请参阅[AI助手概述](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)。
+>此功能仅适用于使用AI Assistant的Unified Adobe Experience客户。 有关AI助手的详细信息，请参阅[AI助手概述](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md)。
 
 ## 访问权限要求
 
@@ -66,7 +66,7 @@ ht-degree: 13%
 
    ![提示按钮](assets/catch-me-up-button.png)
 
-1. 选择所需的时间范围：
+1. Select所需的时间范围：
    * **总结过去24小时**
    * **总结过去3天**
    * **总结过去7天**

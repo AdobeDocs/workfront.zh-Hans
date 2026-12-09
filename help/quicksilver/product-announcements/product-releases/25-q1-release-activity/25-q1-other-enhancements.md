@@ -23,7 +23,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '416'
 ht-degree: 0%
@@ -32,7 +32,7 @@ ht-degree: 0%
 
 本页介绍了在2025年第一季度发布中对“预览”环境所做的增强。 如上所述，这些增强功能将在“生产”环境中提供。
 
-有关2025年第一季度发布周期中此时可用的所有更改列表，请参阅[&#x200B; 2025年第一季度发布概述](/help/quicksilver/product-announcements/product-releases/25-q1-release-activity/25-q1-release-overview.md)。
+有关2025年第一季度发布周期中此时可用的所有更改列表，请参阅[ 2025年第一季度发布概述](/help/quicksilver/product-announcements/product-releases/25-q1-release-activity/25-q1-release-overview.md)。
 
 ## 更新如何管理链接文件夹中移动或删除的资源
 
@@ -64,6 +64,6 @@ ht-degree: 0%
 为了更便于在Workfront中管理您的工作项，我们更新了AI助手，以处理项目、任务和问题。 现在，AI助手可以根据您指定的标准（例如“查找本周到期的任务”）查找项目、任务和问题。
 以前，AI助手无法直接处理项目、任务和问题。
 
-您的Workfront管理员可以为您的组织启用或禁用AI助手。 AI助手适用于具有Select、Prime和Ultimate计划的实例。
+您的Workfront管理员可以为您的组织启用或禁用AI助手。 AI Assistant适用于Select、Prime和Ultimate计划的实例。
 
-有关详细信息，请参阅[使用AI助手处理项目、任务和问题](/help/quicksilver/workfront-basics/ai-assistant/work-with-pti-through-ai-assisant.md)。
+有关详细信息，请参阅[使用AI助手处理项目、任务和问题](/help/quicksilver/ai-in-workfront/ai-assistant/work-with-pti-through-ai-assisant.md)。

@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 12313b324508721db1516fb49a18c6ffd5b6b311
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '4010'
+source-wordcount: '3998'
 ht-degree: 0%
 ---
 # Adobe Workfront Planning 2027年第一季度发布活动
@@ -91,7 +91,7 @@ ht-degree: 0%
 
 您现在可以使用Workfront MCP服务器中的Planning日历工具创建和管理Workfront Planning日历、假日和自定义事件。 这些工具可以从任何与MCP兼容的人工智能客户端工作，包括Claude、Copilot和其他人工智能线束。
 
-有关信息，请参阅[Adobe Workfront MCP服务器工具](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md)。
+有关信息，请参阅[Adobe Workfront MCP服务器工具](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-tools.md)。
 
 ## 配置自定义事件和假日
 
@@ -298,7 +298,7 @@ Planning现在支持多达100,000条记录的记录类型，并提高了性能�
 我们对在列表视图中复制视图的功能进行了以下更新：
 
 * 新选项&#x200B;**复制**&#x200B;允许您复制没有编辑权限的视图。 这些视图可以包括系统视图或与您共享的视图。 “复制”选项始终会复制原始视图设置，而不包括您对该视图所做的任何更改。 复制的视图将保存在“我的视图”中。
-* **带有首选项的复制**&#x200B;的选项已重命名为带有我的更改的复制&#x200B;**&#x200B;**。 此选项仅适用于已更改的系统视图，或与您共享的已更改视图。 复制的视图将保存在“我的视图”中。
+* **带有首选项的复制**&#x200B;的选项已重命名为带有我的更改的复制&#x200B;****。 此选项仅适用于已更改的系统视图，或与您共享的已更改视图。 复制的视图将保存在“我的视图”中。
 * 您现在可以复制您管理的视图。 这在以前是不可能的。
 
 此功能在Planning中记录的已连接项目页面上可用。

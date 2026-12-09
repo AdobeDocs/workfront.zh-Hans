@@ -24,7 +24,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '663'
 ht-degree: 7%
@@ -80,7 +80,7 @@ ht-degree: 7%
 {{step1-to-priorities}}
 
 1. 单击工作列表左上角的&#x200B;**筛选器**。
-1. 在&#x200B;**标准筛选器**&#x200B;部分中，选择一个或多个筛选器以缩小工作项的范围。
+1. 在&#x200B;**标准筛选器**部分中，选择一个或多个筛选器以缩小工作项的范围。
    ![过滤器](assets/filter-060226.png)
 
    +++展开以查看有关可用筛选器的详细信息
@@ -152,7 +152,7 @@ ht-degree: 7%
 
 >[!NOTE]
 >
->此功能仅适用于使用AI Assistant的Unified Adobe Experience客户。 有关AI助手的详细信息，请参阅[AI助手概述](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)。
+>此功能仅适用于使用AI Assistant的Unified Adobe Experience客户。 有关AI助手的详细信息，请参阅[AI助手概述](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md)。
 
 {{step1-to-priorities}}
 
@@ -171,7 +171,7 @@ ht-degree: 7%
 {{step1-to-priorities}}
 
 1. 单击工作列表左上角的&#x200B;**分组**。
-1. 选择分组以组织您的工作列表。
+1. Select分组，用于整理您的工作列表。
 
 ![组](assets/groupings-060226.png)
 
@@ -191,7 +191,7 @@ ht-degree: 7%
 按“我的优先级”或“状态”分组时，您可以在类别之间拖放单个工作项。
 
 1. 按&#x200B;**状态**&#x200B;或&#x200B;**我的焦点**&#x200B;对您的工作分组。
-2. 将鼠标悬停在工作项上以单击&#x200B;**拖动**&#x200B;图标并将其移动到所需类别。
+2. 将鼠标悬停在工作项上以单击&#x200B;**拖动**图标并将其移动到所需类别。
    ![拖动图标](assets/drag-and-drop.png)
 
 ## 对您的工作排序

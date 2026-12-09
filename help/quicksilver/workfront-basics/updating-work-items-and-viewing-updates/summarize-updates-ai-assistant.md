@@ -23,7 +23,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '389'
 ht-degree: 4%
@@ -98,10 +98,10 @@ Old:
 
 * 您的Workfront管理员必须为贵组织启用AI助手。
 
-  有关详细信息，请参阅AI助手概述一文中的[AI助手先决条件](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant)。
+  有关详细信息，请参阅AI助手概述一文中的[AI助手先决条件](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant)。
 * 您的Workfront管理员必须启用访问级别的AI助手。
 
-  有关详细信息，请参阅[启用或禁用AI助手](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md)。
+  有关详细信息，请参阅[启用或禁用AI助手](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md)。
 
 ## 使用“摘要注释”按钮摘要
 

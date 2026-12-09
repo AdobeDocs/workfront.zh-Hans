@@ -27,7 +27,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ccfa144db57972aa6a43f169964ea3c792d782bc
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '665'
 ht-degree: 0%
@@ -50,7 +50,7 @@ ht-degree: 0%
 
 目前，内容审查是唯一可用的AI协作者。 未来将提供更多的AI协作器功能。
 
-有关详细信息，请参阅[配置AI协作者](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md)。
+有关详细信息，请参阅[配置AI协作者](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md)。
 
 ## 更新了时区名称
 

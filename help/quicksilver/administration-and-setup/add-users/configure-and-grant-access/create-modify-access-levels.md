@@ -32,7 +32,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 95af5acdd910c0cbafd019dfe9f5397331d7370b
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1673'
 ht-degree: 8%
@@ -85,7 +85,7 @@ ht-degree: 8%
 {{step-1-to-setup}}
 
 1. 单击左侧面板中的&#x200B;**访问级别**。
-1. 选择要复制和自定义的访问级别，然后单击&#x200B;**复制**&#x200B;图标![复制图标](assets/copy-icon.png)。
+1. Select要复制和自定义的访问级别，然后单击&#x200B;**复制**&#x200B;图标![复制图标](assets/copy-icon.png)。
 
    或
 
@@ -240,7 +240,7 @@ ht-degree: 8%
       <td>
       <p>Select此设置允许用户访问同事面板。</p> 
       <p>默认情况下，该选项处于选中状态。</p>
-      <p>有关详细信息，请参阅<a href="/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md" class="MCXref xref">在Workfront中使用CX Enterprise Coworker</a>。</p>
+      <p>有关详细信息，请参阅<a href="/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md" class="MCXref xref">在Workfront中使用CX Enterprise Coworker</a>。</p>
       <p><b>注意：</b></p>
       <p>并非所有客户都可以访问同事。</p>
       </td> 

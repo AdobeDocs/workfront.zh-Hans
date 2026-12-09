@@ -20,7 +20,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '329'
 ht-degree: 0%
@@ -41,9 +41,9 @@ ht-degree: 0%
 
 以前，用户可以打开AI助手并键入提示以创建项目摘要或更新流。
 
-您的Workfront管理员可以为您的组织启用或禁用AI助手。 AI助手适用于具有Select、Prime和Ultimate计划的实例。
+您的Workfront管理员可以为您的组织启用或禁用AI助手。 AI Assistant适用于Select、Prime和Ultimate计划的实例。
 
-有关详细信息，请参阅[使用AI助手汇总](/help/quicksilver/workfront-basics/ai-assistant/summarize-this.md)。
+有关详细信息，请参阅[使用AI助手汇总](/help/quicksilver/ai-in-workfront/ai-assistant/summarize-this.md)。
 
 ## Workfront中提供的Adobe AI助手
 
@@ -57,6 +57,6 @@ ht-degree: 0%
 * 提供来自Experience League文档的信息，将说明和参考资料引入Workfront，同时链接到更深入的文档。
 * 为已计算的自定义表单字段创建和优化公式，从文本提示生成公式，或在现有公式中查找错误。
 
-您的Workfront管理员可以为您的组织启用或禁用AI助手。 AI助手适用于具有Select、Prime和Ultimate计划的实例。
+您的Workfront管理员可以为您的组织启用或禁用AI助手。 AI Assistant适用于Select、Prime和Ultimate计划的实例。
 
-有关Workfront中AI助手的详细信息，请参阅[AI助手：文章索引](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant.md)。
+有关Workfront中AI助手的详细信息，请参阅[AI助手：文章索引](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant.md)。

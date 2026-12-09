@@ -2,7 +2,7 @@
 content-type: reference
 navigation-topic: get-started-with-workfront
 title: Adobe Workfront基础知识：文章索引
-description: 查看这些区域以了解 Adobe Workfront 的基础知识，并学习如何执行基本功能，例如使用主页或优先级区域、管理您的帐户轮廓、使用 AI 助手，或了解浏览器要求和支持的语言。 请参阅 Workfront 词汇表来了解 Workfront 中的常用术语。
+description: 查看这些区域以了解Adobe Workfront的基础知识，并了解如何执行基本功能，例如使用“主页”或“优先级”区域，管理您的帐户配置文件，或了解浏览器要求和支持的语言。 请参阅 Workfront 词汇表来了解 Workfront 中的常用术语。
 short-description: 了解 Adobe Workfront 的基础知识，了解如何执行基本功能。
 author: Courtney
 feature: Get Started with Workfront
@@ -30,16 +30,16 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 35d1ee552feec33f3f2ae17dff12601ab0d90951
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '217'
-ht-degree: 58%
+source-wordcount: '197'
+ht-degree: 18%
 ---
 # Adobe Workfront基础知识：文章索引
 
 <!--Audited: 01/2025-->
 
-查看这些区域以了解 Adobe Workfront 的基础知识，并学习如何执行基本功能，例如使用主页或优先级区域、管理您的帐户轮廓、使用 AI 助手，或了解浏览器要求和支持的语言。 请参阅 Workfront 词汇表来了解 Workfront 中的常用术语。
+查看这些区域以了解Adobe Workfront的基础知识，并了解如何执行基本功能，例如使用“主页”或“优先级”区域，管理您的帐户配置文件，或了解浏览器要求和支持的语言。 请参阅 Workfront 词汇表来了解 Workfront 中的常用术语。
 
 本节包含以下子部分：
 
@@ -56,7 +56,4 @@ ht-degree: 58%
 * [向对象授予权限并请求权限](../workfront-basics/grant-and-request-access-to-objects/grant-and-request-access-to-objects.md)
 * [管理您的帐户和配置文件](../workfront-basics/manage-your-account-and-profile/manage-your-account-and-profile.md)
 * [移动应用](../workfront-basics/mobile-apps/mobile-apps.md)
-* [Workfront的人工智能助手](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant.md)
-* [Workfront MCP服务器](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server.md)
-* [Workfront中的CX Enterprise Coworker](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-in-workfront.md)
 * [Adobe Workfront基础知识的提示、技巧和疑难解答](../workfront-basics/tips-tricks-and-troubleshooting/tips-tricks-troubleshooting-basics.md)

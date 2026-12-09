@@ -21,7 +21,7 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '321'
 ht-degree: 0%
@@ -30,7 +30,7 @@ ht-degree: 0%
 
 本页介绍了在2025年第四季度版本中对“预览”环境所做的项目增强。 如上所述，这些增强功能将在“生产”环境中提供。
 
-有关2025年第四季度发布周期中此时可用的所有更改列表，请参阅[&#x200B; 2025年第四季度发布概述](/help/quicksilver/product-announcements/product-releases/25-q4-release-activity/25-q4-release-overview.md)。
+有关2025年第四季度发布周期中此时可用的所有更改列表，请参阅[ 2025年第四季度发布概述](/help/quicksilver/product-announcements/product-releases/25-q4-release-activity/25-q4-release-overview.md)。
 
 ## 新的Project Health测试版
 
@@ -43,7 +43,7 @@ ht-degree: 0%
 
 AI助手可以为一个项目、一个项目和多个项目生成项目运行状况评估。
 
-有关详细信息，请参阅[项目运行状况概述](/help/quicksilver/workfront-basics/ai-assistant/project-health-overview.md)。
+有关详细信息，请参阅[项目运行状况概述](/help/quicksilver/ai-in-workfront/ai-assistant/project-health-overview.md)。
 
 此功能当前处于测试阶段。
 
