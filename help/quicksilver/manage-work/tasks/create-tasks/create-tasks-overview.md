@@ -28,13 +28,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9053a824ecec4feb35a612b26aebb91904ef2546
+source-git-commit: 0b888ca2331d2564924477e02226e08d3ec6ceb0
 workflow-type: tm+mt
-source-wordcount: 926
+source-wordcount: '952'
 ht-degree: 0%
-
 ---
-
 # 创建任务概述
 
 只有在创建项目后，您才能在项目中创建任务。
@@ -95,9 +93,9 @@ ht-degree: 0%
 * 在使用“编辑任务”框添加任务时，可以修改这些默认设置，但在内联编辑中添加任务时则不能修改。
 * 您可以为模板中的任务定义审批流程和自定义表单。
 
-   * 从此模板创建项目时，审批流程和自定义表单会自动应用于该项目。
-   * 将模板附加到现有项目时，如果定义了原始任务审批流程和自定义表单设置，则项目会保留这些设置。 如果未定义这些设置，则模板中的设置将成为项目的设置。
-   * 当模板附加到现有项目时，从模板添加到项目的任务会保留其在模板中的审批流程和自定义表单设置，而不管项目上的任务设置。
+  * 从此模板创建项目时，审批流程和自定义表单会自动应用于该项目。
+  * 将模板附加到现有项目时，如果定义了原始任务审批流程和自定义表单设置，则项目会保留这些设置。 如果未定义这些设置，则模板中的设置将成为项目的设置。
+  * 当模板附加到现有项目时，从模板添加到项目的任务会保留其在模板中的审批流程和自定义表单设置，而不管项目上的任务设置。
 
   有关将模板附加到项目的信息，请参阅[将模板附加到项目](../../../manage-work/projects/create-and-manage-templates/attach-template-to-project.md)。
 
@@ -114,6 +112,6 @@ ht-degree: 0%
 
   有关移动任务的信息，请参阅[移动任务](../../../manage-work/tasks/manage-tasks/move-tasks.md)。
 
-* 如果贵组织同时使用旧版Workfront和Adobe云存储，则无法在使用不同存储类型的项目之间移动或复制任务。
+* 如果贵组织同时使用旧版Workfront存储和Adobe云存储，则可以将任务从旧版Workfront存储项目移动或复制到Adobe云存储项目。 您无法将任务从Adobe云存储项目移动或复制到旧版Workfront存储项目。
 
-  有关信息，请参阅[项目和相关对象的文档管理概述](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md)。
+  有关详细信息，请参阅[Adobe云存储的不同之处](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)中的[对象可移植性](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)。

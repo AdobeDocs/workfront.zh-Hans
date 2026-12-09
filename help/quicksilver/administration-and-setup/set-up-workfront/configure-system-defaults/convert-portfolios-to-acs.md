@@ -16,16 +16,16 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 473ca817dc86415a268b95428abe20f34539c8c9
 workflow-type: tm+mt
-source-wordcount: '358'
+source-wordcount: '357'
 ht-degree: 5%
 ---
 # 将旧版项目组合转换为Adobe云存储
 
 作为Workfront管理员，您可以从“系统首选项”的“存储首选项”区域，将现有的旧版Workfront存储产品组合转换为Adobe云存储。 在转换项目组合后，其行为与任何其他Adobe云存储项目组合类似。
 
-有关已转换项目组合的行为方式及其子对象受到的影响的详细信息，请参阅[在Adobe云存储上移动到Workfront &#x200B;](/help/quicksilver/review-and-approve-work/workfront-storage.md)中的[对象可移植性](/help/quicksilver/review-and-approve-work/workfront-storage.md#object-portability)。
+有关已转换项目组合的行为方式及其子对象受到的影响的详细信息，请参阅[Adobe云存储的不同之处](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)中的[对象可移植性](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)。
 
 ## 访问权限要求
 
@@ -72,11 +72,11 @@ ht-degree: 5%
 
 {{step-1-to-setup}}
 
-1. 在左侧导航中选择&#x200B;**系统**，然后选择&#x200B;**首选项**。
+1. 在左侧导航中，Select **系统**，然后选择&#x200B;**首选项**。
 
 1. 向下滚动到&#x200B;**存储首选项**&#x200B;部分。
 
-1. 在&#x200B;**选择要转换为Adobe云存储的项目组合**&#x200B;字段中，选择一个或多个旧版Workfront存储项目组合。
+1. 在要转换为Adobe云存储的&#x200B;**Select产品组合**&#x200B;字段中，选择一个或多个旧版Workfront存储产品组合。
 
 1. 单击&#x200B;**保存**。
 

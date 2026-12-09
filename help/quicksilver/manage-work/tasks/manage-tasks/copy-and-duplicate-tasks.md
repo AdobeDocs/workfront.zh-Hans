@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: '1781'
+source-wordcount: '1937'
 ht-degree: 2%
 ---
 # 复制和复制任务
@@ -127,9 +127,19 @@ Old:
 
 * 您可以一次复制一个任务，也可以在编辑列表中的任务时一次复制多个任务。
 
-* 如果贵组织同时使用旧版Workfront和Adobe云存储，则无法在使用不同存储类型的项目之间复制任务。
+* 如果贵组织同时使用旧版Workfront存储和Adobe云存储，则可以在使用同一存储模型的项目之间复制任务。 您还可以将任务从旧版Workfront存储项目复制到Adobe云存储项目。 您无法将任务从Adobe云存储项目复制到旧版Workfront存储项目。
 
-  有关信息，请参阅[项目和相关对象的文档管理概述](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md)。
+  有关详细信息，请参阅[Adobe云存储的不同之处](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)中的[对象可移植性](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)。
+
+* 将任务从旧版Workfront存储项目复制到Adobe云存储项目时：
+
+  * 子任务包含在副本中。
+  * 不会复制文档、文件夹、验证和工作批准。
+  * 不会复制注释上的注释和文档附件。
+
+  如果复制的任务及其子任务的名称不遵循Adobe cloud storage命名规则，则Workfront会自动重命名这些任务。
+
+  有关详细信息，请参阅[Adobe云存储的不同之处](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)中的[对象命名规则](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules)。
 
 ## 复制列表中的任务 {#copy-tasks-in-a-list}
 
@@ -152,7 +162,7 @@ Old:
 
    * 单击任务列表顶部的&#x200B;**更多菜单**，然后单击&#x200B;**复制到**。
    * 右键单击选定的任务，然后单击&#x200B;**复制到**。
-   * 选择一个任务时，单击该列表中任务名称旁边的任务列表![&#128279;](assets/more-icon-task-list.png)上的&#x200B;**更多**&#x200B;菜单更多图标，然后单击&#x200B;**复制到**。
+   * 选择一个任务时，单击该列表中任务名称旁边的任务列表](assets/more-icon-task-list.png)上的&#x200B;**更多**&#x200B;菜单![更多图标，然后单击&#x200B;**复制到**。
 
    ![复制列表中的任务](assets/copy-task-in-list-nwe-350x131.png)
 
@@ -223,7 +233,8 @@ Old:
      </tr> 
      <tr> 
       <td role="rowheader">审批流程</td> 
-      <td>所有审批流程都将从任务中删除。</td> 
+      <td><p>所有审批流程都将从任务中删除。</p>
+      <p>将任务从旧版Workfront存储项目复制到Adobe云存储项目时，此选项被取消选择并且不可用。</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">进度</td> 
@@ -239,7 +250,8 @@ Old:
      </tr> 
      <tr> 
       <td role="rowheader">文档</td> 
-      <td> <p>附加到任务的文档不会转移到复制的任务。 这包括版本、验证和链接文档。</p> <p>这不包括文档审批。 在复制任务时，绝不能复制文档审批。</p> </td> 
+      <td> <p>附加到任务的文档不会转移到复制的任务。 这包括版本、验证和链接文档。</p> <p>这不包括文档审批。 在复制任务时，绝不能复制文档审批。</p>
+      <p>将任务从旧版Workfront存储项目复制到Adobe云存储项目时，此选项被取消选择并且不可用。</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">提醒通知</td> 
@@ -273,7 +285,7 @@ Old:
 
    任务将显示在列表中。
 
-   使用搜索功能![&#128279;](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)移动任务时，Select父任务
+   使用搜索功能](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)移动任务时，![Select父任务
 
 1. 找到父级按钮后，对其执行Select操作。
 
