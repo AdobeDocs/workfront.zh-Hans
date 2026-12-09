@@ -5,7 +5,20 @@ feature: Workfront Planning
 role: User, Admin
 author: Alina
 recommendations: noDisplay, noCatalog
-source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
+autotag-review: '2026-12-09T17:05:24.237Z'
+TQID: 'https://experienceleague.adobe.com/JIJ8wKReXCs81KDTSOSZfxl-9ZR-VH1GWYq4rrG-Pf8'
+product_v2:
+  - id: c4a86a5d-6562-4fc6-aa00-bfa25833aed9
+    internal-label: Workfront
+feature_v2:
+  - id: d968a1bc-9a90-4926-a531-bcf272c32aad
+    internal-label: Administration
+topic_v2:
+  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
+  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
+source-git-commit: ea962a3458b52b2bd7f18f5922930b4929dd9440
 workflow-type: tm+mt
 source-wordcount: '1495'
 ht-degree: 2%
@@ -71,17 +84,17 @@ ht-degree: 2%
   </tr>
   <tr> 
    <td>[!DNL Adobe Workfront] 许可证</td> 
-   <td><p>[!UICONTROL Workflow Standard]（如果购买了工作流包）</p>
+   <td><p>[！UICONTROL Workflow Standard]（如果购买了工作流包）</p>
        <p></p></td>
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront Planning] 许可证</td> 
-   <td><p>[!UICONTROL 规划标准]</p>
+   <td><p>[！UICONTROL规划标准]</p>
        <p></p></td>
   </tr> 
   <tr> 
    <td>访问级别配置</td> 
-   <td>[!UICONTROL 系统管理员]</td> 
+   <td>[！UICONTROL系统管理员]</td> 
   </tr> 
  </tbody> 
 </table>

@@ -6,7 +6,16 @@ author: Alina
 feature: Product Announcements
 role: User, Admin
 recommendations: noDisplay, noCatalog
-source-git-commit: 8f8f4e7962bfde525470842caecd49f03b758b29
+feature_v2:
+  - id: a0dacc9f-0e23-495b-8e9f-a77c2e60b40c
+    internal-label: Work management
+subfeature_v2:
+  - id: c10f2e93-7a58-4212-aa24-684c265ebe76
+    internal-label: Requests
+role_v2:
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+source-git-commit: ea962a3458b52b2bd7f18f5922930b4929dd9440
 workflow-type: tm+mt
 source-wordcount: '2241'
 ht-degree: 1%
@@ -158,7 +167,7 @@ Beta计划的第一阶段允许您连接两个实例并启动工作。
 1. 单击&#x200B;**创建连接**。
 
    新连接显示在状态为&#x200B;**挂起**&#x200B;的连接列表中。
-1. 选择新连接以查看其详细信息。
+1. Select新连接，以查看其详细信息。
 
    >[!TIP]
    >
@@ -244,8 +253,8 @@ Beta计划的第一阶段允许您连接两个实例并启动工作。
 1. 查看请求信息和表单答案。
 1. 单击请求名称右侧的&#x200B;**更多**&#x200B;菜单，然后单击&#x200B;**创建对象**。
 1. 在&#x200B;**创建对象**&#x200B;对话框中，更新以下字段：
-   * **操作**：从菜单中选择操作。 例如，**创建单个项目**
-   * **项目模板**：选择可用的模板。
+   * **操作**：从菜单中Select一个操作。 例如，**创建单个项目**
+   * **项目模板**： Select是一个可用的模板。
    * **项目所有者**：添加项目所有者。
    * **模块**：选择要显示对象的产品。 如果选择&#x200B;**工作流**，则会在Workfront的提供程序实例中创建项目。
    * **自定义表单**：根据需要附加自定义表单。
