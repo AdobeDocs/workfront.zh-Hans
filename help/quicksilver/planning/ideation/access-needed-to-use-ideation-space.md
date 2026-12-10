@@ -19,7 +19,7 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: f826fcc29be7293fe13b40d8e55e2d412341b615
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
 source-wordcount: '1017'
 ht-degree: 1%
@@ -90,7 +90,9 @@ Adobe Workfront Planning现在提供了一项可在启动营销活动之前进�
 
     >[!IMPORTANT]
     >
-    >CX Enterprise Coworker当前不适用于医疗、金融或某些其他行业中具有敏感数据的组织。 AI Assistant可供这些组织使用，但构思空间不可用于没有同事的Workfront客户。
+    >CX Enterprise Coworker当前不适用于医疗、金融或某些其他行业中具有敏感数据的组织。
+    >
+    >AI Assistant可供这些组织使用，但构思空间不可用于没有同事的Workfront客户。
 
 * Adobe包： <!--Et wanted the Coworker added to these-->
 

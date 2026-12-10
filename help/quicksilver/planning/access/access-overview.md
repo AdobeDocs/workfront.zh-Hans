@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '1272'
+source-wordcount: '1283'
 ht-degree: 1%
 ---
 # Adobe Workfront Planning访问概述
@@ -180,7 +180,7 @@ ht-degree: 1%
   >
   >您可以在Workflow和Planning之间为用户授予不同级别的访问权限，但Workflow许可证不得低于Planning许可证。
   >
-  >例如，您可以为用户提供Workflow Standard许可证和Planning Contributor许可证，但不能为他们提供Workflow Contributor许可证和Planning Standard许可证。
+  >例如，如果组织购买的Planning和Workflow许可证数量不匹配，您可以为用户提供Workflow Standard许可证和Planning Contributor许可证，但不能为他们提供Workflow Contributor许可证和Planning Standard许可证。
   >
   >如果用户必须访问工作流或Planning，则工作流许可证类型不能为空。
 

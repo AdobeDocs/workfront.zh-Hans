@@ -26,16 +26,26 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '1758'
+source-wordcount: '1875'
 ht-degree: 2%
 ---
 # 使用由AI提供支持的表单填写功能，使用提示或文档填写请求
 
->[!NOTE]
+>[!IMPORTANT]
 >
 >要使用此功能，您的组织必须满足使用Workfront AI Assistant的要求。 有关详细信息，请参阅[AI助手先决条件](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant)。
+>
+>从2026年9月开始，AI Assistant将过渡到CX Enterprise Coworker，这是一个用于完成工作的对话界面。
+>
+>目前，保健、金融或某些其他行业中具有敏感数据的组织不能使用同事。
+>
+>这些组织如果在CX Enterprise Coworker推出之前接受了AI协议，便可使用AI助手。
+>
+>AI助手将于2027年4月15日之后不可用。
+>
+>有关同事的信息，请参阅[Workfront中的CX Enterprise Coworker概述](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)。
 
 AI表单填写可以帮助您根据输入的提示自动填写请求字段。 它还可以根据您在提示中添加的以下信息填写字段：
 
@@ -85,12 +95,13 @@ AI表单填写可以帮助您根据输入的提示自动填写请求字段。 �
 要使用由AI提供支持的表单填写功能来使用提示或文档填写请求，必须应用以下的&#x200B;**所有**：
 
 * 您的组织必须具有Select、Prime、Ultimate Workfront或工作流包
-* Adobe必须具有已签署的Adobe Gen AI协议
+* 在2026年9月启动CX Coworker之前，必须启用以下设置。 以下设置不再可用。 如果您要为贵组织启用这些功能，请联系您的Workfront客户代表：
+  * 您的Workfront管理员必须已经为您的组织签署了Adobe Gen AI协议
 
-  有关签署协议的更多信息，请参阅[签署Adobe Gen AI协议](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md)。
-* 必须在组织的系统设置中启用AI助手。 此项由Workfront管理员管理。
+    有关签署协议的更多信息，请参阅[签署Adobe Gen AI协议](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md)。
+  * 您的Workfront管理员必须在贵组织的系统设置中启用AI助手
 
-  有关在系统设置中启用AI助手的详细信息，请参阅[启用或禁用AI助手](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md)。
+    有关在系统设置中启用AI助手的详细信息，请参阅[启用或禁用AI助手](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md)。
 
 ## 使用由AI提供支持的表单填写时的注意事项
 
