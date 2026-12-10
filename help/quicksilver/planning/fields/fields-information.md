@@ -23,9 +23,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
 workflow-type: tm+mt
-source-wordcount: '107'
+source-wordcount: '109'
 ht-degree: 20%
 ---
 # 字段：文章索引
@@ -42,7 +42,7 @@ ht-degree: 20%
 
 以下各节中的文章介绍了如何创建和配置Workfront Planning字段：
 
-* [字段概述](/help/quicksilver/planning/fields/fields-overview.md)
+* [Workfront Planning字段概述](/help/quicksilver/planning/fields/fields-overview.md)
 * [创建字段](/help/quicksilver/planning/fields/create-fields.md)
 * [从Adobe Workfront导入字段](/help/quicksilver/planning/fields/import-fields-from-workfront.md)
 * [编辑字段设置](/help/quicksilver/planning/fields/edit-fields.md)

@@ -30,12 +30,14 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b81918ef8da7c7a4eeb9797b65a5af964db93911
+source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
 workflow-type: tm+mt
 source-wordcount: '1791'
 ht-degree: 0%
 ---
+
 # 管理记录页面布局
+
 
 <!--
 <span class="preview">The information highlighted on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
@@ -285,7 +287,7 @@ Old:
 
    Workfront Planning中记录的![连接选项卡](assets/connections-tab-on-record-in-workfront-planning.png)
 
-1. （可选）选择“连接”选项卡右上角的&#x200B;**显示所有记录**&#x200B;设置。 所有连接的记录类型都会显示，包括尚未连接任何记录的类型。 默认情况下，此切换处于取消选中状态，并且隐藏没有连接记录的记录类型。
+1. （可选）Select“连接”选项卡右上角的&#x200B;**显示所有记录**&#x200B;设置。 所有连接的记录类型都会显示，包括尚未连接任何记录的类型。 默认情况下，此切换处于取消选中状态，并且隐藏没有连接记录的记录类型。
 
 1. （可选）单击&#x200B;**连接**&#x200B;以将更多记录添加到连接的记录类型。 有关详细信息，请参阅[连接记录](/help/quicksilver/planning/records/connect-records.md)。
 
@@ -294,6 +296,11 @@ Old:
    * 记录不再连接到Workfront对象。
    * Workfront对象也将从Workfront Planning中的记录的“已连接”字段中删除。
    * 连接到Planning记录的Workfront查找字段的值也会被删除。
+
+<!--
+1. <span class="preview">(Optional and conditional) If your workspace manager created a record type hierarchy for your workspace and if you have records connected to the current record, click the **hierarchy** icon ![Record hierarchy map icon](assets/record-hierarchy-map-icon.png) to open the record hierarchy map. </span>
+   <span class="preview">For more information, see the [Manage the record hierarchy map](#manage-the-record-hierarchy-map) section in this article. </span>
+-->
 
 ## 管理记录的“详细信息”选项卡中的字段
 
@@ -385,6 +392,81 @@ Old:
 通过将“连接的记录”页面的选项卡添加到记录的详细信息区域，可以查看来自连接的记录或对象的信息。 这会将表或列表视图中的已连接记录添加到选项卡。
 
 有关详细信息，请参阅[将“连接的记录”页面添加到记录](/help/quicksilver/planning/records/add-a-connected-records-page-to-a-record.md)。
+
+
+<!--
+
+<div class="preview">
+
+## Manage the record hierarchy map 
+
+Your workspace manager might create record type hierarchies for your workspaces. 
+
+For information, see [Create workspace hierarchies ](/help/quicksilver/planning/architecture/create-workspace-hierarchies.md).
+
+You can see the same hierarchies between the actual records of those types when they are connected. 
+
+Consider the following when working with connected records: 
+
+* You can view the record hierarchy in the breadcrumb of a record at the top of a record Details page. 
+* You can view connected records in the Connections page of a record. 
+* You can view more information about the connected records, remove them or access their Details page when you display the record hierarchy map on the Connections page. 
+
+To view connected records in the record hierarchy map: 
+
+1. Open a record in the workspace.
+1. Go to the **Connections** page.
+1. Switch between the display options at the top of the page:
+   * **Cards:** Shows connected records as cards.
+   * **Map:** Shows connected records as a hierarchy map, with the record you opened in the context of the hierarchy.
+
+1. In the hierarchy man, review the connected records. The top-level record displays in the left of the map. All other records connect to the top-level record or to other records, and the dependencies are connected. 
+1. (Optional) Click the **+** icon on a record card to expand the record and see its full details.
+1. (Optional) Select a record to open its Details preview page.
+1. To change the display of the hierarchy map, do one of the following: 
+
+   * Click **View** to configure fields that you want to display on each card. You can select from all the visible records' fields. The name of the record and the record type display by default. 
+   * Click **Expand all**, then **Expand all records** to confirm, to view all connected records in the hierarchy.
+   * Click **Collapse all** to view the top-level record and its immediate connections. This is the default view. 
+   * Click the **Full screen** icon ![Full screen icon](assets/full-screen-icon.png) to open the hierarchy map in full screen. 
+   * Click the **Rotate icon** ![Rotate icon](assets/rotate-icon.png) to rotate the hierarchy and display the top-level record at the top of the hierarchy. All other connections display underneath it. 
+   * Click the **Fit to screen icon** ![Fit to screen icon](assets/fit-to-screen-icon.png) to fit the hierarchy map to the screen, or click the magnifying glass to minimize or maximize the display of the hierarchy map. 
+
+1. (Optional) Click **Export**.
+
+      >[!TIP]
+      >
+      >Before you export, expand the cards that you want to show in full detail. Details that appear only on hover are not included in the export.
+
+1. (Optional) Save or share the exported file.
+
+-->
+
+</div>
+
+<!--
+
+I am not seeing these - should they be added to the top??
+
+## Preview connections from the Details page
+
+Use the hover preview to check connections without leaving the record you're working on.
+
+1. Open a record in the workspace.
+2. On the **Details** page, find a connection field.
+3. Hover over a connected record to see a preview of its connections.
+4. (Optional) Select the connected record to open it.
+
+If a connection field is controlled by a dependent connection, the preview shows which values are currently limiting the available choices.
+
+## Related information
+
+* Connection fields
+* Set up workspace permissions
+* Connections page
+
+-->
+
 
 <!--
 this content has been moved to the page linked above

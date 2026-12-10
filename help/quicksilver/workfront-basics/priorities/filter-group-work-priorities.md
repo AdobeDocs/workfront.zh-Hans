@@ -24,7 +24,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '663'
 ht-degree: 7%
@@ -152,7 +152,7 @@ ht-degree: 7%
 
 >[!NOTE]
 >
->此功能仅适用于使用AI Assistant的Unified Adobe Experience客户。 有关AI助手的详细信息，请参阅[AI助手概述](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)。
+>此功能仅适用于使用AI Assistant的Unified Adobe Experience客户。 有关AI助手的详细信息，请参阅[AI助手概述](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md)。
 
 {{step1-to-priorities}}
 
@@ -171,7 +171,7 @@ ht-degree: 7%
 {{step1-to-priorities}}
 
 1. 单击工作列表左上角的&#x200B;**分组**。
-1. 选择分组以组织您的工作列表。
+1. Select分组，用于整理您的工作列表。
 
 ![组](assets/groupings-060226.png)
 

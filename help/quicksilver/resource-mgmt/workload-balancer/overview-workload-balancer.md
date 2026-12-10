@@ -31,7 +31,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 02a97fd6bb32c285e1bef5d614ea4ca713c83a40
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1256'
 ht-degree: 2%
@@ -139,7 +139,7 @@ ht-degree: 2%
 
 * 您可以使用所有与将工作分配给用户相同的方式将工作分配给工作代理。 工作代理必须存在于Workfront中，然后才能分配给任务。
 
-  有关创建工作代理的信息，请参阅[配置AI协作者](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md)一文中的[配置工作代理](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent)。
+  有关创建工作代理的信息，请参阅[配置AI协作者](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md)一文中的[配置工作代理](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-work-agent)。
 
 ### 设置任务和问题的最佳实践 {#best-practices-for-setting-up-tasks-and-issues}
 

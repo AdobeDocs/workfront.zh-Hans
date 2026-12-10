@@ -19,7 +19,7 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 215b8f1bf28e8df2b95c4f0519ffebcbcaa8df16
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1097'
 ht-degree: 1%
@@ -43,13 +43,13 @@ Co-worker保留了AI Assistant目前所做的一切，同时在新的全屏体�
 
 它在您组织的现有产品级访问控制内运行，因此用户只能执行在Workfront中已允许他们执行的操作，默认情况下具有只读访问权限，并且写访问权限由Workfront管理员控制。
 
-Co-worker使用Workfront MCP服务器功能代表您执行操作。 有关信息，请参阅CX Enterprise Coworker中的[Workfront技能](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md)。
+Co-worker使用Workfront MCP服务器功能代表您执行操作。 有关信息，请参阅CX Enterprise Coworker中的[Workfront技能](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md)。
 
 >[!IMPORTANT]
 >
 >目前，保健、金融或某些其他行业中具有敏感数据的组织不能使用同事。 AI助手可供这些组织使用。
 >
->有关详细信息，请参阅[AI助手概述](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)。
+>有关详细信息，请参阅[AI助手概述](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md)。
 
 
 ## 访问权限要求
@@ -110,7 +110,7 @@ Co-worker使用Workfront MCP服务器功能代表您执行操作。 有关信息
 
 * 必须先为您的组织启用同事，然后才可为贵公司的用户使用它。
 
-  有关信息，请参阅[Workfront中的CX Enterprise Coworker概述](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)。
+  有关信息，请参阅[Workfront中的CX Enterprise Coworker概述](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)。
 
 * 在Workfront为您的Workfront实例启用代理后，它可供主要Workfront管理员使用，他们可以为您的组织启用它。 有关信息，请参阅[配置系统首选项](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md)。
 
@@ -131,7 +131,7 @@ Co-worker使用Workfront MCP服务器功能代表您执行操作。 有关信息
 
 ## Workfront Planning中当前为同事提供的功能
 
-目前，Co-worker在Workfront的Planning区域可用，它使用一组技能来访问和处理Planning对象的信息。 有关详细信息，请参阅[CX Enterprise Coworker中的Workfront技能](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md)。
+目前，Co-worker在Workfront的Planning区域可用，它使用一组技能来访问和处理Planning对象的信息。 有关详细信息，请参阅[CX Enterprise Coworker中的Workfront技能](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md)。
 
 您可以使用同事执行以下操作：
 

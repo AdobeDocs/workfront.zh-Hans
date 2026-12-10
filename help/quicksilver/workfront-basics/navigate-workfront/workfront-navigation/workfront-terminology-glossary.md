@@ -62,9 +62,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
 workflow-type: tm+mt
-source-wordcount: '22039'
+source-wordcount: '22041'
 ht-degree: 0%
 ---
 # [!DNL Adobe Workfront]术语词汇表
@@ -287,7 +287,7 @@ ht-degree: 0%
   </tr> 
   <tr> 
    <td>[!UICONTROL Automatic And On Change]</td> 
-   <td> <p>[!UICONTROL 项目更新]类型之一。 当夜间重新计算流程运行以及项目中的项目或任务有任何更新时，这将重新计算项目的预计和计划时间线。 </p> <p>有关详细信息，请参阅<a href="../../../manage-work/projects/manage-projects/select-project-update-type.md" class="MCXref xref">选择项目更新类型</a>。</p> </td> 
+   <td> <p>[!UICONTROL 项目更新]类型之一。 当夜间重新计算流程运行以及项目中的项目或任务有任何更新时，这将重新计算项目的预计和计划时间线。 </p> <p>有关详细信息，请参阅<a href="../../../manage-work/projects/manage-projects/select-project-update-type.md" class="MCXref xref">Select项目更新类型</a>。</p> </td> 
   </tr>
   <tr> 
    <td><p>可用性</p></td> 
@@ -299,7 +299,7 @@ ht-degree: 0%
   </tr> 
   <tr> 
    <td>[!UICONTROL Automatic Only]</td> 
-   <td> <p>[!UICONTROL 项目更新]类型之一。 当夜间重新计算流程运行时，这将重新计算预计和计划时间表。</p> <p>有关详细信息，请参阅<a href="../../../manage-work/projects/manage-projects/select-project-update-type.md" class="MCXref xref">选择项目更新类型</a>。</p> </td> 
+   <td> <p>[!UICONTROL 项目更新]类型之一。 当夜间重新计算流程运行时，这将重新计算预计和计划时间表。</p> <p>有关详细信息，请参阅<a href="../../../manage-work/projects/manage-projects/select-project-update-type.md" class="MCXref xref">Select项目更新类型</a>。</p> </td> 
   </tr> 
   <tr> 
    <td>[!UICONTROL BAU]</td> 
@@ -795,7 +795,7 @@ ht-degree: 0%
   </tr> 
   <tr> 
    <td>[!UICONTROL 自定义字段]</td> 
-   <td>对于允许用户从多个选项中选择的自定义数据，这些是用户可以从中进行选择的值。 自定义选项仅在[!UICONTROL 下拉列表]、[!UICONTROL 多选下拉列表]、[!UICONTROL 单选按钮]和[!UICONTROL 复选框]中有效。</td> 
+   <td>对于允许用户从多个选项中选择的自定义数据，这些是用户可以从中进行选择的值。 自定义选项仅在[!UICONTROL 下拉列表]、[!UICONTROL Multi-Select下拉列表]、[!UICONTROL 单选按钮]和[!UICONTROL 复选框]中有效。</td> 
   </tr> 
   <tr> 
    <td>[!UICONTROL 自定义表单标签]</td> 
@@ -985,7 +985,7 @@ ht-degree: 0%
    <p> 在写入文本模式报表、视图、筛选器或分组或创建计算字段时，使用显示在数据库中的字段非常重要。</p>
    <p>有关详细信息，请参阅<a href="../../../wf-api/general/api-explorer.md">API资源管理器</a>和<a href="../../../reports-and-dashboards/reports/text-mode/understand-text-mode.md">文本模式概述</a>。</p>  
    <p>默认情况下，Workfront附带一组定义对象及其信息的字段。 您也可以创建自定义字段来定义对象，但无法创建自定义对象。</p> 
-   <p>在Workfront Planning中，您可以为所有记录类型创建自定义字段。 Workfront记录类型提供的字段数量非常有限。 您必须从头开始创建所有字段，并将它们与记录类型相关联。 有关信息，请参阅<a href="/help/quicksilver/planning/fields/fields-overview.md">字段概述</a>。 </p> <p>Workfront Planning需要额外的许可证。 </p>   
+   <p>在Workfront Planning中，您可以为所有记录类型创建自定义字段。 Workfront记录类型提供的字段数量非常有限。 您必须从头开始创建所有字段，并将它们与记录类型相关联。 有关信息，请参阅<a href="/help/quicksilver/planning/fields/fields-overview.md">Workfront规划字段概述</a>。 </p> <p>Workfront Planning需要额外的许可证。 </p>   
   </tr>
   <tr data-mc-conditions="SnippetConitions_MaturityModel.Ad hoc"> 
    <td>[!UICONTROL 筛选条件]</td> 
@@ -1247,7 +1247,7 @@ The designated full time equivalency for users. A full-time user should have 100
   </tr> 
   <tr> 
    <td>[!UICONTROL 大缩略图]</td> 
-   <td> <p> 在[!UICONTROL Document]列表或报表中，它以缩略图显示文档的预览。 </p> <p>选择<strong>[!UICONTROL 大型缩略图]</strong>可在报告中查看400像素范围的缩略图。</p> <p>当您修改列表或报表中的列宽时，缩略图的大小会进行调整。</p> <p>另请参阅本文中的“[!UICONTROL 缩略图]”。</p> </td> 
+   <td> <p> 在[!UICONTROL Document]列表或报表中，它以缩略图显示文档的预览。 </p> <p>Select <strong>[!UICONTROL 大型缩略图]</strong>以查看报表中400像素范围的缩略图。</p> <p>当您修改列表或报表中的列宽时，缩略图的大小会进行调整。</p> <p>另请参阅本文中的“[!UICONTROL 缩略图]”。</p> </td> 
   </tr> 
   <tr> 
    <td>[!UICONTROL 最近10位查看者]</td> 
@@ -1369,7 +1369,7 @@ The designated full time equivalency for users. A full-time user should have 100
  <tbody> 
   <tr> 
    <td>[!UICONTROL 手册]</td> 
-   <td> <p>[!UICONTROL 项目]的[!UICONTROL 更新类型]之一。 此设置允许仅在单击“[!UICONTROL 重新计算时间线]”时才更新[!UICONTROL 项目预计]和[!UICONTROL 计划]时间线。 在夜间重新计算过程中以及更新项目中的一个或多个任务时，将忽略通过这种方式设置的项目。</p> <p>有关详细信息，请参阅<a href="../../../manage-work/projects/manage-projects/select-project-update-type.md" class="MCXref xref">选择项目[!UICONTROL 更新类型] </a>。</p> </td> 
+   <td> <p>[!UICONTROL 项目]的[!UICONTROL 更新类型]之一。 此设置允许仅在单击“[!UICONTROL 重新计算时间线]”时才更新[!UICONTROL 项目预计]和[!UICONTROL 计划]时间线。 在夜间重新计算过程中以及更新项目中的一个或多个任务时，将忽略通过这种方式设置的项目。</p> <p>有关详细信息，请参阅<a href="../../../manage-work/projects/manage-projects/select-project-update-type.md" class="MCXref xref">Select项目[!UICONTROL 更新类型] </a>。</p> </td> 
   </tr> 
   <tr> 
    <td>[!UICONTROL Me]</td> 
@@ -1494,7 +1494,7 @@ The designated full time equivalency for users. A full-time user should have 100
   </tr>
   <tr> 
    <td>[!UICONTROL On Change Only]</td> 
-   <td> <p>[!UICONTROL 项目更新]类型之一。 选择此选项时，[!UICONTROL 项目预计]和[!UICONTROL 计划]时间表仅在项目或项目中的任务进行了更新或更改时更新。 它不会每晚更新项目。</p> <p>有关详细信息，请参阅<a href="../../../manage-work/projects/manage-projects/select-project-update-type.md" class="MCXref xref">选择项目更新类型</a>。</p> </td> 
+   <td> <p>[!UICONTROL 项目更新]类型之一。 选择此选项时，[!UICONTROL 项目预计]和[!UICONTROL 计划]时间表仅在项目或项目中的任务进行了更新或更改时更新。 它不会每晚更新项目。</p> <p>有关详细信息，请参阅<a href="../../../manage-work/projects/manage-projects/select-project-update-type.md" class="MCXref xref">Select项目更新类型</a>。</p> </td> 
   </tr>
 
 </tr>
@@ -2389,7 +2389,7 @@ The designated full time equivalency for users. A full-time user should have 100
   </tr> 
   <tr> 
    <td>[!UICONTROL Thumbnail]</td> 
-   <td> <p> 在[!UICONTROL Document]列表或报表中，它以缩略图显示文档的预览。 </p> <p> 选择<strong>[!UICONTROL 缩略图]</strong>可在报告中查看33-66像素范围的缩略图。 </p> <p>当您修改列表或报表中的列宽时，缩略图的大小会进行调整。</p> <p>另请参阅本文中的“[!UICONTROL 大缩略图]”。</p> </td> 
+   <td> <p> 在[!UICONTROL Document]列表或报表中，它以缩略图显示文档的预览。 </p> <p> Select <strong>[!UICONTROL 缩略图]</strong>以查看报表中33-66像素范围的缩略图。 </p> <p>当您修改列表或报表中的列宽时，缩略图的大小会进行调整。</p> <p>另请参阅本文中的“[!UICONTROL 大缩略图]”。</p> </td> 
   </tr> 
   <tr> 
    <td>[!UICONTROL 空闲时间]</td> 
@@ -2442,7 +2442,7 @@ The designated full time equivalency for users. A full-time user should have 100
      <li>[!UICONTROL Automatic and On Change]</li> 
      <li>[!UICONTROL Automatic Only]</li> 
      <li>[!UICONTROL 手册] </li> 
-    </ul> <p>有关详细信息，请参阅<a href="../../../manage-work/projects/manage-projects/select-project-update-type.md" class="MCXref xref">选择项目更新类型</a>。</p> </td> 
+    </ul> <p>有关详细信息，请参阅<a href="../../../manage-work/projects/manage-projects/select-project-update-type.md" class="MCXref xref">Select项目更新类型</a>。</p> </td> 
   </tr> 
   <tr> 
    <td>[!UICONTROL 用户]</td> 

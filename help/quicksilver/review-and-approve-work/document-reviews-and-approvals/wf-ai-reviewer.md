@@ -30,9 +30,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '954'
+source-wordcount: '955'
 ht-degree: 3%
 ---
 # Workfront AI Reviewer入门
@@ -53,7 +53,7 @@ AI查看者是一个AI协作者，它是一种AI代理，可添加到您的项�
 * 您的组织必须具有GenStudio Foundation。
   * Workfront中的AI审阅者提供了GenStudio Foundation中用于资源审阅和批准工作流的功能。 您无需直接访问GenStudio Foundation即可完成工作。 您通过AI查看器访问GenStudio Foundation功能是受Workfront合同条款约束的。
 * Adobe必须有一个已签署的Adobe Gen AI协议文件。
-有关签署协议的更多信息，请参阅[签署Adobe Gen AI协议](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)。
+有关签署协议的更多信息，请参阅[签署Adobe Gen AI协议](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md)。
 * AI查看器在沙盒环境中不可用。
 
 
@@ -96,7 +96,7 @@ Workfront AI审核者在审核内容时使用品牌准则。 Workfront管理员�
 
 随后，可以将AI审阅人分配给审批模板以及单个审阅和审批请求。
 
-有关详细信息，请参阅[配置AI协作者](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md)。
+有关详细信息，请参阅[配置AI协作者](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md)。
 
 ## AI审阅者评估的内容 {#what-ai-reviewer-evaluates}
 

@@ -4,13 +4,11 @@ description: 通过描述您所需的内容，使用一组Claude代码技能构�
 author: Becky
 feature: Digital Content and Documents
 hide: true
-source-git-commit: 366cc4ffea48295b00389b5ee36f2df42b2c8a07
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '566'
 ht-degree: 4%
-
 ---
-
 
 # 使用Claude代码技能构建App Builder应用程序
 
@@ -62,4 +60,4 @@ Workfront UI Extensions 由 Adobe App Builder 提供支持，允许客户和合�
 
   要检查Workfront MCP服务器是否已连接，请询问[!DNL Claude]： *“您能看到Workfront MCP资源吗？”*
 
-  有关更多信息和说明，请参阅配置Workfront MCP服务器一文中的[将Adobe Workfront连接到Claude](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md#connect-workfront-to-claude)。
+  有关更多信息和说明，请参阅配置Workfront MCP服务器一文中的[将Adobe Workfront连接到Claude](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md#connect-workfront-to-claude)。

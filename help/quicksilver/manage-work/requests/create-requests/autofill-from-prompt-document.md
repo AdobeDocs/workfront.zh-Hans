@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1758'
 ht-degree: 2%
@@ -35,7 +35,7 @@ ht-degree: 2%
 
 >[!NOTE]
 >
->要使用此功能，您的组织必须满足使用Workfront AI Assistant的要求。 有关详细信息，请参阅[AI助手先决条件](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant)。
+>要使用此功能，您的组织必须满足使用Workfront AI Assistant的要求。 有关详细信息，请参阅[AI助手先决条件](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant)。
 
 AI表单填写可以帮助您根据输入的提示自动填写请求字段。 它还可以根据您在提示中添加的以下信息填写字段：
 
@@ -87,10 +87,10 @@ AI表单填写可以帮助您根据输入的提示自动填写请求字段。 �
 * 您的组织必须具有Select、Prime、Ultimate Workfront或工作流包
 * Adobe必须具有已签署的Adobe Gen AI协议
 
-  有关签署协议的更多信息，请参阅[签署Adobe Gen AI协议](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)。
+  有关签署协议的更多信息，请参阅[签署Adobe Gen AI协议](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md)。
 * 必须在组织的系统设置中启用AI助手。 此项由Workfront管理员管理。
 
-  有关在系统设置中启用AI助手的详细信息，请参阅[启用或禁用AI助手](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md)。
+  有关在系统设置中启用AI助手的详细信息，请参阅[启用或禁用AI助手](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md)。
 
 ## 使用由AI提供支持的表单填写时的注意事项
 
