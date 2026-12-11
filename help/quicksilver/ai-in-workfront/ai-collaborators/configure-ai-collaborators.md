@@ -17,7 +17,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
 workflow-type: tm+mt
 source-wordcount: '2674'
 ht-degree: 2%
@@ -55,7 +55,7 @@ AI协作者使用的许可证不收费。 如果贵组织拥有200个Workfront�
 <!--
 becky check me: Added the next section to describe the new Add Collaborator page, based on screenshots. Please check:
 1. The page title (Add Collaborator) and the three group names: Custom Collaborators, Adobe Native Collaborators, Ready to use.
-2. The card names: Review agent, Project coordinator, Intake coordinator, CX Coworker. The Production environment sections still use the names AI Reviewer, Work Agent, and Project Coordinator. Confirm the terms to use for each environment. Work Agent is not a term in Preview, so the Preview sections do not use it.
+2. The card names: Review agent, Project coordinator, Request Reviewer, CX Coworker. The Production environment sections still use the names AI Reviewer, Work Agent, and Project Coordinator. Confirm the terms to use for each environment. Work Agent is not a term in Preview, so the Preview sections do not use it.
 5. Added Production environment and Preview environment sections to each procedure, because the new UI is in Preview only. Confirm the heading names and that the Production steps still match the product.
 3. The Ready to use collaborators: Metadata Manager, Production Specialist, Version Comparer, Context Summarizer. Confirm whether these are live and whether more display below the screenshot (for example, Resource PTO Detector).
 4. What the Ready to use toggle does (creates the collaborator? requires a name, access level, and groups?). The screenshot shows only On/Off toggles.
@@ -66,7 +66,7 @@ becky check me: Added the next section to describe the new Add Collaborator page
 在“预览”环境中，**添加Collaborator**&#x200B;页面将替换在生产环境中使用的Collaborator类型（审阅者、工作代理或项目协调器）后选择&#x200B;**继续**。 页面将选项组织为以下区域：
 
 * **自定义协作者**：从其他平台连接代理（**连接第三方代理**）或连接您在Adobe代理生成器中构建的代理（**连接自定义代理**）。
-* **Adobe本机协作者**： Select为Adobe提供的协作者之一： **审阅代理**、**项目协调员**、**接收协调员**&#x200B;或&#x200B;**CX Coworker**。 每个信息卡均显示协作者所做的工作类型，如审阅、项目或任务/问题。
+* **Adobe本机协作者**： Select提供的协作者之一： **审阅代理**、**项目协调器**、**请求审阅者**&#x200B;或&#x200B;**CX Coworker**。 每个信息卡均显示协作者所做的工作类型，如审阅、项目或任务/问题。
 * **准备使用**：打开预生成的协作器（如元数据管理器、生产专家、版本比较器或上下文摘要生成器）并进行切换。
 
 有关预建协作者的说明，请参阅[配置预建AI协作者](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)。
@@ -185,7 +185,7 @@ AI审阅者可配置为使用Workfront品牌或Adobe Brand Intelligence。
    >如果您是组管理员，则此字段仅显示您是其管理员的组。 组管理员必须至少选择一个组。
 
 1. 在&#x200B;**选择代理的来源**&#x200B;区域，选择您要使用Adobe Native、连接在通用平台（如Copilot）中创建的代理，还是使用自定义代理。
-1. （视情况而定）如果您选择Adobe本机，请选择要使用的协作器：CX Enterprise Coworker协作器或预建的AI协作器，例如接收协调器。 有关预建协作者的详细信息，包括说明，请参阅[配置预建AI协作者](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)。
+1. （视情况而定）如果您选择Adobe本机，请选择要使用的协作器：CX Enterprise Coworker协作器或预建的AI协作器，如请求查看者。 有关预建协作者的详细信息，包括说明，请参阅[配置预建AI协作者](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)。
 
    >[!NOTE]
    >
@@ -224,7 +224,7 @@ AI审阅者可配置为使用Workfront品牌或Adobe Brand Intelligence。
 
    * 若要从Copilot Studio、Claude、OpenAI、IBM或Writer等平台连接代理，请在&#x200B;**自定义协作者**&#x200B;下单击&#x200B;**连接第三方代理**。
    * 若要连接您在Adobe代理生成器中构建的代理，请在&#x200B;**自定义协作者**&#x200B;下，单击&#x200B;**连接自定义代理**。
-   * 若要使用Adobe提供的协作者，请在&#x200B;**Adobe本机协作者**&#x200B;下，单击&#x200B;**CX Coworker**&#x200B;或&#x200B;**引入协调器**。
+   * 要使用Adobe提供的协作者，请在&#x200B;**Adobe Native Collaborators**&#x200B;下，单击&#x200B;**CX Coworker**&#x200B;或&#x200B;**请求审阅者**。
 
 1. 在AI协作者名称字段中，输入协作者的名称。 这是出现在任务可用被分配人列表中的名称。
 1. 在AI协作者说明字段中，输入对协作者用途或所执行操作的说明。

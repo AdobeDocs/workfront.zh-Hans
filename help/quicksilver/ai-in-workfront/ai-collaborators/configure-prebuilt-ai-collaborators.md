@@ -2,20 +2,16 @@
 user-type: administrator
 product-area: system-administration;setup
 title: 配置预建的AI协作者
-description: 作为Adobe Workfront管理员，您可以将Adobe中预建的AI协作者（如接收协调员）配置为用户可以分配给任务和问题的工作代理。
+description: 作为Adobe Workfront管理员，您可以配置来自Adobe的预构建AI协作者（如请求查看者）作为工作代理，用户可以将其分配给任务和问题。
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 8efc808098eab9ae86e792dbbac00430121616d8
 workflow-type: tm+mt
-source-wordcount: '721'
+source-wordcount: '746'
 ht-degree: 3%
 ---
 # 配置预建的AI协作者
-
-<!--
-becky check me: Added the Preview notice because this article now has highlighted content for the new Add Collaborator page. Remove the notice and the highlighting when the feature is GA.
--->
 
 <div class="preview">此页面上高亮显示的信息是指尚未普遍可用的功能。 它仅在“预览”环境中对所有客户可用。</div>
 
@@ -74,7 +70,7 @@ becky check me: Updated the steps below for the new Add Collaborator page. Confi
 
 <div class="preview">
 
-从&#x200B;**添加协作者**&#x200B;页面打开预建的AI协作者。 在&#x200B;**Adobe本机协作者**&#x200B;下，单击要配置的协作者，如&#x200B;**接收协调器**&#x200B;或&#x200B;**CX Coworker**。 一些预建协作者列在&#x200B;**准备使用**&#x200B;下，您可以在其中通过切换打开它们。
+从&#x200B;**添加协作者**&#x200B;页面打开预建的AI协作者。 在&#x200B;**Adobe Native Collaborators**&#x200B;下，单击要配置的协作者，如&#x200B;**请求审阅者**&#x200B;或&#x200B;**CX Coworker**。 一些预建协作者列在&#x200B;**准备使用**&#x200B;下，您可以在其中通过切换打开它们。
 
 有关“详细信息”和“触发器”区域的步骤，请参阅[在预览环境中配置Collaborator](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment)。
 
@@ -90,13 +86,15 @@ becky check me: Updated the steps below for the new Add Collaborator page. Confi
 
 有关详细信息，请参阅[Workfront中的CX Enterprise Coworker概述](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)。
 
-### 接收协调器 {#intake-coordinator}
+### 请求查看者 {#request-reviewer}
 
-接收协调器检查请求的详细信息、自定义表单和附件，以查找缺失、不明确或不一致的信息。 它发布反馈或在获得用户批准的情况下进行更改。
+请求审阅者检查请求的详细信息、自定义表单和附件，以查找缺失、不明确或不一致的信息。 它发布反馈或在获得用户批准的情况下进行更改。
+
+有关详细信息，请参阅[请求审阅者](/help/quicksilver/ai-in-workfront/ai-collaborators/request-reviewer.md)。
 
 >[!NOTE]
 >
->在创建接收协调器规则时，您可以为其分配路由规则，但以后不能进行分配。
+>您可以在创建规则时为传送规则分配“请求查看者”，但以后不能进行分配。
 
 <!--
 becky check me: Added the next section for the Ready to use collaborators, which are in Preview. Please check:
@@ -119,11 +117,15 @@ becky check me: Added the next section for the Ready to use collaborators, which
 
 要求：Workfront项目和Workfront计划项目必须连接到Planning记录。 必须触发上下文摘要生成器才能运行。
 
+有关详细信息，请参阅[上下文摘要生成器](/help/quicksilver/ai-in-workfront/ai-collaborators/context-summarizer.md)。
+
 ### 生产专家 {#production-specialist}
 
-生产专家可以生成所需大小的图像，因此设计人员不必手动调整图像大小。 它会按照任务列表的大小创建调整大小的版本，并在上传任务列表之前询问。
+生产专家可以生成所需大小的图像，因此设计人员不必手动调整图像大小。 它会创建调整大小版本，大小以任务列表为单位。
 
 要求：用户必须将生产专家分配给任务或问题。
+
+有关详细信息，请参阅[生产专家](/help/quicksilver/ai-in-workfront/ai-collaborators/production-specialist.md)。
 
 ### 版本比较器 {#version-comparer}
 
@@ -131,11 +133,15 @@ becky check me: Added the next section for the Ready to use collaborators, which
 
 要求：文档必须具有多个版本。
 
+有关详细信息，请参阅[版本比较器](/help/quicksilver/ai-in-workfront/ai-collaborators/version-comparer.md)。
+
 ### 元数据管理器 {#metadata-manager}
 
 元数据管理器可帮助营销团队在工作时查找、标记和标记文档，而不是在工作流程后期查找、标记和标记文档。 它建议可搜索的图像元数据，并在应用它之前询问。
 
 要求：上传文档时，元数据管理器可用。 用户必须从工具栏中触发它。
+
+有关详细信息，请参阅[元数据管理器](/help/quicksilver/ai-in-workfront/ai-collaborators/metadata-manager.md)。
 
 </div>
 
