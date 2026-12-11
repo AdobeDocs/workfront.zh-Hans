@@ -33,11 +33,11 @@ ht-degree: 4%
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] 许可证</td> 
-   <td><p>[！UICONTROL标准版]</p></td> 
+   <td><p>[!UICONTROL 标准版]</p></td> 
   </tr> 
   <tr> 
    <td>访问级别配置</td> 
-   <td><p>您必须是[！UICONTROL系统管理员]或组管理员才能启用上下文摘要生成器。</p></td> 
+   <td><p>您必须是[!UICONTROL 系统管理员]或组管理员才能启用上下文摘要生成器。</p></td> 
   </tr> 
   </tbody> 
 </table>
