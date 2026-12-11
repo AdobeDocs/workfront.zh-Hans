@@ -6,9 +6,9 @@ description: 作为Adobe Workfront管理员，您可以配置来自Adobe的预�
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
+source-git-commit: 8efc808098eab9ae86e792dbbac00430121616d8
 workflow-type: tm+mt
-source-wordcount: '716'
+source-wordcount: '746'
 ht-degree: 3%
 ---
 # 配置预建的AI协作者
@@ -37,11 +37,11 @@ ht-degree: 3%
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] 许可证</td> 
-   <td><p>[!UICONTROL 标准版]</p></td> 
+   <td><p>[！UICONTROL标准版]</p></td> 
   </tr> 
   <tr> 
    <td>访问级别配置</td> 
-   <td>[!UICONTROL 系统管理员]或组管理员</td> 
+   <td>[！UICONTROL系统管理员]或组管理员</td> 
   </tr> 
   </tbody> 
 </table>
@@ -90,6 +90,8 @@ becky check me: Updated the steps below for the new Add Collaborator page. Confi
 
 请求审阅者检查请求的详细信息、自定义表单和附件，以查找缺失、不明确或不一致的信息。 它发布反馈或在获得用户批准的情况下进行更改。
 
+有关详细信息，请参阅[请求审阅者](/help/quicksilver/ai-in-workfront/ai-collaborators/request-reviewer.md)。
+
 >[!NOTE]
 >
 >您可以在创建规则时为传送规则分配“请求查看者”，但以后不能进行分配。
@@ -115,11 +117,15 @@ becky check me: Added the next section for the Ready to use collaborators, which
 
 要求：Workfront项目和Workfront计划项目必须连接到Planning记录。 必须触发上下文摘要生成器才能运行。
 
+有关详细信息，请参阅[上下文摘要生成器](/help/quicksilver/ai-in-workfront/ai-collaborators/context-summarizer.md)。
+
 ### 生产专家 {#production-specialist}
 
 生产专家可以生成所需大小的图像，因此设计人员不必手动调整图像大小。 它会创建调整大小版本，大小以任务列表为单位。
 
 要求：用户必须将生产专家分配给任务或问题。
+
+有关详细信息，请参阅[生产专家](/help/quicksilver/ai-in-workfront/ai-collaborators/production-specialist.md)。
 
 ### 版本比较器 {#version-comparer}
 
@@ -127,11 +133,15 @@ becky check me: Added the next section for the Ready to use collaborators, which
 
 要求：文档必须具有多个版本。
 
+有关详细信息，请参阅[版本比较器](/help/quicksilver/ai-in-workfront/ai-collaborators/version-comparer.md)。
+
 ### 元数据管理器 {#metadata-manager}
 
 元数据管理器可帮助营销团队在工作时查找、标记和标记文档，而不是在工作流程后期查找、标记和标记文档。 它建议可搜索的图像元数据，并在应用它之前询问。
 
 要求：上传文档时，元数据管理器可用。 用户必须从工具栏中触发它。
+
+有关详细信息，请参阅[元数据管理器](/help/quicksilver/ai-in-workfront/ai-collaborators/metadata-manager.md)。
 
 </div>
 
