@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 82ebe4df89bd9db39629b36c31c0ae2a4e133838
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '2348'
+source-wordcount: '2354'
 ht-degree: 1%
 ---
 # Adobe Workfront Planning免费试用版快速入门
@@ -289,7 +289,7 @@ this information will be live on March 2 - the How to sign up below will be a ##
    >
    >标准许可证用户可以创建将显示在&#x200B;**工作区**&#x200B;区域的工作区。
 
-1. 单击&#x200B;**使用AI创建**，让AI助手根据您的规范为您构建一个工作区。<!--(**********have they changed the button to Generate or is it Create???*********)-->
+1. 单击&#x200B;**使用AI创建**，让Planning Designer根据您的规范为您构建一个工作区。 此功能当前位于Beta中。
 
    有关信息，请参阅[Adobe Workfront规划Designer入门](/help/quicksilver/planning/general/planning-ai-designer.md)。
 

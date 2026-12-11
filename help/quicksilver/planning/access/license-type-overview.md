@@ -23,7 +23,7 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
 source-wordcount: '958'
 ht-degree: 0%
@@ -83,9 +83,9 @@ This list also exists here: \help\quicksilver\planning\planning-sta\planning-sta
 下表描述了工作流与Planning许可证类型之间的关系，以及基于这些许可证的用户功能：
 
 | Workfront包 | Planning许可证类型 | 工作流许可证类型 | 许可功能 |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 计划和工作流 — 相同数量的许可证 | 标准、参与者、无权访问 | 标准、轻量、参与者 | - Planning和Workflow许可证类型在访问级别上是单独的设置<br>- Planning许可证类型允许Standard、Contributor和空白选项<br>- Planning许可证类型在任何访问级别上都可以留空 — 具有此访问级别的用户无权访问Planning<br> — 工作流许可证类型不能留空<br> — 不允许具有Workflow Contributor许可证组合的Planning Standard<br>- Planning Standard只能通过工作流轻量级和标准许可证进行选择 |
-| 计划和工作流 — 许可证数量不均衡 | 标准，无访问权限 | 标准、轻量、参与者 | - Planning和Workflow许可证类型在访问级别上是单独的设置<br>- Planning许可证类型仅允许“标准”或“无访问”选项<br> — 可选择Planning Standard和任何Workflow许可证类型<br> - Planning许可证类型可为“无” — 具有此访问级别的用户完全无法访问Planning数据<br> — 工作流许可证类型在任何访问级别上不能留空<br> — 具有Planning Contributor许可证的用户可以在Planning中查看已连接的工作流对象，但不能连接或断开连接 |
+| 计划和工作流 — 许可证数量不均衡 | 标准，无访问权限 | 标准、轻量、参与者 | - Planning和Workflow许可证类型在访问级别上是单独的设置<br>- Planning许可证类型仅允许“标准”或“无访问”选项<br> — 可选择Planning Standard和任何Workflow许可证类型<br> - Planning许可证类型可为“无” — 具有此访问级别的用户完全无法访问Planning数据<br> — 工作流许可证类型在任何访问级别上不能留空<br> — 具有Planning Standard许可证的用户可以在Planning中查看已连接的工作流对象，但不能连接或断开连接 |
 
 有关Workfront Planning中授权的详细信息，请参阅[Adobe Workfront Planning访问概述](/help/quicksilver/planning/access/access-overview.md)。
 

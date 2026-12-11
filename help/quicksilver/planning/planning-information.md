@@ -35,10 +35,10 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '796'
-ht-degree: 9%
+source-wordcount: '869'
+ht-degree: 8%
 ---
 # Adobe Workfront Planning的一般信息和文章索引
 
@@ -122,11 +122,13 @@ ht-degree: 9%
 
 * [为Planning对象使用Workfront MCP服务器](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md)： Adobe Workfront MCP服务器允许您通过询问自然语言的AI代理平台来查找、创建、更新和管理Workfront项目。 平台会决定要调用哪些Workfront操作，并帮您处理与Workfront的对话。
 
+* [Adobe Workfront Planning CX Enterprise Coworker概述](/help/quicksilver/planning/general/planning-cx-coworker-overview.md)：一个对话式界面，您可以在此界面以纯语言描述目标，然后跨您的Workfront Planning和其他连接的Adobe系统规划、执行和验证工作，然后再重新引入以供您审批。 CX Enterprise Coworker保留了AI Assistant目前所做的一切，同时在新的全屏体验和Workfront右边栏中添加了更强大的端到端功能。
+
 * [配置Adobe Workfront Planning自动化](/help/quicksilver/planning/records/configure-automations-to-create-records.md)：您可以在Adobe Workfront Planning中配置自动化，这些自动化在激活时会在从Planning记录触发时在Workfront中创建对象，或在Workfront Planning中创建记录。
 
 * [Adobe Workfront Planning与Adobe GenStudio for Performance Marketing集成：文章索引](/help/quicksilver/planning/planning-and-genstudio-integration/planning-and-genstudio-integration-article-index.md)：您可以在Workfront Planning的GenStudio for Performance Marketing工作区中管理GenStudio中的记录。
 
-* **Workfront Planning报告功能**：您可以在使用Workfront Canvas Dashboard的报告中或使用Workfront技术的Workfront Data Connect中查看Snowflake Planning信息。 有关信息，请参阅[Adobe Workfront Planning报表：文章索引](/help/quicksilver/planning/reporting/reporting-in-planning-article-index.md)。
+* **Workfront Planning报告功能**：您可以在使用Workfront Canvas Dashboard (Beta)的报告中或使用Workfront技术的Workfront Data Connect中查看Snowflake Planning信息。 有关信息，请参阅[Adobe Workfront Planning报表：文章索引](/help/quicksilver/planning/reporting/reporting-in-planning-article-index.md)。
 
 * [Adobe Workfront计划最佳实践：文章索引](/help/quicksilver/planning/best-practices.md/best-practices-article-index.md)：了解有关如何使用优先重视安全、尽量减少中断并提供快速入选的策略在您的组织中推广Adobe Workfront计划的提示。
 

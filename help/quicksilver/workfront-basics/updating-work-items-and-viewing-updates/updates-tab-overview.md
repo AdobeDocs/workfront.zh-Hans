@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '1464'
+source-wordcount: '1494'
 ht-degree: 3%
 ---
 # 更新部分概述
@@ -166,7 +166,9 @@ Depending on what objects you access the commenting experience for, you might fi
 
   >[!NOTE]
   >
-  >您必须签署AI Assistant协议，或在“设置”区域中启用“同事和MCP首选项”才能使用&#x200B;**总结评论**&#x200B;选项卡。 您的组织可能具有AI助手或Workfront的CX Enterprise Coworker。
+  >您必须已签署AI Assistant协议，或在“设置”区域中启用“同事和MCP首选项”才能使用&#x200B;**总结评论**&#x200B;选项卡。 您的组织可能具有AI助手或Workfront的CX Enterprise Coworker。
+  >
+  >从2026年9月开始，AI Assistant将过渡到CX Enterprise Coworker，这是一个用于完成工作的对话界面。 AI助手将于2027年4月15日之后不可用。
   >
   >有关信息，请参阅[Workfront中的AI助手](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md)和[Workfront中的CX Enterprise Coworker概述](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-in-workfront.md)。
 

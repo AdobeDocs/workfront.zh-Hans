@@ -38,9 +38,9 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '1300'
+source-wordcount: '1347'
 ht-degree: 0%
 ---
 # Adobe Workfront Planning入门
@@ -150,7 +150,7 @@ Workfront Planning的框架是完全可自定义的。 您可以创建所有记�
 
    >[!TIP]
    >
-   >    您的Workfront管理员可以将Planning区域添加到布局模板中的“选择登陆页面”选项，以便您一登录到Workfront即可打开Planning。 有关信息，请参阅[使用布局模板自定义登陆页面](/help/quicksilver/administration-and-setup/customize-workfront/use-layout-templates/customize-landing-page.md)。
+   >    您的Workfront管理员可以在布局模板中将Planning区域添加到Select登录页面选项，以便您一登录到Workfront即可打开Planning。 有关信息，请参阅[使用布局模板自定义登陆页面](/help/quicksilver/administration-and-setup/customize-workfront/use-layout-templates/customize-landing-page.md)。
 
 1. （视情况而定，可选）如果您是Workfront管理员，请单击以下选项卡之一：
    * **我所在的工作区**：显示您创建的工作区或与您共享的工作区。
@@ -195,7 +195,8 @@ Workfront Planning的框架是完全可自定义的。 您可以创建所有记�
 
 * [Adobe Workfront Planning与Adobe GenStudio for Performance Marketing集成入门](/help/quicksilver/planning/planning-and-genstudio-integration/get-started-with-workfront-planning-and-genstudio-integration.md)：您可以在Workfront Planning的GenStudio工作区中管理GenStudio for Performance Marketing中的记录。 您必须购买GenStudio for Performance Marketing许可证。
 
-* [画布功能板概述](/help/quicksilver/reports-and-dashboards/canvas-dashboards/canvas-dashboards-overview.md)：您可以使用Workfront画布功能板在Workfront的报表中查看Workfront计划信息。 您必须购买Workfront Workflow许可证才能访问画布功能板。
+* [画布功能板概述](/help/quicksilver/reports-and-dashboards/canvas-dashboards/canvas-dashboards-overview.md) (Beta)：您可以使用Workfront画布功能板在Workfront的报表中查看Workfront规划信息。 您必须购买Workfront Workflow许可证才能访问画布功能板。
+* [用于Workfront规划的构思空间](/help/quicksilver/planning/ideation/get-started-with-planning-ideation.md) (Beta)：Adobe的AI支持的战略构思功能，直接内置于Workfront Planning中。 它为营销团队提供了一个结构化、基于数据的营销活动策略起点，用基于组织真实绩效历史的AI生成简报取代手动研究和猜测。
 
 
 <!--
