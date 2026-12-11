@@ -6,9 +6,9 @@ description: 了解上下文摘要生成器（预建AI协作器）如何汇总Wo
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 2f1e9a1823031be4ff7fb630c4855fe297a74214
+source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
 workflow-type: tm+mt
-source-wordcount: '369'
+source-wordcount: '388'
 ht-degree: 4%
 ---
 # 上下文摘要生成器
@@ -52,6 +52,7 @@ ht-degree: 4%
 
   有关说明，请参阅[连接记录](/help/quicksilver/planning/records/connect-records.md)
 * 必须将Workfront对象连接到Workfront Planning记录，上下文摘要生成器才能使用对记录的更改来更新该对象。
+* 贵组织必须启用Adobe CX Coworker。 有关详细信息，请参阅[Workfront中的CX Enterprise Coworker概述](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)。
 * 您必须拥有足够的CX Enterprise Coworker积分，才能执行上下文摘要生成器使用的操作。
 
 ## 启用上下文摘要生成器
