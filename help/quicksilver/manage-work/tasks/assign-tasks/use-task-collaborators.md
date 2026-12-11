@@ -16,7 +16,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
 workflow-type: tm+mt
 source-wordcount: '1249'
 ht-degree: 1%
@@ -27,7 +27,7 @@ ht-degree: 1%
 
 工作代理是可直接分配给Workfront任务、问题和请求的AI协作者。 与其他AI协作者一样，工作代理在“设置”区域中配置，并像用户一样分配给工作项。
 
-您可以使用现成的Adobe本机工作代理，如CX Enterprise Coworker协作器或预建AI协作器，如摄取协调器（有关详细信息，请参阅[配置预建AI协作器](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)），或者使用连接到外部平台的工作代理。 可用的功能和设置要求取决于代理的来源。
+您可以使用现成的Adobe本机工作代理，如CX Enterprise Coworker Collaborator或预建AI Collaborator，如请求查看者（有关详细信息，请参阅[配置预建AI Collaborator](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)），或者使用连接到外部平台的工作代理。 可用的功能和设置要求取决于代理的来源。
 
 <!-- BECKY CHECK ME: Why this changed: we added the Adobe Native origin to the usage article and need product confirmation on the final naming and on any @mention or follow-up reply trigger behavior that differs from the current external-agent guidance. -->
 
@@ -53,11 +53,11 @@ ht-degree: 1%
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] 许可证</td> 
-   <td><p>[!UICONTROL 标准版]</p>
+   <td><p>[！UICONTROL标准版]</p>
   </tr> 
   <tr> 
    <td>访问级别配置</td> 
-   <td>[!UICONTROL 系统管理员]</td> 
+   <td>[！UICONTROL系统管理员]</td> 
   </tr> 
   </tbody> 
 </table>

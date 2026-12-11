@@ -10,10 +10,10 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
 workflow-type: tm+mt
-source-wordcount: '35'
-ht-degree: 5%
+source-wordcount: '45'
+ht-degree: 17%
 ---
 # AI协作者：文章索引
 
@@ -22,3 +22,8 @@ ht-degree: 5%
 * [AI 协作者](/help/quicksilver/ai-in-workfront/ai-collaborators/ai-collaborators-overview.md)
 * [配置AI协作者](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md)
 * [配置预建的AI协作者](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)
+* [请求查看者](/help/quicksilver/ai-in-workfront/ai-collaborators/request-reviewer.md)
+* [上下文摘要生成器](/help/quicksilver/ai-in-workfront/ai-collaborators/context-summarizer.md)
+* [生产专家](/help/quicksilver/ai-in-workfront/ai-collaborators/production-specialist.md)
+* [版本比较器](/help/quicksilver/ai-in-workfront/ai-collaborators/version-comparer.md)
+* [元数据管理器](/help/quicksilver/ai-in-workfront/ai-collaborators/metadata-manager.md)

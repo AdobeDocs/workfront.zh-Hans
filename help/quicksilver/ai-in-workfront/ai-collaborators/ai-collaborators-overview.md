@@ -16,7 +16,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
 workflow-type: tm+mt
 source-wordcount: '153'
 ht-degree: 2%
@@ -27,7 +27,7 @@ AI协作者是AI代理，您可以通过与分配人员相同的方式将其分�
 
 可用的AI协作者类型包括AI审阅者、工作代理和项目协调员。
 
-对于工作代理，您可以从支持的外部平台、预建的AI协作者（如接收协调员）或CX Enterprise Coworker协作者（如果您的组织启用了Adobe CX Coworker）连接代理。 Adobe Native选项不需要外部平台凭据。 有关选项的列表，请参阅[配置预构建的AI协作者](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)。
+对于工作代理，您可以从支持的外部平台、预建的AI Collaborator（如请求查看者）或CX Enterprise Coworker Collaborator（如果您的组织启用了Adobe CX Coworker）连接代理。 Adobe Native选项不需要外部平台凭据。 有关选项的列表，请参阅[配置预构建的AI协作者](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)。
 
 ## 正在工作的AI协作者
 
