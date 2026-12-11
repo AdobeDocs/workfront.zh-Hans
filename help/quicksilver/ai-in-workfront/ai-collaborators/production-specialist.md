@@ -33,11 +33,11 @@ ht-degree: 5%
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] 许可证</td> 
-   <td><p>[！UICONTROL标准版]</p></td> 
+   <td><p>[!UICONTROL 标准版]</p></td> 
   </tr> 
   <tr> 
    <td>访问级别配置</td> 
-   <td><p>您必须是[！UICONTROL系统管理员]或组管理员才能配置生产专家。</p><p>使用生产专家无需特定的访问级别。</p></td> 
+   <td><p>您必须是[!UICONTROL 系统管理员]或组管理员才能配置生产专家。</p><p>使用生产专家无需特定的访问级别。</p></td> 
   </tr> 
   </tbody> 
 </table>
