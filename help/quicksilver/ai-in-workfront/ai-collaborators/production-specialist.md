@@ -6,10 +6,10 @@ description: 了解预建AI Collaborator的生产专家如何根据任务列表�
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
+source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
 workflow-type: tm+mt
-source-wordcount: '430'
-ht-degree: 5%
+source-wordcount: '461'
+ht-degree: 4%
 ---
 # 生产专家
 
@@ -33,11 +33,11 @@ ht-degree: 5%
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] 许可证</td> 
-   <td><p>[!UICONTROL 标准版]</p></td> 
+   <td><p>[！UICONTROL标准版]</p></td> 
   </tr> 
   <tr> 
    <td>访问级别配置</td> 
-   <td><p>您必须是[!UICONTROL 系统管理员]或组管理员才能配置生产专家。</p><p>使用生产专家无需特定的访问级别。</p></td> 
+   <td><p>您必须是[！UICONTROL系统管理员]或组管理员才能配置生产专家。</p><p>使用生产专家无需特定的访问级别。</p></td> 
   </tr> 
   </tbody> 
 </table>
@@ -48,8 +48,14 @@ ht-degree: 5%
 
 ## 先决条件
 
+<!--
+becky check me: Added the Firefly entitlement and credits and Coworker prerequisites from the Slack thread in #ai-collaborators (Dec 11). Confirm the wording of "Firefly entitlement and credits", which is not used elsewhere in the docs.
+-->
+
 * 必须先由Workfront管理员启用生产专家，然后才能使用它。
 * 您的组织必须使用新的文档体验。 有关详细信息，请参阅[Adobe云存储概述](/help/quicksilver/review-and-approve-work/esm-overview.md)。
+* 贵组织必须拥有Adobe Firefly权利和Adobe Firefly积分。
+* 贵组织必须启用Adobe CX Coworker。 有关详细信息，请参阅[Workfront中的CX Enterprise Coworker概述](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)。
 * 您必须拥有足够的CX Enterprise Coworker积分，才能执行生产专家使用的操作。
 
 ## 配置生产专家
