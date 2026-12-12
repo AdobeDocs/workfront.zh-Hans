@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1283'
+source-wordcount: '1294'
 ht-degree: 1%
 ---
 # Adobe Workfront Planning访问概述
@@ -176,13 +176,13 @@ ht-degree: 1%
 
   >[!IMPORTANT]
   >
-  >规划许可证和工作流许可证可协同工作，以授予用户访问Workfront的权限。
+  >* 规划许可证和工作流许可证可协同工作，以授予用户访问Workfront的权限。
   >
-  >您可以在Workflow和Planning之间为用户授予不同级别的访问权限，但Workflow许可证不得低于Planning许可证。
+  >* 您可以在Workflow和Planning之间为用户授予不同级别的访问权限，但如果Workflow许可证与Planning许可证的数量匹配，则Workflow许可证不得低于Planning许可证。
   >
-  >例如，如果组织购买的Planning和Workflow许可证数量不匹配，您可以为用户提供Workflow Standard许可证和Planning Contributor许可证，但不能为他们提供Workflow Contributor许可证和Planning Standard许可证。
+  >* 例如，如果组织购买了数量匹配的Planning和Workflow许可证，您可以为用户提供Workflow Standard许可证和Planning Contributor许可证，但不能为他们提供Workflow Contributor许可证和Planning Standard许可证。
   >
-  >如果用户必须访问工作流或Planning，则工作流许可证类型不能为空。
+  >* 如果用户必须访问工作流或Planning，则工作流许可证类型不能为空。
 
 有关详细信息，请参阅使用Adobe Workfront Planning时的[许可证类型概述](/help/quicksilver/planning/access/license-type-overview.md)。
 

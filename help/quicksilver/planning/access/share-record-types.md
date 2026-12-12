@@ -22,9 +22,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1530'
+source-wordcount: '1523'
 ht-degree: 1%
 ---
 
@@ -187,7 +187,20 @@ Old:
 
     例如，如果某人拥有工作区的“Contribute”权限，则您可以将其权限更改为要查看的特定记录类型。 但是，如果他们具有工作区的查看权限，则无法向他们授予对任何记录类型的Contribute权限。
 
-* 无法删除工作区中人员的记录类型的访问权限。 如果每个人都至少拥有工作区的查看权限，则每个人都至少对所有记录类型具有查看权限。
+<!--
+* Depending on which environment you access record types, the following might be true: (***********and change indent below*******:)
+-->
+
+* <!--In the Production environment,--> 无法删除工作区中人员的记录类型的访问权限。 如果每个人都至少拥有工作区的查看权限，则每个人都至少对所有记录类型具有查看权限。
+
+<!--
+
+<div class="preview">
+
+* In the Preview environment, you can restrict access to a record type from people that have permissions to access the workspace. 
+
+</div>
+-->
 
 * 您可以在内部与以下实体共享记录类型：
 
@@ -217,7 +230,11 @@ Old:
 
    ![具有继承权限的记录类型的权限：](assets/permissions-for-record-types-with-inherited-permissions-on.png)
 
-1. （可选）在&#x200B;**谁具有访问权限**&#x200B;区域中，默认情况下选中&#x200B;**工作区中的每个人都可以查看**&#x200B;选项。  所有对工作区具有“查看”或更高权限的用户都可以查看记录类型。
+   <!--new screen shot above-->
+
+   默认情况下已选中&#x200B;**工作区中的每个人都可以查看**&#x200B;选项。  所有对工作区具有“查看”或更高权限的用户都可以查看记录类型。
+
+   <!--1. <span class="preview"> Expand the drop-down menu for granting access, and select Only invited people can access.</span>-->
 
 1. （可选）单击&#x200B;**继承的权限**&#x200B;选项下的用户数，以查看从工作区继承权限的用户、团队、组、公司或工作角色。
 
@@ -225,9 +242,9 @@ Old:
    >
    >您无法从继承的权限列表中删除单个实体。
 
-1. （可选且视情况而定）如果要与特定实体共享记录类型，并授予他们与工作区已存在的记录类型不同的访问权限，请执行以下操作：
+1. （可选且有条件） <!--reword this when "Only invited people..." is added-->如果要与特定实体共享记录类型，并授予他们与工作区已不同的记录类型访问权限，请执行以下操作：
 
-   1. 从&#x200B;**继承权限**&#x200B;下拉菜单中选择&#x200B;**禁用**。
+   1. Select **从**&#x200B;继承权限&#x200B;**下拉菜单中禁用**。
 
       >[!TIP]
       >
@@ -237,6 +254,8 @@ Old:
    1. （可选）与组、团队、角色或公司共享时，将鼠标悬停在实体名称上，然后单击向右箭头以展开正在接收权限的用户列表。
 
       ![与组](assets/share-record-type-with-group-expanding-arrow-highlighted.png)共享记录类型
+
+      <!--new screen shot above-->
 
    1. 选择权限级别。
 
