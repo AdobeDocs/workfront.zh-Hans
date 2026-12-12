@@ -23,9 +23,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1108'
+source-wordcount: '1130'
 ht-degree: 0%
 ---
 # 层次结构和痕迹导航概述
@@ -55,6 +55,7 @@ ht-degree: 0%
 
 * 您最多可以为一个工作区创建5个层次结构。
 * 在一个层次结构中最多可以连接4个记录和对象类型。
+* 记录类型之间的连接进一步传输到这些类型记录之间的连接。 您可以在它们的痕迹导航<!--<span class="preview">or the hierarchy map tab</span>-->中查看记录连接。
 * 在工作区层次结构中，只能连接以下对象类型：
   * 记录属于您正在构建层次的工作区的类型。
   * Workfront项目。 无法将Workfront项目添加为其他记录类型的父项。 它们始终是层级中的最后一个对象类型。
@@ -106,6 +107,15 @@ ht-degree: 0%
 例如，如果您创建一个层次结构并将促销活动与战术连接，然后与活动连接，则当您导航到层次结构中连接的任何类型的记录时，可以查看该记录在该层次结构中的位置。 如果记录显示在多个工作区中，则您可以查看每个工作区中的路径，在痕迹导航中以工作区名称开头。
 
 ![痕迹导航](assets/breadcrumbs-on-activities-planning-only.png)
+
+<!--
+<div class="preview">
+
+In addition, you can view connections between records in the hierarchy map on the Connections tab of a record. For information, see [Manage the record page](/help/quicksilver/planning/records/manage-the-record-page.md). 
+
+</div>
+
+-->
 
 请考虑以下事项：
 

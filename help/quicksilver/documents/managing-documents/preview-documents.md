@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '380'
-ht-degree: 5%
+source-wordcount: '453'
+ht-degree: 4%
 ---
 # 预览文档
 
@@ -81,6 +81,8 @@ ht-degree: 5%
    * 如果尚未准备文档以供审阅，则它将显示在新的浏览器选项卡中。
    * 如果您已准备文档以供审阅，则验证查看器将打开以显示文档。
 
+   您可以在新的浏览器选项卡中预览尚未准备好进行审阅的.pdf文件。 您浏览器的PDF设置可能会改为下载文件。
+
    下列文件格式无法在预览窗口中显示：
 
    * .mp4
@@ -89,13 +91,15 @@ ht-degree: 5%
    * .png
    * .tiff
    * .plain
-   * .pdf
+     <!--* .pdf - this Hub request asked for this to be removed: 29778450-->
 
 ## 在新建文档区域中预览文档
 
 如果您的组织使用Adobe云存储，则在访问Workfront中的文档时，您将看到新的文档区域。 有关Adobe云存储的更多信息，请参阅[Adobe云存储概述](/help/quicksilver/review-and-approve-work/esm-overview.md)。
 
-无法预览某些文件格式。
+&lt;！—！ — 无法预览某些文件格式。  — 此中心请求要求删除此内容：29778450 — 要求将此内容替换为下面的语句 — >
+
+某些文件格式无法显示在新“文档”区域的预览窗口中。 这些限制与使用预览在浏览器选项卡中打开文档不同。
 
 +++展开以查看不支持的文件格式来预览文档。
 

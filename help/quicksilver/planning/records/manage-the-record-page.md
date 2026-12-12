@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1791'
+source-wordcount: '1792'
 ht-degree: 0%
 ---
 
@@ -342,7 +342,7 @@ Old:
 
 
 1. 要显示所有字段，请展开页面查看下拉菜单，然后选择&#x200B;**所有字段**。
-1. （可选）单击&#x200B;**新详细信息**&#x200B;以添加新页面并对其进行自定义，然后执行以下操作：
+1. （可选）单击&#x200B;**新建详细信息**&#x200B;以添加新的详细信息页面并对其进行自定义，然后执行以下操作：
 
    1. 在&#x200B;**创建视图**&#x200B;框中，为新详细信息页面视图添加名称，然后单击&#x200B;**创建**。
    1. 将鼠标悬停在视图中的字段上，然后单击字段左侧的&#x200B;**隐藏字段**&#x200B;图标![隐藏字段图标](assets/hide-field-in-details-page-icon.png)以隐藏该字段。
@@ -440,9 +440,8 @@ To view connected records in the record hierarchy map:
 
 1. (Optional) Save or share the exported file.
 
--->
-
 </div>
+-->
 
 <!--
 

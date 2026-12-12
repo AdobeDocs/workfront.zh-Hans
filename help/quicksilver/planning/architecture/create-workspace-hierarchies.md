@@ -28,7 +28,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
 source-wordcount: '973'
 ht-degree: 1%
@@ -51,9 +51,17 @@ ht-degree: 1%
 
 如果两个记录类型之间的连接尚不存在，则可以在设置层次结构时创建该连接。 定义后，该层级将在工作区内的相关记录类型之间建立结构化路径。
 
-层级会为其各自的记录生成痕迹导航，这些痕迹导航会显示在它们的标题中。 这样，用户就可以在工作流的任何阶段了解自己在层级中的位置。
+层次结构会为其各自的记录生成痕迹导航<!--<span class="preview"> and hierarchy maps </span>-->，这些记录会显示在它们的标题中。 这样，用户就可以在工作流的任何阶段了解自己在层级中的位置。
 
 有关层次结构和痕迹导航的一般信息，请参阅[层次结构和痕迹导航概述](/help/quicksilver/planning/architecture/hierarchy-and-breadcrumb-overview.md)。
+
+<!--
+<div class="preview">
+
+For information about record hierarchies, see [Manage the record page layout](/help/quicksilver/planning/records/manage-the-record-page.md). 
+
+</div>
+-->
 
 ## 访问权限要求
 
@@ -122,7 +130,7 @@ ht-degree: 1%
 
    ![未选择字段的新层次结构框](assets/new-hierarchy-modal-without-connecte-fielf-selected.png)
 
-1. 单击&#x200B;**选择连接的字段**&#x200B;以指示连接两个对象的字段。
+1. 单击&#x200B;**Select连接的字段**&#x200B;以指示哪个字段连接两个对象。
 1. （视情况而定）如果有多个连接字段，请从列表中选择一个，
 
    或
@@ -138,14 +146,14 @@ ht-degree: 1%
 1. （视情况而定）如果要添加新连接，请执行以下操作：
 
    1. 在&#x200B;**名称**&#x200B;框中添加已连接字段的名称。
-   1. 从以下连接类型中选择：
+   1. Select中的以下连接类型：
 
       * **多对多**
       * **一对多**
       * **多对一**
       * **一对一**
 
-   1. 选择以下记录外观类型之一：
+   1. Select出现以下记录类型之一：
 
       * **名称和图像**
       * **名称**
@@ -175,6 +183,14 @@ ht-degree: 1%
 
    * 该层次结构已添加到工作区的&#x200B;**层次结构**&#x200B;部分。
    * 当您转到记录的页面时，填充连接字段的记录在其痕迹导航中显示所有连接。
+
+   <!--
+   <div class="preview">
+
+   * The hierarchy map is created for the record's Connections page. For information, see [Manage the record page layout](/help/quicksilver/planning/records/manage-the-record-page.md).
+   
+   </div>
+   -->
 
    >[!NOTE]
    >

@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '6329'
+source-wordcount: '6351'
 ht-degree: 1%
 ---
 <!--
@@ -185,6 +185,7 @@ Old:
 * 在生产环境中，新添加的字段已添加并在所有表视图中可见。
 
   <span class="preview">在“预览”环境中，新添加的字段作为隐藏字段添加到包含这些字段的所有表视图中。 新字段在您用于添加它们的视图中可见。</span>
+* 有关记录字段的完整注意事项列表，请参阅[Workfront规划字段概述](/help/quicksilver/planning/fields/fields-overview.md)。
 
 ## 通过连接记录类型创建字段
 
@@ -310,6 +311,10 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
     -->
 
    >[!IMPORTANT]
+   >
+   >* 每个记录类型的字段名称必须唯一。
+   >
+   ><!--* <span class="preview">Field names cannot contain brackets, parentheses, colons, braces, or formula expressions.</span>-->
    >
    >* 保存字段后，无法更改该字段的字段类型。
    >

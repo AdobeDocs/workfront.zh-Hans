@@ -23,9 +23,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '485'
+source-wordcount: '542'
 ht-degree: 2%
 ---
 # Workfront Planning字段概述
@@ -53,9 +53,30 @@ ht-degree: 2%
   * [编辑字段设置](/help/quicksilver/planning/fields/edit-fields.md)
   * [删除字段](/help/quicksilver/planning/fields/delete-fields.md)
 
+* 字段名称对于记录类型是唯一的。
+
+<!--
+<div class="preview">
+
+* Field names have the following restrictions: 
+
+    * They cannot contain brackets, parentheses, colons, braces.
+    * They cannot contain formula expressions. For information, see [Formula fields](/help/quicksilver/planning/fields/formula-fields.md).
+
+</div>
+-->
+
 * 与记录类型关联的字段可用于与该类型的所有记录相关联。<!--will this change and will the fields be available for other record types, too?! Also, the next bullet might need to change too if this one changes -->
 
 * 无法将与记录类型关联的字段添加到其他记录类型。<!-- this will change when they open the Field library tab when creating a field-->
+
+* 添加到全局记录类型的字段会自动添加到先前在其中导入该记录类型的辅助工作区。
+
+<div class="preview">
+
+* 添加到记录类型的辅助工作区的字段仅存在于辅助工作区中。 它们不会添加到全局记录类型的主工作区。
+
+</div>
 
 * 您可以通过以下方式手动或自动创建字段：
 
@@ -101,7 +122,7 @@ ht-degree: 2%
 
 * 无法从Workfront访问Workfront Planning字段。
 
-* 只有在将记录类型与Workfront对象类型连接并从Workfront对象添加链接或查找字段时，才能从Workfront Planning访问Workfront字段。 有关信息，请参阅[连接记录类型](/help/quicksilver/planning/architecture/connect-record-types.md)。
+* 仅当将记录类型与Workfront对象类型连接并添加来自Workfront对象的链接或查找字段时，才能从Workfront Planning访问Workfront对象的字段。 有关信息，请参阅[连接记录类型](/help/quicksilver/planning/architecture/connect-record-types.md)。
 
 * 如果您拥有工作区的“管理”权限以及该字段所属的记录类型，则可以查看和更新您或任何其他用户创建的字段的设置。
 
