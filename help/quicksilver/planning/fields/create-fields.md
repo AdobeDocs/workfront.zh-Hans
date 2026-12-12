@@ -723,7 +723,7 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
      >
      >如果公式的结果与所选格式不匹配，则字段将显示错误消息。
 
-1. 
+1. &#x200B;
    * 更新&#x200B;**字段访问权限**&#x200B;字段以指示您希望其他用户对此字段具有的权限。
 
 1. 单击&#x200B;**创建**。

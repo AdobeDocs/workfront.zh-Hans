@@ -191,7 +191,7 @@ Old:
 * Depending on which environment you access record types, the following might be true: (***********and change indent below*******:)
 -->
 
-* <!--In the Production environment,--> 无法删除工作区中人员的记录类型的访问权限。 如果每个人都至少拥有工作区的查看权限，则每个人都至少对所有记录类型具有查看权限。
+* &#x200B;<!--In the Production environment,--> 无法删除工作区中人员的记录类型的访问权限。 如果每个人都至少拥有工作区的查看权限，则每个人都至少对所有记录类型具有查看权限。
 
 <!--
 
