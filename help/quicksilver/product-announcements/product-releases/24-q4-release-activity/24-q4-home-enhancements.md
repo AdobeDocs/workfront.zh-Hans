@@ -70,7 +70,7 @@ ht-degree: 0%
 
 有关详细信息，请参阅[开始使用优先级](/help/quicksilver/workfront-basics/priorities/get-started-with-priorities.md)
 
-[观看此功能的视频演示](https://video.tv.adobe.com/v/3434848/){target=_blank}
+[观看此功能的视频演示](https://video.tv.adobe.com/v/3510323?captions=chi_hans){target=_blank}
 
 ## 在24.10中弃用旧版主页体验
 
