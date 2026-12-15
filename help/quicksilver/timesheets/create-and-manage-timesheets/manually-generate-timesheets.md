@@ -22,13 +22,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: dbb2e1aee18e6435a79ee2071f0bd5ba84ce2af3
+source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
 workflow-type: tm+mt
-source-wordcount: 405
-ht-degree: 4%
-
+source-wordcount: '370'
+ht-degree: 5%
 ---
-
 # 手动生成工时表
 
 要使您对时间表用户档案所做的更改反映在当前时间表中，必须首先删除现有时间表，然后手动生成新时间表。 您可以在“设置”的“时间表”区域或“诊断”区域中手动生成时间表，如本文所述。
@@ -83,10 +81,7 @@ ht-degree: 4%
 
    如果要生成特定组使用的时间表，请单击&#x200B;**组**，然后单击该组的名称。
 
-1. 单击&#x200B;**周期性工时表**。
-1. 单击&#x200B;**更多**&#x200B;图标![更多图标](assets/more-icon.png)，然后单击&#x200B;**生成时间表**。
-
-1. 在时间表配置文件列表顶部，单击系统级时间表配置文件的&#x200B;**更多**&#x200B;图标![更多图标](assets/more-icon.png)，或单击组时间表配置文件的&#x200B;**更多**，然后单击&#x200B;**生成时间表**。
+1. 单击&#x200B;**时间表配置文件**，然后单击&#x200B;**生成时间表**。
 
    新时间表最多可为与时间表配置文件关联的用户创建两个时间段。
 

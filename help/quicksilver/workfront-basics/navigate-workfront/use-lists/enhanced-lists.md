@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
+source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
 workflow-type: tm+mt
-source-wordcount: '4276'
+source-wordcount: '4295'
 ht-degree: 1%
 ---
 # 使用增强列表
@@ -99,6 +99,7 @@ Adobe Workfront的某些区域提供了增强列表。 这些列表使用表格�
 | 讨论区管理员视图 | 讨论区>管理员视图 |
 | Adobe云存储上的文档 | 项目，任务，问题，项目组合，项目，模板，模板任务>文档 |
 | 方案计划<!--and initiatives-->的列表 | 主菜单>方案 |
+| 时间表配置文件和小时类型的列表 | <ul><li>设置>时间表和小时数>时间表配置文件</li><li>设置>时间表和小时>小时类型</li></ul> |
 
 <!--
 | Lists of goals and progress indicators | <ul><li>Main Menu > Goals</li><li>Main Menu > Goals > Progress Indicators</li></ul> |
