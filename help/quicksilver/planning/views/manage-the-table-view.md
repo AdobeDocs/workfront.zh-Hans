@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
+source-git-commit: d6b8847675bdda4450ffbd635019881090626e4c
 workflow-type: tm+mt
-source-wordcount: '4450'
+source-wordcount: '4451'
 ht-degree: 2%
 ---
 # 管理表视图
@@ -362,7 +362,7 @@ Old:
      * 上次修改者
      * 记录 ID
    * 公式字段和查找字段具有与其字段格式对应的聚合。
-   * <span class="preview">在列底部应用聚合器后，如果应用了分组，则聚合器将应用于整个列值（在表底部）和每个分组的底部。</span>
+   * <span class="preview">在列底部应用聚合器后，聚合器将应用于整个列值（在表底部），如果应用了分组，则在与分组相同的行中应用。</span>
    * 列级别<span class="preview">或组级别</span>聚合器显示计算屏幕上加载的所有记录（而非所有可用记录）时的结果。
 
 

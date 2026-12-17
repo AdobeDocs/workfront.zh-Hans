@@ -35,9 +35,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 473ca817dc86415a268b95428abe20f34539c8c9
+source-git-commit: d6b8847675bdda4450ffbd635019881090626e4c
 workflow-type: tm+mt
-source-wordcount: '8298'
+source-wordcount: '8290'
 ht-degree: 1%
 ---
 # 编辑项目
@@ -205,7 +205,7 @@ Old:
 
    或
 
-   从项目列表中选择一个或多个项目，然后单击列表顶部的&#x200B;**编辑**&#x200B;图标![编辑图标](assets/edit-icon.png)。
+   从项目列表中选择一个或多个项目，然后单击&#x200B;**编辑** ![编辑图标](assets/edit-icon.png)。
 
    有关批量编辑项目的更多信息，请参阅本文中的[批量编辑项目](#edit-projects-in-bulk)部分。
 
