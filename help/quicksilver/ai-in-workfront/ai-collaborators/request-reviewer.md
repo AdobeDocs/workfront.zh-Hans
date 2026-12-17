@@ -2,20 +2,20 @@
 user-type: administrator
 product-area: system-administration;setup
 title: 请求查看者
-description: 了解请求查看者（一个预构建的AI协作者）如何检查请求中是否缺少信息、信息不明确或不一致。
+description: 了解请求查看者（预建的AI协作者）如何检查请求中缺少或不一致的信息。
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '529'
+source-wordcount: '527'
 ht-degree: 3%
 ---
 # 请求查看者
 
 <div class="preview">本页上的信息介绍了尚未公开发布的功能。 它仅在“预览”环境中对所有客户可用。</div>
 
-请求查看者是一个预构建的AI协作者，用于检查请求的详细信息、自定义表单和附件，以查找缺失、不明确或不一致的信息。 它发布反馈或在获得用户批准的情况下进行更改。
+请求查看者是一个预建的AI Collaborator，用于检查请求的详细信息、自定义表单和附件以查找缺失或不一致的信息。 它发布反馈或在获得用户批准的情况下进行更改。
 
 有关预建AI协作者的详细信息，请参阅[配置预建AI协作者](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)。
 
@@ -33,11 +33,11 @@ ht-degree: 3%
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] 许可证</td> 
-   <td><p>[!UICONTROL 标准版]</p></td> 
+   <td><p>[！UICONTROL标准版]</p></td> 
   </tr> 
   <tr> 
    <td>访问级别配置</td> 
-   <td><p>您必须是[!UICONTROL 系统管理员]或组管理员才能配置请求查看者。</p><p>使用“请求查看者”无需特定的访问级别。</p></td> 
+   <td><p>您必须是[！UICONTROL系统管理员]或组管理员才能配置请求查看者。</p><p>使用“请求查看者”无需特定的访问级别。</p></td> 
   </tr> 
   </tbody> 
 </table>

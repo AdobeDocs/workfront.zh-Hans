@@ -2,20 +2,20 @@
 user-type: administrator
 product-area: system-administration;setup
 title: 上下文摘要生成器
-description: 了解上下文摘要生成器（预建AI协作器）如何汇总Workfront Planning记录并将摘要作为更新发布到其连接的Workfront对象上。
+description: 了解上下文摘要生成器（一个预建的AI协作器）如何汇总对Workfront Planning记录的更改并将摘要发布到该记录的连接项目中。
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '388'
+source-wordcount: '386'
 ht-degree: 4%
 ---
 # 上下文摘要生成器
 
 <div class="preview">本页上的信息介绍了尚未公开发布的功能。 它仅在“预览”环境中对所有客户可用。</div>
 
-上下文摘要生成器是一个预建的AI Collaborator，它汇总Workfront Planning记录并将摘要作为更新发布到其连接的Workfront对象中。 每次汇总Planning记录时，连接的对象都会收到有关更改的更新。 这样可使简短的信息顺流而下，从而不会在Workfront Planning和Workfront之间丢失上下文。
+上下文摘要生成器是一个预建的AI Collaborator，它汇总对Workfront Planning记录的更改并将摘要发布到该记录的连接项目中。 每次汇总Planning记录时，连接的对象都会收到有关更改的更新。 这样可使简短的信息顺流而下，从而不会在Workfront Planning和Workfront之间丢失上下文。
 
 有关预建AI协作者的详细信息，请参阅[配置预建AI协作者](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)。
 
@@ -33,11 +33,11 @@ ht-degree: 4%
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] 许可证</td> 
-   <td><p>[!UICONTROL 标准版]</p></td> 
+   <td><p>[！UICONTROL标准版]</p></td> 
   </tr> 
   <tr> 
    <td>访问级别配置</td> 
-   <td><p>您必须是[!UICONTROL 系统管理员]或组管理员才能启用上下文摘要生成器。</p></td> 
+   <td><p>您必须是[！UICONTROL系统管理员]或组管理员才能启用上下文摘要生成器。</p></td> 
   </tr> 
   </tbody> 
 </table>

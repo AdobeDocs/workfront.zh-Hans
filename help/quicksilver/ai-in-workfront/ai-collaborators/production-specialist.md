@@ -2,11 +2,11 @@
 user-type: administrator
 product-area: system-administration;setup
 title: 生产专家
-description: 了解预建AI Collaborator的生产专家如何根据任务列表的大小创建图像大小调整版本。
+description: 了解作为预建AI Collaborator的生产专家如何根据任务描述中的规范调整上传图像的大小。
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
 source-wordcount: '461'
 ht-degree: 4%
@@ -15,7 +15,7 @@ ht-degree: 4%
 
 <div class="preview">本页上的信息介绍了尚未公开发布的功能。 它仅在“预览”环境中对所有客户可用。</div>
 
-生产专家是一个预先构建的AI协作者，可生成所需各种大小的图像，因此设计人员不必手动调整图像大小。 它会创建调整大小版本，大小以任务列表为单位。
+生产专家是一个预先构建的AI协作者，可生成所需各种大小的图像，因此设计人员不必手动调整图像大小。 它根据任务描述中的规范调整上传图像的大小。
 
 有关预建AI协作者的详细信息，请参阅[配置预建AI协作者](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)。
 
@@ -33,11 +33,11 @@ ht-degree: 4%
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] 许可证</td> 
-   <td><p>[!UICONTROL 标准版]</p></td> 
+   <td><p>[！UICONTROL标准版]</p></td> 
   </tr> 
   <tr> 
    <td>访问级别配置</td> 
-   <td><p>您必须是[!UICONTROL 系统管理员]或组管理员才能配置生产专家。</p><p>使用生产专家无需特定的访问级别。</p></td> 
+   <td><p>您必须是[！UICONTROL系统管理员]或组管理员才能配置生产专家。</p><p>使用生产专家无需特定的访问级别。</p></td> 
   </tr> 
   </tbody> 
 </table>
