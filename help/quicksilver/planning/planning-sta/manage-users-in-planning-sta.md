@@ -19,9 +19,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 794654629c4ae17208182ce05ff7a1211bf9ec64
 workflow-type: tm+mt
-source-wordcount: '835'
+source-wordcount: '850'
 ht-degree: 0%
 ---
 
@@ -80,10 +80,27 @@ ht-degree: 0%
 
 在Workfront Planning中作为独立产品使用访问级别时，请考虑以下事项：
 
+<!--* In the Production environment: modify indent here*******-->
+
 * 您不能在Workfront Planning中创建或修改访问级别。 它们已预配置。
 
-* 在将用户作为Workfront产品的管理员添加到Adobe Admin Console后，他们会自动分配到Workfront Planning中的此访问级别，并且无法在Planning中编辑其访问级别。
-* 将用户添加到Admin Console后，您只能将Planning Standard访问级别分配给Planning中的用户。 这是您可以手动分配给用户的唯一访问级别。
+* 将用户添加到Adobe Admin Console后，系统会自动将用户分配到Workfront Planning中的此访问级别，并且无法在Planning中编辑其访问级别。 将用户作为管理员添加到Adobe Admin Console时，会自动将他们分配为Planning中的系统管理员。
+* 在将Planning标准访问级别添加到Admin Console后，您只能将其分配给Planning中的用户。 这是您可以手动分配给用户的唯一访问级别。
+
+<!--
+<div class="preview">
+
+* In the Preview environment:
+
+    * You can configure and assign custom access levels in Workfront Planning. 
+
+    * After you add a user to the Adobe Admin Console, you can assign them a custom access level in Planning. 
+    * You can only assign a Planning Standard license to an access level in Planning. This is the only license available to assign to an access level in Planning when purchased as a standalone product. 
+
+        For information, see [Manage your instance of Adobe Workfront Planning as a standalone product](/help/quicksilver/planning/planning-sta/manage-planning-sta-instance.md). 
+
+</div>
+-->
 
 ## 在Workfront Planning中作为独立产品管理用户
 
@@ -113,7 +130,7 @@ ht-degree: 0%
    * **姓氏**：与您添加到Admin Console中的姓名相同。
    * **电子邮件地址（用户名）**：您添加到Admin Console的电子邮件相同。
    * **用户处于活动状态**：要指示用户处于活动状态，可以登录Workfront Planning并可以分配给记录，请打开该设置。
-   * **访问级别**：为非管理员用户选择Planning Standard。 这是唯一的选择。
+   * **访问级别**：非管理员用户的Select Planning Standard。 这是唯一的选择。
 
      >[!TIP]
      >
@@ -131,16 +148,16 @@ ht-degree: 0%
 1. （可选）要编辑现有用户，请执行下列操作之一：
 
    * 将鼠标悬停在列表中的用户名上，然后单击&#x200B;**更多**&#x200B;菜单![更多](assets/more-menu.png) > **编辑用户**
-   * 在列表中选择用户，然后单击页面底部蓝色工具栏上的&#x200B;**编辑用户**。
+   * Select列表中的用户，然后单击页面底部蓝色工具栏上的&#x200B;**编辑用户**。
 1. （可选）要删除用户，请执行下列操作之一：
 
    * 将鼠标悬停在列表中的用户名上，然后单击&#x200B;**更多**&#x200B;菜单![更多](assets/more-menu.png) > **删除用户**
-   * 在列表中选择团队，然后单击页面底部蓝色工具栏上的&#x200B;**删除用户**
+   * Select列表中的团队，然后单击页面底部蓝色工具栏上的&#x200B;**删除用户**
 1. 单击&#x200B;**删除**&#x200B;以进行确认。
 1. （可选）要停用用户，请执行以下操作之一：
 
    * 将鼠标悬停在列表中的用户名上，然后单击&#x200B;**更多**&#x200B;菜单![更多](assets/more-menu.png) > **停用**
-   * 在列表中选择团队，然后单击页面底部蓝色工具栏上的&#x200B;**取消激活**
+   * 在列表中Select团队，然后单击页面底部蓝色工具栏上的&#x200B;**取消激活**
 1. 单击&#x200B;**停用**&#x200B;以确认。
 
    要保留您工作的历史记录，我们建议停用而不是删除用户。

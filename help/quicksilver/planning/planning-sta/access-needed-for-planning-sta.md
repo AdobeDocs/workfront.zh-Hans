@@ -9,9 +9,9 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 794654629c4ae17208182ce05ff7a1211bf9ec64
 workflow-type: tm+mt
-source-wordcount: '1037'
+source-wordcount: '1049'
 ht-degree: 2%
 ---
 <!--
@@ -35,6 +35,13 @@ recommendations: noDisplay, noCatalog
 >
 >有关与Adobe Workfront Workflow包一起购买时的Workfront Planning的信息，请参阅[Adobe Workfront Planning入门](/help/quicksilver/planning/general/planning-overview.md)。
 
+<!--
+<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
+
+<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+-->
+
+
 本文介绍Adobe Workfront Planning作为独立产品使用的许可证、访问级别和用户功能。
 
 ## Workfront规划包
@@ -48,7 +55,7 @@ recommendations: noDisplay, noCatalog
 下表描述了每个包中包含的内容：
 
 | 规划功能 | 选择 | Prime | Ultimate |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 规划、编排、活动管理 | ✓ | ✓ | ✓ |
 | Unlimited工作区 | ✓ | ✓ | ✓ |
 | 每个工作区的记录数 | 25,000 | 500,000 | 1,000,000 |
@@ -99,22 +106,22 @@ this is not available for Planning STA:
 下表说明了作为独立产品购买时，Workfront Planning中的每个Planning许可证类型及其功能：
 
 | 功能/许可证类型 | 规划管理员 | 规划标准 |
-|---|---|---|
+| --- | --- | --- |
 | 访问级别说明 | 完全系统访问 | 可以管理工作区和内容 |
 | 主菜单中的规划区域 | ✔ | ✔ |
 | 主菜单中的用户区域 | ✔ | 仅查看 |
 | 主菜单中的请求区域 | ✔ | ✔ |
-| 主菜单中的设置区域 | ✔ |   |
+| 主菜单中的设置区域 | ✔ | |
 | 管理工作区及其内容 | ✔ | ✔ |
 | 与团队共享Planning数据 | ✔ | ✔ |
 | 提交请求 | ✔ | ✔ |
-| 创建或编辑用户 | ✔ |   |
+| 创建或编辑用户 | ✔ | |
 | 查看用户列表 | ✔ | 仅查看 |
-| 设置>团队 | ✔ |   |
-| 设置>登录身份 | ✔ |   |
-| 设置>自定义季度 | ✔ |   |
-| 设置>系统>客户信息 | ✔ |   |
-| 设置>系统>首选项 | ✔ |   |
+| 设置>团队 | ✔ | |
+| 设置>登录身份 | ✔ | |
+| 设置>自定义季度 | ✔ | |
+| 设置>系统>客户信息 | ✔ | |
+| 设置>系统>首选项 | ✔ | |
 
 有关分配用户访问级别的信息，请参阅[作为独立产品在Adobe Workfront Planning中管理用户](/help/quicksilver/planning/planning-sta/manage-users-in-planning-sta.md)。
 
@@ -182,7 +189,11 @@ Managing your Adobe Workfront Planning instance is similar to managing an Adobe 
 
 ## 为Planning配置独立产品的访问级别
 
-当您作为独立产品购买Planning时，访问级别是内置的，并且无法为Planning用户配置它们。
+<!--In the Production environment,--> 当您作为独立产品购买Planning时，访问级别是内置的，并且无法为Planning用户配置它们。
+
+<!--
+<span class="preview">In the Preview environment, you can configure custom access levels for users which you can assign.</span>
+-->
 
 要向用户分配访问级别，请以Planning管理员的身份执行以下操作：
 
@@ -191,9 +202,9 @@ Managing your Adobe Workfront Planning instance is similar to managing an Adobe 
   存在以下情况：
 
   * 作为管理员添加到Adobe Console中的用户将在Workfront Planning中获得Planning管理员访问权限级别。
-  * 作为用户添加到Adobe Console中的用户，可以在Workfront Planning中为其分配Planning标准访问级别。 这是在Workfront Planning中作为独立产品分配给新用户的唯一可用访问权限。
+  * 作为用户添加到Adobe Console的用户可以在Workfront Planning中为其访问级别分配Planning Standard许可证。 这是可在Workfront Planning中作为独立产品分配给新用户的唯一许可证。
 
-有关详细信息，请参阅[管理用户](/help/quicksilver/planning/planning-sta/manage-users-in-planning-sta.md)。
+有关详细信息，请参阅[在Adobe Workfront Planning中作为独立产品管理用户](/help/quicksilver/planning/planning-sta/manage-users-in-planning-sta.md)。
 
 ## 在Workfront Planning中作为独立产品授予权限
 
