@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: d6b8847675bdda4450ffbd635019881090626e4c
 workflow-type: tm+mt
-source-wordcount: '1788'
+source-wordcount: '1790'
 ht-degree: 1%
 ---
 <!--add also Group and Company when they are available-->
@@ -235,9 +235,9 @@ Old:
      * 在Workfront Planning中显示的已连接记录字段的名称。
    * 记录显示在各自的工作区和记录类型下。
 
-   项目![&#128279;](assets/planning-section-on-project.png)的计划部分
+   项目](assets/planning-section-on-project.png)的![计划部分
 
-1. （可选）单击“显示所有连接”**&#x200B;**&#x200B;可显示所有连接的记录类型，包括未连接记录的记录类型。 默认情况下，不显示没有连接记录的记录类型。
+1. （可选）单击“显示所有连接”****&#x200B;可显示所有连接的记录类型，包括未连接记录的记录类型。 默认情况下，不显示没有连接记录的记录类型。
 1. 单击记录卡以显示有关记录的更多信息。 此时将显示记录预览框。
 1. （可选）开始修改记录预览框中的字段。 您的更改会自动保存。
 1. （可选）单击预览框右上角的&#x200B;**在新标签中打开**&#x200B;图标![在新标签中打开详细信息](assets/open-details-in-a-new-tab-icon.png)以打开记录的详细信息页面。 此时将在Workfront Planning中打开记录的详细信息页面。
@@ -346,7 +346,7 @@ Old:
 将打开Workfront Planning记录详细信息预览框。
 1. 查看或编辑有关记录的信息，或单击&#x200B;**在新标签中打开**&#x200B;图标![在新标签中打开记录](assets/open-details-in-a-new-tab-icon.png)以打开记录详细信息页面。
 
-1. （可选）从Workfront中的自定义表单中，单击记录上的&#x200B;**删除**&#x200B;图标![删除图标](assets/remove-icon.png)以将其从Planning连接字段中删除，并将其与Workfront对象断开连接。
+1. （可选）从Workfront中的自定义表单中，单击记录名称旁边的&#x200B;**删除**&#x200B;图标![删除图标](assets/remove-icon.png)，将其从Planning连接字段中删除，并将其与Workfront对象断开连接。
 Workfront对象与Planning记录断开连接，并且从Workfront中删除所有查找信息。
 
 1. 单击&#x200B;**保存更改**&#x200B;以保存自定义表单以及您对Workfront对象所做的任何其他更改。
