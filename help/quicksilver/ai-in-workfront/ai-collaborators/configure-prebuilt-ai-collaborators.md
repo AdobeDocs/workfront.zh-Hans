@@ -6,9 +6,9 @@ description: 作为Adobe Workfront管理员，您可以配置来自Adobe的预�
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 8efc808098eab9ae86e792dbbac00430121616d8
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '746'
+source-wordcount: '756'
 ht-degree: 3%
 ---
 # 配置预建的AI协作者
@@ -70,7 +70,7 @@ becky check me: Updated the steps below for the new Add Collaborator page. Confi
 
 <div class="preview">
 
-从&#x200B;**添加协作者**&#x200B;页面打开预建的AI协作者。 在&#x200B;**Adobe Native Collaborators**&#x200B;下，单击要配置的协作者，如&#x200B;**请求审阅者**&#x200B;或&#x200B;**CX Coworker**。 一些预建协作者列在&#x200B;**准备使用**&#x200B;下，您可以在其中通过切换打开它们。
+从&#x200B;**添加协作者**&#x200B;页面打开预建的AI协作者。 在&#x200B;**Adobe Native Collaborators**&#x200B;下，单击要配置的协作者，如&#x200B;**请求审阅者**&#x200B;或&#x200B;**CX Enterprise Coworker**。 一些预建协作者列在&#x200B;**准备使用**&#x200B;下，您可以在其中通过切换打开它们。
 
 有关“详细信息”和“触发器”区域的步骤，请参阅[在预览环境中配置Collaborator](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment)。
 
@@ -82,13 +82,13 @@ becky check me: Updated the steps below for the new Add Collaborator page. Confi
 
 ### CX Enterprise Coworker {#cx-enterprise-coworker}
 
-由Adobe Agent Orchestrator提供支持的CX Enterprise Coworker代理。
+使用Adobe CX Enterprise Coworker完成工作请求。
 
 有关详细信息，请参阅[Workfront中的CX Enterprise Coworker概述](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)。
 
 ### 请求查看者 {#request-reviewer}
 
-请求审阅者检查请求的详细信息、自定义表单和附件，以查找缺失、不明确或不一致的信息。 它发布反馈或在获得用户批准的情况下进行更改。
+请求查看者检查请求的详细信息、自定义表单和附件，以查找缺少或不一致的信息。 它发布反馈或在获得用户批准的情况下进行更改。
 
 有关详细信息，请参阅[请求审阅者](/help/quicksilver/ai-in-workfront/ai-collaborators/request-reviewer.md)。
 
@@ -113,7 +113,7 @@ becky check me: Added the next section for the Ready to use collaborators, which
 
 ### 上下文摘要生成器 {#context-summarizer}
 
-上下文摘要生成器汇总了市场活动，并将摘要作为更新发布到其连接的项目中。 它让短暂的信息流向下游流动，因此上下文不会分散。 它可以帮助活动经理和项目经理保持项目团队处于最新状态，而无需编写报告。
+上下文汇总程序汇总对Workfront Planning记录的更改，并将汇总发布到该记录的连接项目。 它让短暂的信息流向下游流动，因此上下文不会分散。 它有助于记录经理和项目经理使项目团队保持最新状态，而无需编写报告。
 
 要求：Workfront项目和Workfront计划项目必须连接到Planning记录。 必须触发上下文摘要生成器才能运行。
 
@@ -121,7 +121,7 @@ becky check me: Added the next section for the Ready to use collaborators, which
 
 ### 生产专家 {#production-specialist}
 
-生产专家可以生成所需大小的图像，因此设计人员不必手动调整图像大小。 它会创建调整大小版本，大小以任务列表为单位。
+生产专家可以生成所需大小的图像，因此设计人员不必手动调整图像大小。 它根据任务描述中的规范调整上传图像的大小。
 
 要求：用户必须将生产专家分配给任务或问题。
 
@@ -129,7 +129,7 @@ becky check me: Added the next section for the Ready to use collaborators, which
 
 ### 版本比较器 {#version-comparer}
 
-版本比较器比较文档的两个版本，以便项目团队可以更快地移动内容，而不是手动发现差异。 它提供更改内容的简短摘要。
+版本比较器比较文档的两个版本，以便项目团队可以更快地移动内容，而不是手动发现差异。 它将最新文档版本与先前版本进行比较，并将注释与更改摘要进行比较。
 
 要求：文档必须具有多个版本。
 
@@ -137,7 +137,7 @@ becky check me: Added the next section for the Ready to use collaborators, which
 
 ### 元数据管理器 {#metadata-manager}
 
-元数据管理器可帮助营销团队在工作时查找、标记和标记文档，而不是在工作流程后期查找、标记和标记文档。 它建议可搜索的图像元数据，并在应用它之前询问。
+元数据管理器可帮助营销团队在工作时查找、标记和标记文档，而不是在工作流程后期查找、标记和标记文档。 它建议可搜索的图像元数据，然后在用户批准后应用它。
 
 要求：上传文档时，元数据管理器可用。 用户必须从工具栏中触发它。
 

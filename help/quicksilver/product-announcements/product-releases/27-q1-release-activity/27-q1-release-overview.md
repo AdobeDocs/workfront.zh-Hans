@@ -5,9 +5,9 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '2796'
+source-wordcount: '2793'
 ht-degree: 1%
 ---
 
@@ -240,7 +240,7 @@ ht-degree: 1%
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">配置请求查看者预构建AI协作器</a></p>
                 <p>[!BADGE Concurrent release]{type=Neutral}</p>
-                <p>管理员现在可以将Request Reviewer（预建AI协作器）配置为工作代理，以检查问题中是否缺少信息、信息不明确或不一致。</p>
+                <p>管理员现在可以将Request Reviewer（预建AI Collaborator）配置为工作代理，以检查问题中是否缺少信息或信息不一致。</p>
             </td>
             <td><p>2026年11月12日</p></td>
             <td><p>2026年11月12日</p></td>
@@ -260,7 +260,7 @@ ht-degree: 1%
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">工作代理：Adobe本机支持</a></p>
                 <p>[!BADGE Concurrent release]{type=Neutral}</p>
-                <p>您现在可以创建使用CX Enterprise Coworker collaborator（由CX Enterprise Coworker Agent Orchestrator提供支持的Adobe代理）的工作代理，而无需配置外部平台或输入外部凭据。</p>
+                <p>您现在可以创建使用CX Enterprise Coworker collaborator的工作代理，该程序使用Adobe CX Enterprise Coworker完成工作请求，而无需配置外部平台或输入外部凭据。</p>
             </td>
             <td><p>2026年11月12日</p></td>
             <td><p>2026年11月12日</p></td>

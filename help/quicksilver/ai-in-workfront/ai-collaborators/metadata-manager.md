@@ -2,20 +2,20 @@
 user-type: administrator
 product-area: system-administration;setup
 title: 元数据管理器
-description: 了解预建AI协作器元数据管理器如何在应用之前为图像和任务建议可搜索的元数据。
+description: 了解元数据管理器（预建的AI协作器）如何建议可搜索的图像元数据，然后在用户批准后应用它。
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '447'
+source-wordcount: '448'
 ht-degree: 4%
 ---
 # 元数据管理器
 
 <div class="preview">本页上的信息介绍了尚未公开发布的功能。 它仅在“预览”环境中对所有客户可用。</div>
 
-元数据管理器是一个预建的AI协作器，可帮助营销团队在工作进行中查找、标记和标记文档，而不是在工作流程的后期查找、标记和标记文档。 它建议可搜索的图像元数据，并在应用它之前询问。
+元数据管理器是一个预建的AI协作器，可帮助营销团队在工作进行中查找、标记和标记文档，而不是在工作流程的后期查找、标记和标记文档。 它建议可搜索的图像元数据，然后在用户批准后应用它。
 
 有关预建AI协作者的详细信息，请参阅[配置预建AI协作者](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)。
 
