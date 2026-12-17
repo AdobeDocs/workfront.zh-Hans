@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 19024c853245ac50d6935ecb999ba611ee5db091
 workflow-type: tm+mt
-source-wordcount: '3998'
+source-wordcount: '4104'
 ht-degree: 0%
 ---
 # Adobe Workfront Planning 2027年第一季度发布活动
@@ -28,6 +28,18 @@ ht-degree: 0%
 本文介绍了在2027年第一季度发行的Workfront Planning功能。
 
 有关为Adobe Workfront Planning发布的所有功能的列表，请参阅[Adobe Workfront Planning发布活动：文章索引](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md)。
+
+## 固定并解析记录注释线程
+
+>[!NOTE]
+>
+>预览： 2026年12月16日
+>生产快速发布： 2027年1月20日
+>适用于所有人的生产： 2027年1月21日
+
+您现在可以在Planning中固定和解析注释线程。 将跟帖固定在“更新”区域的顶部，或从顶部消息的“更多”菜单中解析跟帖，以使其隐藏在所有查看者的注释流中。 已解析的线程在取消解析之前是只读的，您可以使用更新选项卡中的过滤器来显示它们。
+
+有关信息，请参阅[管理记录备注](/help/quicksilver/planning/records/manage-record-comments.md)。
 
 ## 直接在表单生成器中编辑请求表单标题和描述
 
@@ -298,7 +310,7 @@ Planning现在支持多达100,000条记录的记录类型，并提高了性能�
 我们对在列表视图中复制视图的功能进行了以下更新：
 
 * 新选项&#x200B;**复制**&#x200B;允许您复制没有编辑权限的视图。 这些视图可以包括系统视图或与您共享的视图。 “复制”选项始终会复制原始视图设置，而不包括您对该视图所做的任何更改。 复制的视图将保存在“我的视图”中。
-* **带有首选项的复制**&#x200B;的选项已重命名为带有我的更改的复制&#x200B;**&#x200B;**。 此选项仅适用于已更改的系统视图，或与您共享的已更改视图。 复制的视图将保存在“我的视图”中。
+* **带有首选项的复制**&#x200B;的选项已重命名为带有我的更改的复制&#x200B;****。 此选项仅适用于已更改的系统视图，或与您共享的已更改视图。 复制的视图将保存在“我的视图”中。
 * 您现在可以复制您管理的视图。 这在以前是不可能的。
 
 此功能在Planning中记录的已连接项目页面上可用。
