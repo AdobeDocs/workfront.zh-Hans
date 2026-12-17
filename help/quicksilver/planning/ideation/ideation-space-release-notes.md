@@ -12,9 +12,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: ea962a3458b52b2bd7f18f5922930b4929dd9440
+source-git-commit: 794654629c4ae17208182ce05ff7a1211bf9ec64
 workflow-type: tm+mt
-source-wordcount: '239'
+source-wordcount: '377'
 ht-degree: 0%
 ---
 
@@ -27,6 +27,23 @@ ht-degree: 0%
 本文介绍了在&#x200B;**构思空间Beta**&#x200B;期间为Workfront Planning的构思空间发布的功能。 创意空间开放Beta计划于2026年11月12日至2027年2月1日之间运行。
 
 对于Adobe Workfront Planning版本，请参阅[Adobe Workfront Planning版本活动：文章索引](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md)。
+
+## 重新设计的构思空间主页
+
+>[!NOTE]
+>
+>可供Ideation Space测试版客户预览和生产环境使用： 2026年12月16日
+
+创意空间主页具有新布局。 包括以下更新：
+
+* 在创建画布时，将播放一段简短演示如何使用构思空间的视频。
+* “创建新画布”拼贴现在显示在“最近使用的画布”的左侧，替换了居中显示的“启动新画布”按钮。
+* 页面标题和描述现在左对齐。
+* “所有画布”列表还会显示项目数并添加一个筛选器选项。 它具有新的“已连接”和“已与列共享”，因此您可以看到哪些画布已链接到记录以及它们与谁共享。
+* 已从“所有画布”列表中删除“大小”列。
+
+有关信息，请参阅[在构思空间](/help/quicksilver/planning/ideation/create-briefs-in-ideation-space.md)中创建简述。
+
 
 ## Adobe Workfront Planning中构思空间的新主页区域
 
