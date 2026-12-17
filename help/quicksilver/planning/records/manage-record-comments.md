@@ -28,18 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
+source-git-commit: 273457594a82375d699e8cfccf5e2db8b788b66e
 workflow-type: tm+mt
-source-wordcount: '884'
+source-wordcount: '1080'
 ht-degree: 0%
 ---
 # 管理记录注释
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">此页面上高亮显示的信息引用了尚未公开的功能。 它仅在“预览”环境中对所有客户可用。 在发布到“预览”版之后，启用了“快速发布”的客户的生产环境中每月还会提供相同的功能。</span>
+
+<span class="preview">有关快速发布的信息，请参阅[为您的组织启用或禁用快速发布](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)。</span>
+
 
 {{planning-important-intro}}
 
@@ -238,15 +238,18 @@ Old:
 
    ![表格视图中的新评论图标](assets/new-comment-icon-in-table-view-highlighted.png)
 
-   <!--
-   1. <span class="preview">(Optional) To organize comments, click the **More** icon ![More menu icon](assets/more-menu.png) to the right of the comment, then click one of the following:</span>
-      * <span class="preview">**Pin**: Pinned threads display at the top of the Comments area. Only the original comment in a thread can be pinned.</span>
-      * <span class="preview">**Resolve**: Resolved comments are hidden from the Comments area. You cannot edit, delete, like, or pin comments that are marked as Resolved.</span>
-      * <span class="preview">**Unresolve**: This is available only when you previously resolved a comment.</span>
-      * <span class="preview">**Unpin thread**: This is available only when you previously pinned a thread.</span>
-   1. <span class="preview">(Optional and conditional) If you marked comments as resolved but you consider that there needs to be more interaction on them, click the **Filter** icon in the upper-right corner of the **Comments** area and deselect the **Hide resolved comments** setting.</span>
-      <span class="preview">For more information, see [Update work](/help/quicksilver/workfront-basics/updating-work-items-and-viewing-updates/update-work.md).</span>
-   -->
+
+1. <span class="preview">（可选）要整理评论，请单击评论右侧的&#x200B;**更多**&#x200B;图标![更多菜单图标](assets/more-menu.png)，然后单击以下图标之一：</span>
+
+   * <span class="preview">**针**：钉住的线程显示在“评论”区域的顶部。 只能固定线程中的原始注释。</span>
+   * <span class="preview">**Resolve**：已解析的注释在“注释”区域中隐藏。 您无法编辑、删除、赞或固定标记为已解决的评论。</span>
+   * <span class="preview">**取消解析**：仅当您之前已解析评论时可用。</span>
+   * <span class="preview">**取消固定线程**：这仅在您之前固定线程时可用。</span>
+
+1. <span class="preview">（可选且有条件）如果您将评论标记为已解决，但认为需要更多交互操作，请单击&#x200B;**评论**&#x200B;区域右上角的&#x200B;**筛选器**&#x200B;图标，并取消选择&#x200B;**隐藏已解决的评论**&#x200B;设置。</span>
+
+   <span class="preview">有关详细信息，请参阅[更新工作](/help/quicksilver/workfront-basics/updating-work-items-and-viewing-updates/update-work.md)。</span>
+
 
 1. （可选）单击评论右上角的&#x200B;**更多**&#x200B;图标![更多菜单](assets/more-menu.png)，然后单击&#x200B;**删除**&#x200B;以删除评论。
 1. （可选）单击&#x200B;**隐藏评论**&#x200B;图标![隐藏评论图标](assets/hide-comments-icon.png)以关闭右侧面板。

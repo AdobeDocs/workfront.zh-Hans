@@ -4,9 +4,9 @@ description: 2027年第一季度管理员增强功能
 author: Becky
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: a4449aa9bb4f50e8bb84d12d8ff79b0bed36a141
+source-git-commit: 19024c853245ac50d6935ecb999ba611ee5db091
 workflow-type: tm+mt
-source-wordcount: '1127'
+source-wordcount: '1179'
 ht-degree: 0%
 ---
 
@@ -129,6 +129,19 @@ For more information, see [Share a company](/help/quicksilver/workfront-basics/g
 管理员现在可以创建公式常量：可在计算字段中引用的全局定义的可重用表达式。 在&#x200B;**设置** > **自定义Forms** > **公式常量**&#x200B;中定义一次表达式，然后在多个自定义表单的计算字段中使用{CONST:constantName}语法引用该表达式，而不会重复计算逻辑。 公式常量还可以引用其他公式常量。
 
 <!-- NEEDS HELP LINK: the CSV release note has an empty link "For more information, see []()." Add the article before publishing. -->
+
+## 时间表配置文件和小时类型列表的界面更新
+
+>[!NOTE]
+>
+>预览： 2026年11月19日
+>生产快速发布： 2026年11月19日
+>适用于所有人的生产： 2026年11月19日
+>[!BADGE 超出计划]{type=Neutral}
+
+我们更新了“设置”部分中时间表配置文件和小时类型列表的外观，并将其转换为增强列表。
+
+有关信息，请参阅[使用增强列表](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md)。
 
 ## 可用于Workfront Planning的环境升级
 
