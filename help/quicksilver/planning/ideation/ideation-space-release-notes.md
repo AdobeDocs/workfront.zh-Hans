@@ -12,7 +12,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 794654629c4ae17208182ce05ff7a1211bf9ec64
+source-git-commit: 4957f3f7f5c299a052244809ed80d805a24c2a99
 workflow-type: tm+mt
 source-wordcount: '377'
 ht-degree: 0%
@@ -27,6 +27,21 @@ ht-degree: 0%
 本文介绍了在&#x200B;**构思空间Beta**&#x200B;期间为Workfront Planning的构思空间发布的功能。 创意空间开放Beta计划于2026年11月12日至2027年2月1日之间运行。
 
 对于Adobe Workfront Planning版本，请参阅[Adobe Workfront Planning版本活动：文章索引](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md)。
+
+<!--
+
+## Brief on canvas 
+
+>[!NOTE]
+>
+>Preview and Production environments for Ideation space beta customers: January 7, 2027
+>
+
+An Ideation space brief now displays as a first-class artifact on the canvas with a persistent panel in the lower-left corner.  
+
+For information, see [Create briefs in the Ideation space](/help/quicksilver/planning/ideation/create-briefs-in-ideation-space.md).  
+
+-->
 
 ## 重新设计的构思空间主页
 

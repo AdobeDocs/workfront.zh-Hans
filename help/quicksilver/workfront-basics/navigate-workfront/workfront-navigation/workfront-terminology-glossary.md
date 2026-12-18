@@ -62,9 +62,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: 4957f3f7f5c299a052244809ed80d805a24c2a99
 workflow-type: tm+mt
-source-wordcount: '22041'
+source-wordcount: '22070'
 ht-degree: 0%
 ---
 # [!DNL Adobe Workfront]术语词汇表
@@ -1788,6 +1788,15 @@ The designated full time equivalency for users. A full-time user should have 100
    <p>将问题转化为任务或项目时，被指定为问题的[!UICONTROL 主要联系人]的用户将成为项目或任务的[!UICONTROL 转化后的问题发起人]。 如果问题的[!UICONTROL 主要联系人]在问题转化后更新，则在转化发生时，[!UICONTROL 转化后的问题发起人]将保留为该问题的[!UICONTROL 主要联系人]。 另请参阅本文中的“[!UICONTROL 转换的问题发起人]”。</p> 
    </td> 
   </tr>
+<tr>
+<td>
+<p>[!UICONTROL 主文件夹]</p>
+</td>
+<td>
+<p>与存储Adobe云存储文档的任务问题项目关联的主文档文件夹。</p>
+<p>审核日志会记录对主文件夹所做的任何更改。</p>
+</td>
+</tr>
   <tr> 
    <td>[!UICONTROL 优先级]</td> 
    <td>可分配给任务、问题或项目的值以指定其重要性。 </td> 
