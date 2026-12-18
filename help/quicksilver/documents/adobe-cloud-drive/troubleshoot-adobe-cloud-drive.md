@@ -22,9 +22,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 19e1a78a32429ddba173583bf56af8acc5d72eb0
+source-git-commit: 96f041052606397bfb36b715ee358a66671d74b8
 workflow-type: tm+mt
-source-wordcount: '1073'
+source-wordcount: '1169'
 ht-degree: 0%
 ---
 # Adobe Cloud Drive疑难解答
@@ -85,6 +85,22 @@ ht-degree: 0%
 
 * **Mac：**&#x200B;按住Cmd并拖动现有菜单栏图标以重新排列或移除它们，从而为Adobe Cloud Drive图标创建空间。
 * **Windows：**&#x200B;单击任务栏中的向上箭头（**显示隐藏图标**）以查找Adobe Cloud Drive图标，然后将其拖动到可见区域。
+
+### Adobe Cloud Drive在Finder中的位置下不可见（仅限Mac）
+
+**可能的原因：**
+
+* 已为Adobe Cloud Drive选择&#x200B;**从侧栏删除**。
+* 在Finder的侧栏设置中，**云存储**&#x200B;处于未选中状态。
+
+**解决方案：**
+
+1. 打开&#x200B;**Finder**&#x200B;窗口，然后从菜单栏中选择&#x200B;**Finder >设置……**（或旧macOS版本的&#x200B;**首选项……**）。
+1. Select **侧栏**&#x200B;选项卡。
+1. 在&#x200B;**位置**&#x200B;下，选中&#x200B;**云存储**&#x200B;旁边的框。
+1. 如果已选中&#x200B;**云存储**，请取消选中它，等待几秒钟，然后再次选中它以刷新边栏。
+1. 打开新的Finder窗口，并检查&#x200B;**Adobe Cloud Drive**&#x200B;是否显示在&#x200B;**位置**&#x200B;下。
+
 
 ### 项目未显示或缺少某些项目
 
@@ -205,7 +221,7 @@ ht-degree: 0%
 
 有关许可证问题、项目访问问题或特定于组织的配置，请与Workfront管理员联系。
 
-要与Adobe支持共享日志，请按照[运行Adobe日志收集器工具](https://helpx.adobe.com/cn/creative-cloud/apps/troubleshoot/diagnostics-repair-tools/run-log-collector-tool.html)中的步骤操作。
+要与Adobe支持共享日志，请按照[运行Adobe日志收集器工具](https://helpx.adobe.com/creative-cloud/apps/troubleshoot/diagnostics-repair-tools/run-log-collector-tool.html)中的步骤操作。
 
 ## 最佳做法
 
