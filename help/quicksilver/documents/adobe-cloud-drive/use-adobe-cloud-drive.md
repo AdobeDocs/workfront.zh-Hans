@@ -21,9 +21,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 19e1a78a32429ddba173583bf56af8acc5d72eb0
+source-git-commit: 973e66b9cc729b72980b3dacef52fc0ee38dc898
 workflow-type: tm+mt
-source-wordcount: '3955'
+source-wordcount: '3968'
 ht-degree: 1%
 ---
 # 使用Adobe Cloud Drive
@@ -314,7 +314,10 @@ Adobe Cloud Drive支持计算机上安装的应用程序可以打开的任何文
 1. 右键单击该文件并选择&#x200B;**版本历史记录**。
 1. Select版本以查看其可用详细信息和缩略图。
 
-   如果文件没有以前的版本，则显示&#x200B;**没有以前的版本**。 缩略图可能不适用于每个文件或版本。
+>[!TIP]
+>
+>单击“版本历史记录”面板顶部的“刷新”按钮![“刷新”按钮图标](assets/refresh-icon.png)查看最新更新。
+
 
 ### 编辑版本信息
 
@@ -324,7 +327,11 @@ Adobe Cloud Drive支持计算机上安装的应用程序可以打开的任何文
 1. 输入&#x200B;**版本名称**&#x200B;或&#x200B;**描述**。
 1. 选择&#x200B;**保存**。
 
-   更新后的信息将保存并在您重新打开“版本历史记录”时显示。
+>[!TIP]
+>
+>单击书签图标![书签图标](assets/bookmark-icon.png)以标记版本。 文件名用作版本名称，稍后可以使用&#x200B;**编辑版本信息**&#x200B;更改此名称。
+
+
 
 ### 还原到早期版本
 

@@ -21,9 +21,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: eb8e99bec12b161958e9127e28ef208de7a0c2cf
 workflow-type: tm+mt
-source-wordcount: '532'
+source-wordcount: '552'
 ht-degree: 4%
 ---
 # 安装Adobe云驱动器
@@ -91,7 +91,7 @@ ht-degree: 4%
 
 1. 使用您的 Adobe ID 登录。
 1. 在&#x200B;**常规**&#x200B;下载列表中，找到&#x200B;**Adobe云驱动器**。
-1. 选择操作系统的安装程序：
+1. Select适用于您的操作系统的安装程序：
 
    * **macOS：**&#x200B;适用于Mac（ARM64或英特尔）的Adobe Cloud Drive
    * **Windows：**&#x200B;适用于Windows （x64或ARM64）的Adobe云驱动器
@@ -131,6 +131,11 @@ ht-degree: 4%
 
 * **macOS：**&#x200B;位于&#x200B;**位置**&#x200B;下的Finder侧边栏中，作为&#x200B;**Adobe Cloud Drive**。
 * **Windows：**&#x200B;在&#x200B;**此电脑**&#x200B;下的文件资源管理器中，作为&#x200B;**Adobe云驱动器**。
+
+>[!NOTE]
+>
+>在Mac上，用户在安装后首次选择位置下的Adobe云驱动器时，必须单击查找器中的启用。
+
 
 您应该看到Adobe云存储项目在驱动器中作为文件夹列出。
 
