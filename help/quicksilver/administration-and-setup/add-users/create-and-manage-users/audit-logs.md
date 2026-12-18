@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
+source-git-commit: 4957f3f7f5c299a052244809ed80d805a24c2a99
 workflow-type: tm+mt
-source-wordcount: '1589'
+source-wordcount: '1661'
 ht-degree: 3%
 ---
 # 审核日志概述
@@ -92,10 +92,13 @@ ht-degree: 3%
 * [汇率](#exchange-rate)
 * [组](#group)
 * [工作角色](#job-role)
+* [Portfolio转换](#portfolio-conversion)
+* [主要文件夹](#primary-folder)
 * [优先级](#priority)
 * [项目偏好设置](#project-preference)
 * [严重性](#severity)
 * [状态](#status)
+* [沙盒刷新](#sandbox-refresh)
 * [任务和问题首选项](#tasks-issues-preferences)
 * [用户](#user)
   <!--* [Login Attempt](#login-attempt)-->
@@ -292,6 +295,17 @@ Business Rules仅适用于已购买Ultimate Workfront包的客户。 有关详�
 
 有关配置工作角色的更多信息，请参阅[创建和管理工作角色](../../../administration-and-setup/set-up-workfront/organizational-setup/create-manage-job-roles.md)。
 
+### 项目组合转换
+
+产品组合转换为使用企业存储时的记录。
+
+有关信息，请参阅[Adobe云存储概述](/help/quicksilver/review-and-approve-work/esm-overview.md)。
+
+### 主要文件夹
+
+记录创建、重命名、移动、删除和共享对与任务、问题项目（存储Adobe云存储文档）关联的主文档文件夹所做的更改。
+
+
 <!--
 
 ### Login Attempt {#login-attempt}
@@ -391,6 +405,10 @@ When a Workfront administrator uses Log In As, the resulting login audit entry d
 * 删除问题严重程度
 
 有关配置工作角色的更多信息，请参阅[创建或自定义问题严重程度](../../../administration-and-setup/customize-workfront/creating-custom-status-and-priority-labels/create-customize-issue-severities.md)。
+
+### 沙盒刷新
+
+记录沙盒刷新的计划和取消。 它不记录刷新的完成。
 
 ### 状态 {#status}
 
