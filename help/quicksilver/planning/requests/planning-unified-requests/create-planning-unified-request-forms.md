@@ -22,9 +22,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ea962a3458b52b2bd7f18f5922930b4929dd9440
+source-git-commit: 4cf202e9fcb76213cce2c7d3bc1f2db38149ac92
 workflow-type: tm+mt
-source-wordcount: '974'
+source-wordcount: '977'
 ht-degree: 5%
 ---
 
@@ -122,7 +122,12 @@ ht-degree: 5%
 | 自定义表单 | |
 | 优先级 | |
 
-> **注意：**&#x200B;更改&#x200B;**操作**&#x200B;将清除所有已配置的字段，并仅显示新选择的字段。 在填写其他设置之前，请先选择操作。
+> **注意：**&#x200B;在“创建单个任务”和“创建单个问题”之间切换操作会刻意保留兼容的共享字段（父项目、任务接受者、优先级），并仅清除目标对象类型无效的字段。<!--from Clint G in slack: https://workfront.slack.com/archives/C0CSDVBLXV3/p1797287893591089-->
+
+<!--
+Old, not accurate: 
+Changing the **Action** clears any fields you already configured and shows only the fields for the new selection. Choose the action before you fill in the other settings.
+-->
 
 ## &#x200B;4. 共享表单
 
