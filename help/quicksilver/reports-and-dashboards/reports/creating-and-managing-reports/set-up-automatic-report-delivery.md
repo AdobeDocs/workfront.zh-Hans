@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3e9220d91f998644cd5b2a7e1ec83cdd903119af
+source-git-commit: 675f08797e28f3006fe11a0dec10e595d325d6b5
 workflow-type: tm+mt
-source-wordcount: '1355'
+source-wordcount: '1424'
 ht-degree: 3%
 ---
 # 计划自动报表提交
@@ -102,7 +102,7 @@ ht-degree: 3%
    >
    >要在任何给定时间手动发送报告，请转到报告，然后单击&#x200B;**报告操作** > **发送报告** > **立即发送**。
 
-1. 选择&#x200B;**重复传送**&#x200B;选项卡。
+1. Select **重复传送**&#x200B;选项卡。
 1. （视情况而定）要修改现有的重复报告传送，请在对话框右侧的&#x200B;**重复传送**&#x200B;部分中选择报告传送。
 1. 指定以下信息：
 
@@ -132,7 +132,7 @@ ht-degree: 3%
      </tr> 
      <tr> 
       <td role="rowheader"> <p>格式化</p> </td> 
-      <td> <p>选择所传送报表的格式：</p> 
+      <td> <p>Select您要用于传送报表的格式：</p> 
        <ul> 
         <li> <p>HTML</p> </li> 
         <li> <p>PDF</p> <p>如果选择PDF，则可以使用显示的其他<strong>纸张大小</strong>和<strong>方向</strong>选项来格式化输出。</p> </li> 
@@ -150,31 +150,31 @@ ht-degree: 3%
      </tr> 
      <tr> 
       <td role="rowheader"> <p>重复</p> </td> 
-      <td> <p>选择应每天、每周还是每月提交报表。</p> </td> 
+      <td> <p>Select应每天、每周还是每月提交报表。</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader"> <p>重复，每当</p> </td> 
-      <td> <p>选择您希望投放重复的频率。 您为此选项选择的值基于<strong>重复</strong>下拉列表中选择的选项。</p> </td> 
+      <td> <p>Select您希望投放重复的频率。 您为此选项选择的值基于<strong>重复</strong>下拉列表中选择的选项。</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader"> <p>时间</p> </td> 
-      <td> <p>选择一天中投放的发送时间。</p> <p>提示：由于系统加载可能会影响报表交付时间，因此计划时间与实际交付时间之间可能会有长达24小时的延迟。 如果您需要在特定时间之前提交报表，我们建议在所需时间之前安排提交。 通常，我们建议至少先在需要投放日期的前一天安排投放。</p> </td> 
+      <td> <p>Select在一天中发送投放的时间。</p> <p>提示：由于系统加载可能会影响报表交付时间，因此计划时间与实际交付时间之间可能会有长达24小时的延迟。 如果您需要在特定时间之前提交报表，我们建议在所需时间之前安排提交。 通常，我们建议至少先在需要投放日期的前一天安排投放。</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader"> <p>重复，在</p> </td> 
       <td> <p>当<strong>重复</strong>选项设置为<strong>每周</strong>或<strong>每月</strong>时，此选项可用：</p> 
        <ul> 
-        <li> <p>当<strong>重复</strong>选项设置为<strong>每周</strong>时：选择发送投放的每周日期。</p> </li> 
-        <li> <p>当<strong>重复</strong>选项设置为<strong>每月</strong>时：选择发送投放的日期是当月的某一天、一周的某一天还是当月的最后一天（这些选项利用您在<strong>开始日期</strong>字段中选择的日期）。</p> </li> 
+        <li> <p>当<strong>Repeats</strong>选项设置为<strong>Weekly</strong>时：发送投放的每周日期Select。</p> </li> 
+        <li> <p>当<strong>重复</strong>选项设置为<strong>每月</strong>时：Select发送投放的日期是当月的某一天、一周的某一天还是当月的最后一天（这些选项利用您在<strong>开始日期</strong>字段中选择的日期）。</p> </li> 
        </ul> </td> 
      </tr> 
      <tr> 
       <td role="rowheader"> <p>开始时间</p> </td> 
-      <td>选择计划投放开始日期。</td> 
+      <td>Select计划投放的开始日期。</td> 
      </tr> 
      <tr> 
       <td role="rowheader"> <p>结束日期</p> </td> 
-      <td><p>选择计划投放结束的日期。</p> <p>注：从创建或更新交货规则之日算起，结束日期不能超过13个月。</p></td> 
+      <td><p>Select是计划投放结束的日期。</p> <p>注：从创建或更新交货规则之日算起，结束日期不能超过13个月。</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader"><p>活动</p></td> 
@@ -191,7 +191,7 @@ ht-degree: 3%
 >
 >处理计划报表以进行提交时，计划报表受内部时间限制。 如果报告发送时间超过限制，您将收到通知，并且无论剩余任何计划提交，都将不再提交报告。 要继续发送报告，首先尝试通过过滤器和视图减小报告的大小，然后创建新的计划提交。
 >
->如果您使用计划报表交付通过BI工具分析Workfront数据，我们建议您改用Workfront Data Connect 。 有关详细信息，请参阅[Workfront Data Connect概述](/help/quicksilver/reports-and-dashboards/data-lake/data-lake-overview.md)。
+>如果您使用计划报表交付通过BI工具分析Workfront数据，我们建议改用Workfront Data Connect 。 有关详细信息，请参阅[Workfront Data Connect概述](/help/quicksilver/reports-and-dashboards/data-lake/data-lake-overview.md)。
 
 ## 删除计划报表提交
 
@@ -203,31 +203,16 @@ ht-degree: 3%
 
 1. 在屏幕顶部，单击&#x200B;**报告操作**，然后从出现的下拉列表中&#x200B;**发送报告**。 显示&#x200B;**发送报告**&#x200B;对话框。
 
-1. 选择&#x200B;**重复传送**&#x200B;选项卡。
+1. Select **重复传送**&#x200B;选项卡。
 1. 在对话框右侧的&#x200B;**重复传送**&#x200B;部分中，单击要删除的计划传送。
 1. 在&#x200B;**重复传送**&#x200B;详细信息部分中，单击&#x200B;**删除**。
 
 1. 单击&#x200B;**删除**&#x200B;以确认。
 
-<!--
-## Video walk-through
+## 计划报表以在沙盒环境中交付
 
-View the following video to learn how to schedule a report delivery. This video was recorded in Workfront Classic. However, the content also applies to the new Workfront experience.
+计划报表在沙盒环境中交付与计划报表在生产环境中交付完全相同。
 
-[ ![Video walkthrough of report delivery](assets/video-walk-through--350x197.png)](https://workfront-video.wistia.com/medias/45jffmll62)
-
-
-<h2 data-mc-conditions="QuicksilverOrClassic.Draft mode">Additional information</h2>
--->
-
-<!--
-<p data-mc-conditions="QuicksilverOrClassic.Draft mode">See also:</p>
--->
-
-<!--
-  <li data-mc-conditions="QuicksilverOrClassic.Draft mode"><a href="https://one.workfront.com/s/learningpath2/workfront-reporting-20Y0z000000blhLEAQ" target="_blank">Learning Path for reports and dashboards</a> </li>
-  -->
-
-<!--
-  <p data-mc-conditions="QuicksilverOrClassic.Draft mode"><a href="https://one.workfront.com/s/basic-report-creation-program">Basic Report Creation Program for the new Workfront experience</a> </p>
-  -->
+>[!NOTE]
+>
+>您可以在沙盒环境中配置计划报告交付，并通过环境升级将其移动到另一个环境。 您不能直接从沙盒环境发送要交付的报告。 有关详细信息，请参阅[在Workfront环境之间移动对象的概述（环境升级）](/help/quicksilver/administration-and-setup/set-up-workfront/workfront-testing-environments/environment-promotion-in-wf.md)。
