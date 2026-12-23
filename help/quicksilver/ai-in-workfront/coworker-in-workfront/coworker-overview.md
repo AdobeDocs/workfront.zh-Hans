@@ -10,9 +10,9 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: e33b4264741f952524f84c192da1cf7ace1eaac3
+source-git-commit: 24dc4011a3326821fde5dc955cdf13da46b0d2b8
 workflow-type: tm+mt
-source-wordcount: '291'
+source-wordcount: '342'
 ht-degree: 0%
 ---
 # Workfront中的CX Enterprise Coworker概述
@@ -20,6 +20,8 @@ ht-degree: 0%
 >[!IMPORTANT]
 >
 >AI助手将于2027年4月15日之后不可用。
+
+<div class="preview">此页面上高亮显示的信息是指尚未普遍可用的功能。 它仅在“预览”环境中对所有客户可用。</div>
 
 CX Enterprise Coworker Chat是一个用于完成工作的对话界面，现已与Workfront集成。 您可以用简单的语言描述目标，同事可以规划工作，在Workfront中或在Adobe和连接的系统中执行工作，验证结果，并将完成的工作交还给您进行审批&#x200B;。
 
@@ -30,6 +32,8 @@ CX Enterprise Coworker Chat是一个用于完成工作的对话界面，现已�
 同事是Adobe生态系统的一部分，不仅限于Workfront。
 
 有关同事及其功能的详细信息，请参阅[Adobe CX Enterprise Coworker聊天概述](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/overview)。
+
+<div class="preview">您可以从任何Workfront页面顶部的“同事”图标或主页顶部的提示框启动“同事”。</div>
 
 有关在Workfront中使用同事的信息，请参阅[在Workfront中使用CX Enterprise Coworker](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md)。
 

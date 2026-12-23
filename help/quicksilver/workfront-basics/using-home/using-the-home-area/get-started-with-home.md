@@ -18,9 +18,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 1dfe5e65561accf5232045ae70b43a03656f4e79
 workflow-type: tm+mt
-source-wordcount: '1003'
+source-wordcount: '1106'
 ht-degree: 6%
 ---
 # 主页入门
@@ -37,6 +37,9 @@ ht-degree: 6%
 >
 >本文中的内容已被新主页入门文章中的内容替换。 新主页现在将称为主页。
 
+
+<div class="preview">此页面上高亮显示的信息是指尚未普遍可用的功能。 它仅在“预览”环境中对所有客户可用。</div>
+
 Adobe Workfront中的新“主页”体验旨在改进当前的“主页”体验，同时为您提供更灵活的方式以专注于正确的工作。
 
 新主页是一个用于管理您的工作的强大新功能。 您可以自定义此灵活空间以突出显示您最重要的工作并简化任务、问题、请求和审批管理。
@@ -44,6 +47,19 @@ Adobe Workfront中的新“主页”体验旨在改进当前的“主页”体�
 ## 自定义新主页
 
 新主页设计为高度可自定义，允许您选择用于跟踪您最重要的工作的小组件，根据工作到期时间筛选工作范围，甚至可以添加颜色闪烁。
+
+
+<div class="preview">
+
+### 同事提示框 {#coworker-prompt-box}
+
+在主页顶部的问候语下方，有一个提示框可让您在不离开主页的情况下与CX Enterprise Coworker开始对话。 在框中键入问题、想法或任务，或单击其中一个建议的提示，然后侧面板中会打开“同事”以响应您的提示。
+
+如果此框不可见，则不会为您的组织启用同事。
+
+有关详细信息，请参阅[在Workfront中使用CX Enterprise Coworker](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md)。
+
+</div>
 
 ### 小组件
 
